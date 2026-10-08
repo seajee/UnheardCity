@@ -2,7 +2,7 @@
 
 Wwise stores a stripped setup header (codebooks referenced by 10-bit IDs into the
 built-in library, narrowed fields) and "modified" audio packets (no packet-type bit,
-no prev/next window flags). See docs/wem_format.md.
+no prev/next window flags). See docs/formats/wem.md.
 """
 from .bits import BitReader, BitWriter, ilog
 from .codebooks import CodebookLibrary, wwise_book_to_vorbis, skip_vorbis_book, book_bits_key

@@ -9,7 +9,7 @@ BKPK header (u32 LE):
   0x2C end of table (0x48 + 12N)   0x38 embedded bank size   0x3C embedded bank offset
   table: N x {u32 media id, u32 size, u32 offset-in-WAD-entry}, sorted by id; each media
   starts at the next 0x800-aligned offset after the previous one.
-See docs/wad_format.md.
+See docs/formats/wad.md.
 """
 import struct
 

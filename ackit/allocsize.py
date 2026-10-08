@@ -1,6 +1,6 @@
 """Model of the game's codec-setup bump-allocator usage (dwDecodeAllocSize).
 
-Reversed from the dumped BatmanAC.exe (see docs/decoder_re.md):
+Reversed from the dumped BatmanAC.exe (see docs/reverse-engineering/decoder.md):
 WwiseVorbisParseSetupHeader (runtime 0x010B4D10) and its callees are a Tremor-lowmem
 derivative; every pool allocation is rounded up to 4 bytes.
 """

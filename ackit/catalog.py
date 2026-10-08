@@ -1,4 +1,5 @@
-"""Index of every sound in the game, with names, categories and characters.
+"""Index of every sound in the game's WAD archives, with names, categories and characters
+(sounds stored inside soundbanks are not indexed yet: docs/formats/banks.md).
 
 Sources, in order:
   1. data/catalog/<ARCHIVE>.csv  -- shipped catalog (instant) when the WAD fingerprint matches;

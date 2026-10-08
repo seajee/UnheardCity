@@ -1,7 +1,7 @@
 """Build an Arkham City compatible WEM from a standard Ogg Vorbis stream.
 
-Field rules were derived from all 2467 WEMs of the ITA WAD and are validated by
-rebuilding original files byte-for-byte (scripts/validate_builder.py).
+Field rules were derived from the WEMs of the ITA WAD and are validated by
+rebuilding original files byte-for-byte (`ackit verify`, tests/test_realgame.py).
 """
 import struct
 

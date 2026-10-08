@@ -1,7 +1,7 @@
 """Wwise packed codebook library (ww2ogg 'packed_codebooks.bin' format).
 
 The game's built-in table (runtime 0x0158E748, 598 entries) is byte-identical to
-ww2ogg's standard packed_codebooks.bin; see docs/wem_format.md.
+ww2ogg's standard packed_codebooks.bin; see docs/formats/wem.md.
 """
 import os
 import struct

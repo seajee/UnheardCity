@@ -31,7 +31,7 @@ def find_cdb():
             return p
     raise FileNotFoundError("x86 cdb.exe not found (install WinDbg or set ACKIT_CDB)")
 
-# Runtime addresses (image base 0x400000; ASLR off for this exe). See docs/decoder_re.md.
+# Runtime addresses (image base 0x400000; ASLR off for this exe). See docs/reverse-engineering/decoder.md.
 ADDR = dict(
     get_or_create_setup=0x010B3400,   # __thiscall(cache, AkSrcInfo*, ...) ; info+0x9c hash
     parse_setup=0x010B4D10,           # WwiseVorbisParseSetupHeader(info, channels, reader, pool) -> 0 ok

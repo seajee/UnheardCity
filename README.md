@@ -4,7 +4,9 @@ Replace any voice line, music track or ambience in **Batman: Arkham City (PC, St
 by name, from a file or a recording, with one-click revert. No Wwise, no game patch, no external programs.
 
 - **Unheard City** (`app/`, [user guide](docs/user-guide.md)): the desktop editor for Windows and Linux. Browse and
-  search all ~11,500 sounds, filter by category and character, listen, replace or record, apply and revert.
+  search the ~11,500 sounds of the game's audio archives, filter by category and character, listen, replace or
+  record, apply and revert. Most short effects (footsteps, foley, weapons, UI) live inside soundbanks and are
+  not listed yet ([docs/formats/banks.md](docs/formats/banks.md)).
 - **`ackit`** (`ackit/`): the Python library and command-line tool behind it.
 
 How it works in one paragraph: the game's Wwise 2011.1 decoder only knows the standard Vorbis codebooks, so ackit
