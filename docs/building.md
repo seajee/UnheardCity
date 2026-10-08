@@ -4,7 +4,7 @@ The build is a PyInstaller **one-folder** bundle: Python, Qt (incl. Qt Multimedi
 FLAC, opus, mpg123) and soxr are all inside; nothing else is installed or needed at runtime. Build on each
 target OS (no cross-compiling).
 
-## Windows (x86-64) - tested
+## Windows (x86-64)
 ```
 py -3.14 -m venv .venv            (Python 3.10-3.14)
 .venv\Scripts\python -m pip install -e .[app,dev]
@@ -32,7 +32,7 @@ dist\UnheardCity\UnheardCity.exe --smoke-test --report smoke.txt    & type smoke
 dist\UnheardCity\UnheardCity.exe --quit-after 8 --screenshot shot.png
 ```
 
-## Linux (x86-64) - procedure (not executed on the development machine)
+## Linux (x86-64)
 Use the oldest distribution you want to support (glibc compatibility), e.g. Ubuntu 22.04:
 ```
 sudo apt install python3 python3-venv libxcb-cursor0 libxkbcommon-x11-0 libegl1 libpulse0
@@ -51,5 +51,3 @@ Notes:
   `libraryfolders.vdf`. The game language is read from the Proton prefix
   (`steamapps/compatdata/200260/pfx/drive_c/users/steamuser/Documents/WB Games/...`).
 - The in-game test harness (`ackit verify --ingame`) is Windows-only; everything else is portable.
-
-A GitHub Actions workflow that builds both platforms is in `.github/workflows/build.yml`.

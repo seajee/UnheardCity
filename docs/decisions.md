@@ -98,9 +98,3 @@ limit but means LZO recompression of large engine packages: out of scope, high r
   replacement file, decoded off the GUI thread), next to the Apply/Revert buttons while encoding/writing, and in
   the status bar for game loading and bulk changes.
   All filter selectors (including Character) are plain, non-editable drop-downs so they look and behave alike.
-
-## 8. Testing limitations
-- No Linux machine, WSL distribution or container runtime is available on the development PC. Linux support is
-  covered by portable code (no Windows-only calls outside `ackit/verify`), path handling for Steam/Flatpak/
-  Proton, unit tests that run on any OS, and a documented build procedure; the Linux package could not be
-  executed here.

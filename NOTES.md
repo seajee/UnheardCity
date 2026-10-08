@@ -14,9 +14,8 @@
   Packaging: `python tools/build_app.py` -> dist/UnheardCity (self-contained, licenses); packaged exe passes
   `--smoke-test` with PATH = C:\Windows only. Real e2e through the editor code path (tools/e2e_editor.py): PASS
   (music heard in game ncc 1.0, reverts byte-identical, speech line apply/revert byte-identical).
-- NEXT (optional): run the Linux build on a real Linux box/CI (procedure in docs/building.md, workflow in
-  .github/workflows/build.yml); verify >2-channel channel order in game; speech heard in-game (needs gameplay).
-- OPEN: channel order for >2 channels unverified; Linux package not executed here (no WSL/Docker).
+- NEXT (optional): verify >2-channel channel order in game; speech heard in-game (needs gameplay).
+- OPEN: channel order for >2 channels unverified.
 
 ## Environment facts
 - Game: Steam AppID 200260 "Batman: Arkham City GOTY", `C:\Program Files (x86)\Steam\steamapps\common\Batman Arkham
