@@ -14,10 +14,19 @@
   Packaging: `python tools/build_app.py` -> dist/UnheardCity (self-contained, licenses); packaged exe passes
   `--smoke-test` with PATH = C:\Windows only. Real e2e through the editor code path (tools/e2e_editor.py): PASS
   (music heard in game ncc 1.0, reverts byte-identical, speech line apply/revert byte-identical).
-- NEXT: editing of the ~15,800 in-memory sounds in soundbanks (loose `SFX\*.bnk` footsteps first, then banks
-  embedded in `.upk` packages); not listed or editable yet, survey in `docs/formats/banks.md`.
-- NEXT (optional): verify >2-channel channel order in game; speech heard in-game (needs gameplay).
-- OPEN: channel order for >2 channels unverified.
+- Mission 3 (2026-10-09, brief: `docs/history/mission3_audio_text_prompt.md`): full-game audio, then subtitle
+  and menu text editing. Plan (one commit per stage; a stage = code + tests + docs + this status):
+  1. [ ] `ackit/lzo.py`, `ackit/upk.py` (UE3 package summary, compressed chunks, block-level read/patch),
+     `ackit/bnk.py` (bank parsing: DIDX/DATA/HIRC sources, prefetch). Unit + real-game read-only tests.
+  2. [ ] Catalog of in-memory sounds (archive `BANK`): build from loose banks + packages, location index,
+     names/categories, prefetch handling; `ackit verify --catalog` cross-check (missing/extra/duplicate/
+     character/category/language) + test.
+  3. [ ] Writing in-memory sounds through `Workspace` (in place, <= original size; every copy in every
+     package; byte-identical revert), CLI + editor; real-game e2e.
+  4. [ ] Subtitles + menu text: find/document formats, `ackit` parse/write with backup/revert.
+  5. [ ] Editor: Subtitles section linked to audio, separate Menu text section, revert, mod export/import.
+  6. [ ] Final e2e (audio + text), packaged build, REPORT.md.
+- OPEN: channel order for >2 channels unverified; speech heard in-game (needs gameplay).
 
 ## Environment facts
 - Game: Steam AppID 200260 "Batman: Arkham City GOTY", `C:\Program Files (x86)\Steam\steamapps\common\Batman Arkham
