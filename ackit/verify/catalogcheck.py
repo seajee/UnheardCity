@@ -17,8 +17,8 @@ import os
 import random
 
 from .. import banks, classify, subtitles
-from ..catalog import (Catalog, available_archives, bank_sounds, hash_names, head_owners, is_shipped, load_characters,
-                       scan_archive)
+from ..catalog import (Catalog, available_archives, bank_sounds, hash_names, head_owners, is_shipped,
+                       load_banks, load_characters, read_csv, scan_archive)
 from ..inject import read_target
 from ..wad import Wad
 
@@ -60,9 +60,10 @@ def _check_rows(rep, archive, rows, characters):
         if s.target in seen_t:
             rep.add(archive, "duplicate", s.key, "target")
         seen_t.add(s.target)
-        if s.name.lower() in seen_n:
-            rep.add(archive, "duplicate", s.key, "name %s (also %s)" % (s.name, seen_n[s.name.lower()]))
-        seen_n[s.name.lower()] = s.key
+        n = (s.language, s.name.lower())          # BANK: names are unique per language
+        if n in seen_n or (s.language and ("", n[1]) in seen_n):
+            rep.add(archive, "duplicate", s.key, "name %s (also %s)" % (s.name, seen_n.get(n) or seen_n[("", n[1])]))
+        seen_n[n] = s.key
         g, c = _expected_category(s)
         if (s.group, s.category) != (g, c):
             rep.add(archive, "category", s.key, "%s/%s, rules give %s/%s" % (s.group, s.category, g, c))
@@ -159,6 +160,7 @@ def check_subtitles(rep, game, col, files, quick):
         if found.get(k, set()) != index.get(k, set()):
             rep.add("SUB", "copies", k, "index %d, game %d" % (len(index.get(k, ())), len(found.get(k, ()))))
     langs = sorted(_shipped_index().get("SUB", {}).get("lines", {}))
+    bank_lang = {s.key: s.language for s in read_csv(os.path.join(catalog_dir(), "BANK.csv"))}
     for lang in langs:
         p = os.path.join(catalog_dir(), "SUB_%s.csv" % lang)
         rows = subtitles.read_texts(p, lang)
@@ -171,7 +173,11 @@ def check_subtitles(rep, game, col, files, quick):
             seen.add(k)
             if k in texts and texts[k] != s.text:
                 rep.add("SUB", "text", k, "catalog %r, game %r" % (s.text[:40], texts[k][:40]))
-            if s.sound and not s.sound.startswith(lang + ":") and not s.sound.startswith("INT:"):
+            if s.sound.startswith(banks.ARCHIVE + ":"):
+                b = bank_lang.get(s.sound)
+                if b is not None and b not in (lang, "INT"):    # INT: languages without own voices
+                    rep.add("SUB", "language", k, "linked to %s (%s)" % (s.sound, b or "language-neutral"))
+            elif s.sound and not s.sound.startswith(lang + ":") and not s.sound.startswith("INT:"):
                 rep.add("SUB", "language", k, "linked to %s" % s.sound)
 
 
@@ -187,7 +193,8 @@ def run(game, archives=None, quick=False, log=print, progress=None):
     for a in archives:
         log("checking %s ..." % a)
         if a == banks.ARCHIVE:
-            check_banks(rep, game, by_arch[a], cat.locations, characters, quick=quick, progress=progress)
+            rows = load_banks(game, progress)[0]          # every language, not only the loaded one
+            check_banks(rep, game, rows, cat.locations, characters, quick=quick, progress=progress)
         else:
             check_wad(rep, game, a, by_arch[a], characters)
     known = {n.lower() for s in cat.sounds for n in s.names()}

@@ -52,7 +52,7 @@ Speech_Bully_C_conv_01,0,네가 바깥세상에서 무슨 짓을 저질렀는지
 Speech_Bully_C_conv_02,0,"이런, 살려줘. 이러지 마!",15,w,INT:51FFFB21:3
 Speech_Bully_C_conv_03,0,"질질 짜는 울보 녀석이군. 뭐가 문제니, 아가야? 엄마를 찾아줄까? 마침 잘됐군. 그년도 내 거야.",55,w,INT:51FFFB21:0
 Speech_Bully_C_conv_04,0,안 돼... 이러지 마! 제발!,17,w,INT:51FFFB21:1
-Speech_Bully_C_conv_05,0,정말 재미있겠군. 얼마나 많은 눈물을 뽑아낼 수 있는지 보자고.,35,w,
+Speech_Bully_C_conv_05,0,정말 재미있겠군. 얼마나 많은 눈물을 뽑아낼 수 있는지 보자고.,35,w,BANK:2FE73572
 Speech_Bully_D_conv_01,0,어디까지 버티는지 볼까?,13,w,INT:1AB4A188:4
 Speech_Bully_D_conv_02,0,제발... 살려줘요!,11,w,INT:1AB4A188:2
 Speech_Bully_D_conv_03,0,"누가 올 줄 알고? 내가 시키는 대로 하던지, 여기서 당장 죽든지 선택해. 만약에 죽는 걸 선택한다면 시간이 좀 걸릴 거야.",69,w,INT:1AB4A188:1
@@ -227,7 +227,7 @@ Speech_CHAR_BATMAN_No_entry_chimney_4,0,뭐가 달라진 거지?,10,w,INT:35DB4B
 Speech_CHAR_BATMAN_No_entry_chimney_5,0,운이 좋군요. 들어갈 수 있는 유일한 방법은 남쪽 건물의 열 교환기를 통해 들어가는 거예요,50,w,INT:35DB4B71:1
 Speech_CHAR_BATMAN_No_entry_chimney_6,0,지도에 표시할게요.,10,w,INT:35DB4B71:4
 Speech_CHAR_BATMAN_Platform_grenade_01,0,얼음 수류탄은 사용할 순 없어. 여기선 얼음이 너무 불안정해.,34,w,INT:90AE4DEF
-Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,그랬다간 인질들이 다칠 거야.,16,w,
+Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,그랬다간 인질들이 다칠 거야.,16,w,BANK:182D1BA4
 Speech_CHAR_BATMAN_Riddle_01,0,떠나기 전에 수수께끼를 풀어야 해.,19,w,INT:C4D54B5F
 Speech_CHAR_BATMAN_Rubble_01,0,용광로가 너무 불안정해서 터널이 무너질 거야.,25,w,INT:C41B0D9F
 Speech_CHAR_BATMAN_Safe_later_01,0,지금은 그럴 시간이 없어. 얼음을 깨려면 너무 오래 걸릴 거야.,35,w,INT:56E62E79:0
@@ -502,10 +502,10 @@ Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_7_COLD_Cold_7,0,"눈�
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_8_COLD_Cold_8,0,이런 데다가 집어넣을 거면 몸이라도 녹이게 난로 하나쯤 보내줘야 하는 거 아냐?,44,w,INT:E3382B19
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_9_COLD_Cold_9,0,"이봐, 스트레인지! 외투라도 하나 던져달란 말이야! 이러다 얼어 죽겠어!",40,w,INT:E3382B18
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_COLD_Cold,0,"젠장, 더럽게 춥네.",11,w,INT:0D89934C
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,리들러가 돌아왔대. 그들 얘기가 맞았군.,22,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,수용소에서 이런 걸 본 적 있어. 리들러가 배트맨을 위해 놔둔 거야.,38,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,미치광이 리들러는 대체 왜 그래? 아캄시에 녹색 물음표를 늘어놓는 것 말고는 할 줄 아는 게 없는 거야?,58,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,"리들러가 돌아왔군, 그래. 아캄시 곳곳에 이상한 물음표가 있는 걸 봤어.",40,w,
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,리들러가 돌아왔대. 그들 얘기가 맞았군.,22,w,BANK:25303577
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,수용소에서 이런 걸 본 적 있어. 리들러가 배트맨을 위해 놔둔 거야.,38,w,BANK:17D7BFFE
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,미치광이 리들러는 대체 왜 그래? 아캄시에 녹색 물음표를 늘어놓는 것 말고는 할 줄 아는 게 없는 거야?,58,w,BANK:13B513D8
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,"리들러가 돌아왔군, 그래. 아캄시 곳곳에 이상한 물음표가 있는 걸 봤어.",40,w,BANK:26F7424F
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_2_CH2_J_01_2,0,조커는 아픈 게 아니야. 죄다 연극이라고.,23,w,INT:86347376
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_3_CH2_J_01_3,0,마지막에 웃는 건 역시 조커겠군.,18,w,INT:86347377
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_4_CH2_J_01_4,0,조커야말로 아캄시의 왕이지. 사람들이 가끔 까먹지 않도록 하면 돼.,37,w,INT:86347370
@@ -772,10 +772,10 @@ Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_7_COLD_Cold_7,0,"눈�
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_8_COLD_Cold_8,0,이런 데다가 처넣었으면 몸이라도 녹이게 난로 하나쯤 보내줘야 하는 거 아냐?,42,w,INT:0F8AA465
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_9_COLD_Cold_9,0,"이봐, 스트레인지! 두꺼운 옷이라도 하나 던져달란 말이야! 이러다 얼어 죽겠다고!",45,w,INT:0F8AA464
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_COLD_Cold,0,"젠장, 더럽게 춥네.",11,w,INT:CD2831B0
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,누가 이런 곳에 녹색 물음표를 놔둔 거야?,23,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,이게 다 리들러가 놔둔 건가? 딱 봐도 그 자식 취향이군.,32,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,리들러는 왜 아캄시 여기저기에 이런 걸 놓아둔 거야?,29,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,나도 리들러의 물음표를 하나 가질 수 있을까?,25,w,
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,누가 이런 곳에 녹색 물음표를 놔둔 거야?,23,w,BANK:39F7F238
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,이게 다 리들러가 놔둔 건가? 딱 봐도 그 자식 취향이군.,32,w,BANK:256119F8
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,리들러는 왜 아캄시 여기저기에 이런 걸 놓아둔 거야?,29,w,BANK:2E3B6B66
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,나도 리들러의 물음표를 하나 가질 수 있을까?,25,w,BANK:31D2DA3D
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_01_TEMP_01,0,아이비가 여기 있었다고 들었어. 섹시하긴 해도 그년 근처에는 절대 안 갈 거야.,44,w,INT:9E0E58D3
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_02_TEMP_02,0,이상한 식물 근처에는 얼씬도 하지 않을 거야. 아이비는 섹시하지만 너무 위험해.,44,w,INT:9E0E58D0
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_03_TEMP_03,0,베인이 아캄시 어딘가에 있다고 들었어.,21,w,INT:9E0E58D1
@@ -1415,19 +1415,19 @@ Speech_CHAR_JL1_CH2_to_thugs_02,0,잡고 있어! 내가 박살 내겠다!,17,w,I
 Speech_CHAR_JL1_CH2_to_thugs_03,0,바닥에 쓰러뜨려!,9,w,INT:D3D93DA6:4
 Speech_CHAR_JL1_CH2_to_thugs_04,0,뭐해? 꽉 잡고 있으라니까!,15,w,INT:D3D93DA6:0
 Speech_CHAR_JL1_CH2_to_thugs_05,0,계속 상대해줘. 마무리는 내가 하지!,20,w,INT:D3D93DA6:3
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,"제군들, 놈을 죽여라!",12,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,놈은 이길 수 없어!,11,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,별 볼일 없는 박쥐는 우리 상대가 안 돼!,23,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,때려!,3,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,대가리를 떼어내버려!,11,w,
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,"제군들, 놈을 죽여라!",12,w,BANK:1C69EFFF
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,놈은 이길 수 없어!,11,w,BANK:07A388FA
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,별 볼일 없는 박쥐는 우리 상대가 안 돼!,23,w,BANK:3FBD7B70
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,때려!,3,w,BANK:194E1BD2
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,대가리를 떼어내버려!,11,w,BANK:0BA18FF5
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_02,0,동생을 쓰러뜨렸다면서? 나는 더 강하다!,22,w,INT:2375D8B5:0
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_03,0,그 가면을 벗겨서 펭귄에게 넘겨주마!,20,w,INT:2375D8B5:1
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,다리를 부러뜨려!,9,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,눈을 뽑아!,6,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,뼈를 뭉개버려!,8,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,우릴 실망시키지 마!,11,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,놈의 피를 받아내!,10,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,저 박쥐를 죽여!,9,w,
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,다리를 부러뜨려!,9,w,BANK:21FE8D7D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,눈을 뽑아!,6,w,BANK:1D991221
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,뼈를 뭉개버려!,8,w,BANK:0E260C9D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,우릴 실망시키지 마!,11,w,BANK:0DD61A80
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,놈의 피를 받아내!,10,w,BANK:162B843D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,저 박쥐를 죽여!,9,w,BANK:05FD9E98
 Speech_CHAR_JL2_IDLES_01,0,꽤 센 줄 알았더니 약골이군. 한 손으로도 죽일 수 있겠어.,33,w,INT:19629873:3
 Speech_CHAR_JL2_IDLES_06,0,왜 안 죽는 거지?,10,w,INT:19629873:0
 Speech_CHAR_JL2_IDLES_07,0,죽여버리겠어!,7,w,INT:19629873:1
@@ -1442,8 +1442,8 @@ Speech_CHAR_JOKER_APPROACH_STEEL_PA_04,2,너희가 날 확실하게 보호해줄
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,0,새로 들어오면 먼저 머리부터 발끝까지 철저하게 몸수색을 받아야 해. 덩치 큰 러시아 친구한테 알몸수색을 받는다는 게 좀 불편하게 느껴지는 사람도 있을 거야.,87,w,INT:1BAF8DCD:0
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,1,하지만 걱정하지 마. 그 친구가 그리 심하게 다루진 않을 테니까. 어쩌면 즐기게 될걸? 나만 믿으라고.,57,w,INT:1BAF8DCD:0
 Speech_CHAR_JOKER_AnswerMachine_One_A_01,0,1개의 부재중 메시지가 있습니다. 3시간 전.,25,w,INT:C57972AB
-Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,"어서 와, 수감자여. 너는 지금 더 좋은 세상을 향해 의미 있는 첫발을 내디딘 거야. 즐거움과 장난, 좋은 것들로 가득한 세상, 너 자신만 신경 쓰면 되는 그런 세상 말이야.",97,w,
-Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"뭘 하고 있나, 배트맨? 우리가 친구라고 생각했어. 우린 같이 움직였잖아.",41,w,INT:20CDB23A:0
+Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,"어서 와, 수감자여. 너는 지금 더 좋은 세상을 향해 의미 있는 첫발을 내디딘 거야. 즐거움과 장난, 좋은 것들로 가득한 세상, 너 자신만 신경 쓰면 되는 그런 세상 말이야.",97,w,BANK:3EF85836
+Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"뭘 하고 있나, 배트맨? 우리가 친구라고 생각했어. 우린 같이 움직였잖아.",41,w,BANK:0DA87E61
 Speech_CHAR_JOKER_CH5_working_with_freeze_02,0,"이렇게 누워서 삶의 끈을 부여잡으려고 안간힘을 쓰고 있는데, 너는 날 배신하고 냉장고 인간이랑 같이 일하기 시작한 거야?",67,w,INT:20CDB23A:2
 Speech_CHAR_JOKER_CH5_working_with_freeze_03,0,좋아. 둘이서 게임을 하지. 내 부하들이 네 가면을 날려버리기 전에 GCPD에 있는 그 배신자 눈사람한테 돌아가 봐. 크게 기대하고 있겠어.,78,w,INT:20CDB23A:1
 Speech_CHAR_JOKER_CH6_SteelMill_noentry_01,0,"이봐, 배트맨. 나야. 베일 양을 구하는 동안 제철소의 경비를 좀 늘렸어.",41,w,INT:6FC47FDE:0
@@ -1459,11 +1459,11 @@ Speech_CHAR_JOKER_Come_to_theatre_06,0,"어디 있는 거야, 배트맨? 너 줄
 Speech_CHAR_JOKER_Come_to_theatre_08,0,"왜 이렇게 오래 걸리나, 배트맨? 잠깐, 이제 알겠어. 이 성가신 아가씨를 내가 처치해 주길 바라는거야, 그렇지?",63,w,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Come_to_theatre_08,1,"확실히 이 아가씨가 내가 최고라느니 신비한 뭔가라느니 허튼 소리를 계속 해대더라고. 그래, 내가 처리해 줄께. 대신 나한테 빚진 거야. 알겠어?",80,w,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Leaving_to_Movie_01,0,또 보자고! 안녀어어엉!,13,w,
-Speech_CHAR_JOKER_Prank_Killing_01,0,이봐. 생각해 봤는데 말이지. 아캄시가 지금 같은 상황에서는 너도 싸워나가기가 꽤 힘들 거야. 네 몸이 서서히 죽어가고 있다는 거 잘 알지?,78,w,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_01,1,해결책은 아주 간단해. 그 멍청이들과 싸우지 마. 다른 방법을 생각해 보라구. 그냥 확 다 죽여버려.,56,w,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_02,0,"안녕, 배트맨. 이제 다 얘기해도 돼. 그렇게 어려워할 거 없어. 죽이지 않으려고 애쓰지 마. 인정할 건 인정해야지.",65,w,INT:3F57927C:1
-Speech_CHAR_JOKER_Prank_Killing_02,1,어떻게든 살려두려고 애쓰는 것보다 차라리 죽이는 게 얼마나 쉬운 일인데 그래?,43,w,INT:3F57927C:1
-Speech_CHAR_JOKER_Prank_Killing_03,0,"벌써 누굴 죽였나? 죽여, 죽여, 죽여, 죽여, 죽여! 네 눈동자를 보니 알겠군. 분노, 좌절, 억압된 성적 흥분까지. 오, 잠깐, 날 볼 때만 그러는 거야?",88,w,INT:3F57927C:0
+Speech_CHAR_JOKER_Prank_Killing_01,0,이봐. 생각해 봤는데 말이지. 아캄시가 지금 같은 상황에서는 너도 싸워나가기가 꽤 힘들 거야. 네 몸이 서서히 죽어가고 있다는 거 잘 알지?,78,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_01,1,해결책은 아주 간단해. 그 멍청이들과 싸우지 마. 다른 방법을 생각해 보라구. 그냥 확 다 죽여버려.,56,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_02,0,"안녕, 배트맨. 이제 다 얘기해도 돼. 그렇게 어려워할 거 없어. 죽이지 않으려고 애쓰지 마. 인정할 건 인정해야지.",65,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_02,1,어떻게든 살려두려고 애쓰는 것보다 차라리 죽이는 게 얼마나 쉬운 일인데 그래?,43,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_03,0,"벌써 누굴 죽였나? 죽여, 죽여, 죽여, 죽여, 죽여! 네 눈동자를 보니 알겠군. 분노, 좌절, 억압된 성적 흥분까지. 오, 잠깐, 날 볼 때만 그러는 거야?",88,w,BANK:0DA87E61
 Speech_CHAR_RAS_Demon_trials_01,0,"어서 와라, 탐정. 나는 위대한 라즈 알 굴이다. 첫 번째 악마의 시험을 시작할 준비를 하지.",52,w,INT:208541FB:3
 Speech_CHAR_RAS_Demon_trials_02,0,성배를 들이켜라. 그냥 마시면 돼.,19,w,INT:208541FB:7
 Speech_CHAR_RAS_Demon_trials_03,0,좋아. 악마의 피가 혈관을 타고 흐르는 걸 느껴라. 체력이 회복되고 의지가 일그러지는 걸 느껴봐.,54,w,INT:208541FB:2
@@ -1953,9 +1953,9 @@ Speech_CH_ZERO_PENG_TRASHTALK2_03,0,"도망갈 수 없어! 숨을 수도 없지.
 Speech_CH_ZERO_PENG_fightcomments_02,0,도망가게 해선 안 돼!,12,w,INT:862BABCE:1
 Speech_CH_ZERO_PENG_fightcomments_03,0,"대가를 치르게 될 거다, 웨인!",17,w,INT:862BABCE:0
 Speech_CH_ZERO_PENG_fightcomments_04,0,이 일이 끝나면 직접 네 양손의 뼈를 가루로 만들어주겠어!,32,w,INT:862BABCE:2
-Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,공격해! 빌어먹을 놈 때문에 내 손이 부러진 것 같아!,30,w,
+Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,공격해! 빌어먹을 놈 때문에 내 손이 부러진 것 같아!,30,w,BANK:235C3AB2
 Speech_CINEMATIC_CH1_CATWOMAN_SAVED_01,0,이의를 제기합니다!,10,w,INT:7572263F:12
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,"제군들, 밖으로 나와. 입회식 시간이야!",22,w,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,"제군들, 밖으로 나와. 입회식 시간이야!",22,w,BANK:25F1B5ED
 Speech_CINEMATIC_CH4_MEET_TALIA_24,0,그럼 시험을 시작하도록 하죠.,16,w,INT:B8C699A7:0
 Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_08,0,입회인들은 빠져!,9,w,INT:7B4F0FA6:0
 Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_33,0,"오, 기운 내, 배트맨. 마지막 장은 이제 시작이야. 정말 특별할 거야!",40,w,
@@ -1980,73 +1980,73 @@ Speech_CINEMATIC_SPECIAL_NEW_INTRO_28,0,목표를 체포했습니다.,11,w,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_29,0,"내 마음 같아선 널 이미 죽여버렸겠지만, 그가 지금은 널 살려두라고 하더군.",42,w,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_30,0,고맙다고 해야겠어. 브루스 웨인을 체포하는 건 배트맨보다 훨씬 쉽더군. 이제 널 잡았으니 프로토콜 10을 시작할 준비가 된 거야.,72,w,INT:A7DCFDF1:8
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_31,0,"내 업적이자, 네 실패의 기념비가 될 거야. 날 막으려 한다면 온 세상에 네 정체를 폭로하겠다.",53,w,INT:A7DCFDF1:23
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,배트맨이다! 놈이 여기 있어!,16,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,조심해! 배트맨이다!,11,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,조심해! 박쥐다!,9,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,조심해! 배트맨이 여기 있어!,16,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,누가 캣우먼을 들여보낸 거야?,16,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,대체 캣우먼이 여기서 뭘 하는 거지?,20,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,빌어먹을 박쥐다!,9,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,박쥐가 여기 있어!,10,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,배트맨이야! 배트맨이라고!,14,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,캣우먼이다! 캣우먼이 여기 있어!,18,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,캣우먼이 여기서 뭘 하는 거지?,17,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,캣우먼이야!,6,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,캣우먼이 여기서 뭘 하는 거지?,17,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,배트맨이야!,6,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,박쥐가 여기서 뭘 하는 거지!,16,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,배트맨이다!,6,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,조심해! 캣우먼이다!,11,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,캣우먼이 여기 있어!,11,w,
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,배트맨이다! 놈이 여기 있어!,16,w,BANK:180A0B2F
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,조심해! 배트맨이다!,11,w,BANK:2A48CADB
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,조심해! 박쥐다!,9,w,BANK:1341040C
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,조심해! 배트맨이 여기 있어!,16,w,BANK:1E93E5E9
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,캣우먼이다!,6,w,BANK:0773F93B
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,누가 캣우먼을 들여보낸 거야?,16,w,BANK:0F9ED982
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,캣우먼이다!,6,w,BANK:32C19BD6
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,대체 캣우먼이 여기서 뭘 하는 거지?,20,w,BANK:0AF108CA
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,빌어먹을 박쥐다!,9,w,BANK:2DC2D5E8
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,박쥐가 여기 있어!,10,w,BANK:2132CEE2
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,배트맨이야! 배트맨이라고!,14,w,BANK:0276AFF2
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,캣우먼이다! 캣우먼이 여기 있어!,18,w,BANK:19EB9108
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,캣우먼이 여기서 뭘 하는 거지?,17,w,BANK:3E549259
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,캣우먼이야!,6,w,BANK:112CC18B
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,캣우먼이 여기서 뭘 하는 거지?,17,w,BANK:1932B3C5
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,배트맨이야!,6,w,BANK:35611822
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,박쥐가 여기서 뭘 하는 거지!,16,w,BANK:2B0F03A2
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,배트맨이다!,6,w,BANK:2D672B34
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,캣우먼이다!,6,w,BANK:02ED1282
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,조심해! 캣우먼이다!,11,w,BANK:259F9915
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,캣우먼이 여기 있어!,11,w,BANK:173835D9
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_01,0,"제기랄, 총이 고장 났어.",14,w,INT:A2BDE925:3
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_02,0,이 빌어먹을 총은 뭐가 문제야?,17,w,INT:A2BDE925:15
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,배트맨이야!,6,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,박쥐가 여기서 뭘 하는 거지!,16,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,배트맨이다!,6,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,조심해! 캣우먼이다!,11,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,캣우먼이 여기 있어!,11,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,배트맨이다! 놈이 여기 있어!,16,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,조심해! 배트맨이다!,11,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,조심해! 박쥐다!,9,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,조심해! 배트맨이 여기 있어!,16,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,누가 캣우먼을 들여보낸 거야?,16,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,대체 캣우먼이 여기서 뭘 하는 거지?,20,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,빌어먹을 박쥐다!,9,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,박쥐가 여기 있어!,10,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,배트맨이야! 배트맨이라고!,14,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,캣우먼이다! 캣우먼이 여기 있어!,18,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,캣우먼이 여기서 뭘 하는 거지?,17,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,캣우먼이야!,6,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,캣우먼이 여기서 뭘 하는 거지?,17,w,
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,배트맨이야!,6,w,BANK:16AF4C04
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,박쥐가 여기서 뭘 하는 거지!,16,w,BANK:08C5C5E3
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,배트맨이다!,6,w,BANK:056DAEE6
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,캣우먼이다!,6,w,BANK:15676A46
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,조심해! 캣우먼이다!,11,w,BANK:1F2E70F7
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,캣우먼이 여기 있어!,11,w,BANK:0B681136
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,배트맨이다! 놈이 여기 있어!,16,w,BANK:3F5F75CD
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,조심해! 배트맨이다!,11,w,BANK:027D36CC
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,조심해! 박쥐다!,9,w,BANK:3CD17C2E
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,조심해! 배트맨이 여기 있어!,16,w,BANK:1CFEA072
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,캣우먼이다!,6,w,BANK:3BF0F466
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,누가 캣우먼을 들여보낸 거야?,16,w,BANK:16CE69BD
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,캣우먼이다!,6,w,BANK:234B4605
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,대체 캣우먼이 여기서 뭘 하는 거지?,20,w,BANK:37A1F631
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,빌어먹을 박쥐다!,9,w,BANK:16E7C62C
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,박쥐가 여기 있어!,10,w,BANK:0DFD08F5
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,배트맨이야! 배트맨이라고!,14,w,BANK:2601478F
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,캣우먼이다! 캣우먼이 여기 있어!,18,w,BANK:0B6B01FC
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,캣우먼이 여기서 뭘 하는 거지?,17,w,BANK:3ACE1462
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,캣우먼이야!,6,w,BANK:1B7935BE
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,캣우먼이 여기서 뭘 하는 거지?,17,w,BANK:1521BC19
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_01,0,"빌어먹을 총 같으니, 대체 뭐가 문제야?",22,w,INT:8F64CA6A:4
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_02,0,이 빌어먹을 총은 뭐가 문제야?,17,w,INT:8F64CA6A:14
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,빌어먹을 박쥐다!,9,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,박쥐가 여기 있어!,10,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,배트맨이야! 배트맨이라고!,14,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,캣우먼이다! 캣우먼이 여기 있어!,18,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,캣우먼이 여기서 뭘 하는 거지?,17,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,캣우먼이야!,6,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,캣우먼이 여기서 뭘 하는 거지?,17,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,배트맨이야!,6,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,박쥐가 여기서 뭘 하는 거지?,16,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,배트맨이다!,6,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,조심해! 캣우먼이다!,11,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,캣우먼이 여기 있어!,11,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,배트맨이다! 놈이 여기 있어!,16,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,조심해! 배트맨이다!,11,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,조심해! 박쥐다!,9,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,조심해! 배트맨이 여기 있어!,16,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,누가 캣우먼을 들여보낸 거야?,16,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,캣우먼이다!,6,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,대체 캣우먼이 여기서 뭘 하는 거지?,20,w,
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,빌어먹을 박쥐다!,9,w,BANK:36471E1A
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,박쥐가 여기 있어!,10,w,BANK:12462D19
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,배트맨이야! 배트맨이라고!,14,w,BANK:019D1619
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,캣우먼이다! 캣우먼이 여기 있어!,18,w,BANK:1868B0E0
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,캣우먼이 여기서 뭘 하는 거지?,17,w,BANK:270BD2DD
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,캣우먼이야!,6,w,BANK:3D53D1F8
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,캣우먼이 여기서 뭘 하는 거지?,17,w,BANK:328CD9C8
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,배트맨이야!,6,w,BANK:0AFEEB8F
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,박쥐가 여기서 뭘 하는 거지?,16,w,BANK:001756C5
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,배트맨이다!,6,w,BANK:2773956E
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,캣우먼이다!,6,w,BANK:2A97A96A
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,조심해! 캣우먼이다!,11,w,BANK:197BF42B
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,캣우먼이 여기 있어!,11,w,BANK:3AD0A8C7
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,배트맨이다! 놈이 여기 있어!,16,w,BANK:11CFFA79
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,조심해! 배트맨이다!,11,w,BANK:0DC8D6FC
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,조심해! 박쥐다!,9,w,BANK:1E0C4633
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,조심해! 배트맨이 여기 있어!,16,w,BANK:28E075FF
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,캣우먼이다!,6,w,BANK:267C80B4
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,누가 캣우먼을 들여보낸 거야?,16,w,BANK:006232BA
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,캣우먼이다!,6,w,BANK:08039256
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,대체 캣우먼이 여기서 뭘 하는 거지?,20,w,BANK:37CB6A06
 Speech_COMBAT_BARKS_BANE_Hit_batman_01,0,"앞길을 막지 마라, 배트맨!",15,w,INT:0F47E78D:0
 Speech_COMBAT_BARKS_BANE_Hit_batman_02,0,이 멍청이들을 공격한 거였어.,16,w,INT:0F47E78D:2
 Speech_COMBAT_BARKS_BANE_Hit_batman_03,0,"미안해, 배트맨.",9,w,INT:0F47E78D:1
@@ -2172,12 +2172,12 @@ Speech_COURT_B1_Ch1_TwoFace_Order_01_7,0,빌어먹을! 너희는 그 아래에�
 Speech_COURT_B1_Ch1_TwoFace_Order_01_8,0,죽여!,3,w,INT:7596C3EB:6
 Speech_COURT_B1_Ch1_TwoFace_Order_01_9,0,놈이 도망가려고 한다! 막아!,16,w,INT:7596C3EB:10
 Speech_COURT_B1_Ch2_Batman_spotted_01,0,우리의 친구 배트맨이 도착하셨군. 놈을 잡아 두 동강을 내버려!,35,w,INT:EC7C04E1
-Speech_COURT_B1_RiddlerHostage_01,0,캣우먼은 운이 좋았지. 투페이스도 복수할 거야.,26,w,
-Speech_COURT_B1_RiddlerHostage_02,0,투페이스는 숨죽이고 있어. 조커가 묻히기만 하면 투페이스가 나서겠지.,38,w,
-Speech_COURT_B1_RiddlerHostage_03,0,누가 여길 통제하고 있는 거지? 대장이 돌아와야 해.,29,w,
-Speech_COURT_B1_RiddlerHostage_04,0,투페이스가 이 도시를 차지할 거야.,19,w,
-Speech_COURT_B1_RiddlerHostage_05,0,조커는 한물갔어. 투페이스가 조커 얼굴에서 웃음을 지워버렸지.,34,w,
-Speech_COURT_B1_RiddlerHostage_06,0,여긴 지옥이야. 하필 이럴 때 투페이스는 어디 있는 거지?,32,w,
+Speech_COURT_B1_RiddlerHostage_01,0,캣우먼은 운이 좋았지. 투페이스도 복수할 거야.,26,w,BANK:19D3B908
+Speech_COURT_B1_RiddlerHostage_02,0,투페이스는 숨죽이고 있어. 조커가 묻히기만 하면 투페이스가 나서겠지.,38,w,BANK:19270145
+Speech_COURT_B1_RiddlerHostage_03,0,누가 여길 통제하고 있는 거지? 대장이 돌아와야 해.,29,w,BANK:018CE086
+Speech_COURT_B1_RiddlerHostage_04,0,투페이스가 이 도시를 차지할 거야.,19,w,BANK:2B89A830
+Speech_COURT_B1_RiddlerHostage_05,0,조커는 한물갔어. 투페이스가 조커 얼굴에서 웃음을 지워버렸지.,34,w,BANK:16D55BFB
+Speech_COURT_B1_RiddlerHostage_06,0,여긴 지옥이야. 하필 이럴 때 투페이스는 어디 있는 거지?,32,w,BANK:1E9452E7
 Speech_COURT_B1_Riddler_inform_thugs_01,0,이해가 안 되는군. 왜 이 친구가 여기 있는 거지?,28,w,INT:C99A2A9A:3
 Speech_COURT_B1_Riddler_inform_thugs_02,0,말했잖아. 투페이스가 놈을 지켜보라고 했다고. 배트맨이 놈을 못 데려가게 하라고 그랬어.,49,w,INT:C99A2A9A:1
 Speech_COURT_B1_Riddler_inform_thugs_03,0,투페이스랑 이야기를 했어? 투페이스는 어디 있어?,27,w,INT:C99A2A9A:4
@@ -2309,8 +2309,8 @@ Speech_DLC_DLCComb_2_INTRO_cast_Robin_03,0,로빈? 네가 여기 나와 이러�
 Speech_DLC_DLCComb_2_INTRO_pre_cast_01,0,오늘 밤 저희에게 즐거움을 선사할 주인공이 누군지 보십시오.,33,w,INT:6BFBBB2B:2
 Speech_DLC_DLCComb_2_INTRO_pre_cast_02,0,오늘 밤 싸울 사람은 누굴까요?,17,w,INT:6BFBBB2B:8
 Speech_DLC_DLCComb_2_INTRO_pre_cast_03,0,오늘 밤에 휠체어를 타고 집으로 갈 사람이 누군지 볼까요?,32,w,INT:6BFBBB2B:5
-Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,분명히 이쪽이 가장 추운 지점으로 가는 길이야.,26,w,
-Speech_FORENSICS_Cold_Correct__2,0,프리즈의 연구실은 분명히 이쪽일 거야.,21,w,
+Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,분명히 이쪽이 가장 추운 지점으로 가는 길이야.,26,w,BANK:07520AF7
+Speech_FORENSICS_Cold_Correct__2,0,프리즈의 연구실은 분명히 이쪽일 거야.,21,w,BANK:08C5E154
 Speech_FORENSICS_Cold_Done,0,구 GCPD 건물? 프리즈는 분명히 이전 과학 수사 연구실 중 하나를 사용하고 있어. 거기로 가자.,55,w,INT:E662EA8D:0
 Speech_GAME_OVER_Black_Mask_ALL_01,0,뭐라고? 날 이길 수 있다고 생각했나? 나를?,25,w,
 Speech_GAME_OVER_Black_Mask_ALL_02,0,아무도 블랙 마스크에 대항할 순 없어.,21,w,
@@ -2341,7 +2341,7 @@ Speech_GAME_OVER_Joker_DEAD_12,0,"이제 죽어도 좋아, 배트맨. 내가 여
 Speech_GAME_OVER_MadHatter_BATMAN_03,0,깨어나면 너는 내 거야.,13,w,
 Speech_GAME_OVER_MadHatter_BATMAN_04,0,"지각이야, 배트맨. 지각, 지각, 지각.",22,w,
 Speech_GAME_OVER_Mr_Freeze_Dead,0,"죽음은 차갑지, 배트맨.",13,w,
-Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,피를 얼려주마!,8,w,
+Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,피를 얼려주마!,8,w,BANK:1AC4F6B4
 Speech_GAME_OVER_Penguin_Dead,0,누워서 잠깐 쉬는 거야? 만끽하라고! 너의 마지막이니까 말이야.,35,w,
 Speech_GAME_OVER_Penguin_Dead_2,0,누가 저 가면을 벗겨봐. 거칠게 벗겨도 돼!,24,w,
 Speech_GAME_OVER_Penguin_Dead_3,0,중고 배트맨 옷 가질 사람 있나? 피는 닦아낼 수 있을 거야.,34,w,
@@ -2518,7 +2518,7 @@ Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_02,0,펭귄의 �
 Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_03,0,당신이 관심을 가질 만한 뭔가를 펭귄의 보관실에서 발견했어요. 우린 아이스버그 라운지에 숨어있어요. 여기 들르면 보여줄게요.,69,w,INT:4E277933:0
 Speech_MAP_Challenge_Map_AUGMENTED_Challenge_Map_01,0,증강 현실 훈련 온라인,12,w,INT:5D6AD495
 Speech_MAP_Challenge_Reward_Map_AUGMENTED_Challenge_Reward_Map_01,0,갈고리 발사기 업그레이드 및 수집 준비,21,w,INT:B7F9857B
-Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,데드샷을 찾으려면 녀석의 범죄 자료 분석 결과와 일치하는 장소를 확인해보는 방법밖에 없겠군.,51,w,
+Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,데드샷을 찾으려면 녀석의 범죄 자료 분석 결과와 일치하는 장소를 확인해보는 방법밖에 없겠군.,51,w,BANK:2FD9AB10
 Speech_MAP_Final_map_SIDE_AZRAEL_Final_map_01,0,4개의 상징물이 하나의 인장이 되어 아캄시 지도에 딱 들어맞아 보이는군.,40,w,INT:9BC151A6
 Speech_MAP_Find_marker_SIDE_AZRAEL_Find_marker_01,0,상징물들이 아캄시 지도에서 어떤 지점을 가리키고 있어.,30,w,INT:5251D013
 Speech_MAP_Freeze_Nora_Map_SIDE_NORA_Freeze_Nora_Map_01,0,"이 근처 어딘가에 노라가 있다는 걸 알아냈어. 배트맨, 그녀를 꼭 찾아주게.",42,w,INT:7DB470F8
@@ -2685,8 +2685,8 @@ Speech_MUSEUM_B2_CH3_Host1_Help_01_2,0,제발... 살려줘요!,11,w,INT:3AB47804
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_A1,0,"배트맨, 어디 있던 거예요? 대원들을 다 찾았나요?",28,w,INT:2E788E7A:2
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_C3,0,저 방에는 뭐가 있던가요? 소문으로는 펭귄이 저 방에서 대부분의 작전을 계획한다던데.,47,w,INT:2E788E7A:1
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Saw_rescue,0,다른 사람들을 얼음에서 구하는 걸 봤어요. 정말 대단해요.,32,w,INT:2E788E7A:0
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,"고... 고마워요, 배트맨. 다른... 사람들도 안전한가요?",33,w,
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,페... 펭귄은 위험... 조... 조심해요.,25,w,
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,"고... 고마워요, 배트맨. 다른... 사람들도 안전한가요?",33,w,BANK:289F462D
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,페... 펭귄은 위험... 조... 조심해요.,25,w,BANK:1918669C
 Speech_MUSEUM_B2_CH3_Host2_Help_01,0,여기... 에요!,9,w,INT:BCDB60B9:0
 Speech_MUSEUM_B2_CH3_Host2_Help_01_2,0,여... 여... 여기 있어요!,17,w,INT:BCDB60B9:1
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_A1,0,"당신이 오는 걸 봤어요, 배트맨. 코블팟의 부하들은 지금쯤 다 기절해 있겠군요.",44,w,INT:2FFC36A3:1
@@ -2694,8 +2694,8 @@ Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_C3,0,"코블팟 부하 중 하나�
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_ICEBERG,0,펭귄이 우리를 다 아이스버그 라운지로 데려가서 정보를 캐내려고 했어요. 아직 못 찾은 사람이 있다면 분명히 거기에 있을 거예요.,71,w,INT:2FFC36A3:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_01,0,너무... 추워요. 페... 페... 펭귄이 어디서 총을 얻은 걸까요?,39,w,INT:ADD4BD05:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_02,0,미스터 프리즈한테 훔쳤겠지. 되찾아와야겠군.,24,w,INT:ADD4BD05:1
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,"고... 고마워요, 배트맨.",15,w,
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,다... 다른 사람들도 찾았나요?,18,w,
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,"고... 고마워요, 배트맨.",15,w,BANK:0643FC58
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,다... 다른 사람들도 찾았나요?,18,w,BANK:11C79BB7
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_01,0,여기 있으시오.,8,w,INT:FF9F62E9:3
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_02,0,그... 그럴게요.,10,w,INT:FF9F62E9:1
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_03,0,우리... 말고도 더... 있어요.,19,w,INT:FF9F62E9:0
@@ -2705,8 +2705,8 @@ Speech_MUSEUM_B2_CH3_Host3_Help_01_2,0,제발... 도... 살려줘요!,16,w,INT:5
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_A1,0,"우리를 얼음에서 꺼내줘서 정말 고마워요, 배트맨.",27,w,INT:0C5FC3DC:1
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_C3,0,코블팟은 조커를 상대로 전쟁을 벌일 셈이에요. 펭귄 뜻대로 되었다간 대량 학살이 일어날 거예요.,53,w,INT:0C5FC3DC:0
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_ICEBERG,0,펭귄 부하들이 나를 아이스버그 라운지로 끌고 가서 심문했어요. 버티려고 애썼지만 결국 대답할 수밖에 없었어요.,61,w,INT:0C5FC3DC:2
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,우... 우리말고도 사람들이 더 있어요. 다들 안전한가요?,32,w,
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,다른 사람들도 찾았나요? 다른 방으로 끌려간 것 같은데.,31,w,
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,우... 우리말고도 사람들이 더 있어요. 다들 안전한가요?,32,w,BANK:1B63327C
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,다른 사람들도 찾았나요? 다른 방으로 끌려간 것 같은데.,31,w,BANK:31A48C0B
 Speech_MUSEUM_B2_CH3_Penguin_Shark_01,0,"미안하군, 배트맨. 그 아래에 내 작은 친구가 있다고 말하지 않았던가?",39,w,INT:242E6407:2
 Speech_MUSEUM_B2_CH3_Penguin_Shark_02,0,타이니를 소개하지. 큰 생선이 이렇게 쓸모 있을 줄 누가 알았겠어? 난 상상도 못했거든.,49,w,INT:242E6407:1
 Speech_MUSEUM_B2_CH3_Penguin_Shark_03,0,쓰레기 처리 트럭 같은 놈이라니까. 뭐든지 넣어주기만 하면 남김없이 먹어치우지. 깔끔하게 말이야.,54,w,INT:242E6407:0
@@ -3006,485 +3006,485 @@ Speech_OUTCAST_2_Run_BM_Run_4,0,뛰어! 배트맨이 나타났다!,14,w,INT:2DAF
 Speech_OUTCAST_2_See_BM_See,0,배트맨이다!,6,w,INT:06810A3C:1
 Speech_OUTCAST_2_See_BM_See_2,0,놈이야!,4,w,INT:06810A3C:0
 Speech_OUTCAST_2_See_BM_See_3,0,조심해!,4,w,INT:06810A3C:2
-Speech_PDLC_ADDITIONAL_01,0,"뭐야? 너무 만만하게 본 거 아냐? 다시 잘 생각해봐, 멍청아! 저런! 이렇게 될 줄은 몰랐던 모양이지? 응?",61,w,
-Speech_PDLC_ADDITIONAL_02,0,아하하하하!,6,w,
-Speech_PDLC_ADDITIONAL_03,0,"없애버려, 로봇들아.",11,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,떠나기 전에 폭탄을 처리해야 해.,18,w,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,코드를 가지고 있군. 코드를 알아내기 전에는 처치하면 안 돼.,34,w,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,저 녀석은 코드를 가지고 있어. 마지막까지 남겨둬야 코드를 알아낼 수 있어.,42,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,경찰은 로빈이 해결할 수 있어. 나는 폭탄을 처리해야 해.,32,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,경찰을 구출해야 해. 내가 떠나면 놈들이 경찰을 죽일 거야.,33,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,경찰을 구출하기 전에는 떠날 수 없어.,21,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,실종된 경찰을 찾는 게 먼저야. 안전하게 구출하기 전에는 떠날 수 없어.,40,w,
+Speech_PDLC_ADDITIONAL_01,0,"뭐야? 너무 만만하게 본 거 아냐? 다시 잘 생각해봐, 멍청아! 저런! 이렇게 될 줄은 몰랐던 모양이지? 응?",61,w,BANK:3190EBED
+Speech_PDLC_ADDITIONAL_02,0,아하하하하!,6,w,BANK:1E0DBD88
+Speech_PDLC_ADDITIONAL_03,0,"없애버려, 로봇들아.",11,w,BANK:1190C311
+Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,떠나기 전에 폭탄을 처리해야 해.,18,w,BANK:13AB3015
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,코드를 가지고 있군. 코드를 알아내기 전에는 처치하면 안 돼.,34,w,BANK:3018B3E2
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,저 녀석은 코드를 가지고 있어. 마지막까지 남겨둬야 코드를 알아낼 수 있어.,42,w,BANK:3D69CEC5
+Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,경찰은 로빈이 해결할 수 있어. 나는 폭탄을 처리해야 해.,32,w,BANK:36326B94
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,경찰을 구출해야 해. 내가 떠나면 놈들이 경찰을 죽일 거야.,33,w,BANK:2F8CC5F0
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,경찰을 구출하기 전에는 떠날 수 없어.,21,w,BANK:330C7EB3
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,실종된 경찰을 찾는 게 먼저야. 안전하게 구출하기 전에는 떠날 수 없어.,40,w,BANK:015E03FC
 Speech_PDLC_CINEMATIC_INTRO_09,0,... 날 죽게 내버려뒀어. 날 죽게 내버려뒀어. 날 죽게...,35,w,
-Speech_PDLC_DEATH_01,0,이런! 다 죽었네. 그럼 누가 배트맨을 구해주지?,27,w,
-Speech_PDLC_DEATH_02,0,"딱하게 됐구나, 새 대가리야.",16,w,
-Speech_PDLC_DEATH_03,0,조커 씨를 죽인 벌이야.,13,w,
-Speech_PDLC_DEATH_04,0,좋아. 좀 아파 보라고!,13,w,
-Speech_PDLC_HARLEY_HEADS_01,0,날 내버려둬! 듣고 있어? 날 내버려 두라고!,25,w,
-Speech_PDLC_HARLEY_HEADS_02,0,뭐? 귀찮게 하지 말라고 몇 번을 말해야 알아듣겠어? 나한테는 시간이 좀 필요할 거라고 의사가 그랬잖아. 조커 씨를 정리할 시간이 필요하다고...,81,w,
-Speech_PDLC_HARLEY_HEADS_03,0,정말 멍청하구나? 방해하지 말란 말이야.,22,w,
-Speech_PDLC_HARLEY_HEADS_04,0,"이봐, 멍청아! 그래, 너 말야! 나는 혼자 있고 싶어.",31,w,
-Speech_PDLC_HARLEY_HEADS_04,1,"세상에서 가장 좋은 기막힌 계획을 세웠는데, 이렇게 자꾸 방해하면 그 계획을 완성할 수가 없거든.",54,w,
-Speech_PDLC_HARLEY_HEADS_05,0,"버튼 누르는 게 재미있었나 모르겠다, 이 얼간아. 이제 리스트가 완성됐어. 나랑 조커 씨를 열 받게 한 인간들의 목록 말이야.",70,w,
-Speech_PDLC_HARLEY_HEADS_05,1,그런데 이제 조커 씨가 없잖아... 네가 그 대가를 치르게 하고 말 거야!,41,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_01,0,"기분 좋아 어쩔 줄을 몰라 하는구나, 박쥐 대가리야.",29,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_02,0,착각하지 마! 아직 끝나지 않았거든. 날 막을 순 없어! 그렇게 두지 않을 거야!,45,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_03,0,깜짝 선물을 준비했지. 조커 씨도 만족할 거야. 지금 여기에 같이 있거든. 과연 날 찾을 수 있을까?,56,w,
-Speech_PDLC_INTERROGATION_Harley01_01,0,코드를 내놔! 당장!,11,w,
-Speech_PDLC_INTERROGATION_Harley01_02,0,제발 때리지 말아요! 여기 있어요.,19,w,
-Speech_PDLC_INTERROGATION_Harley01_03,0,잘 자라.,5,w,
-Speech_PDLC_INTERROGATION_Harley02_01,0,코드를 내놔. 안 그러면 많이 아플 거야.,23,w,
-Speech_PDLC_INTERROGATION_Harley02_02,0,여기 있어요. 시키는 대로 할게요.,19,w,
-Speech_PDLC_INTERROGATION_Harley02_03,0,너무 늦었어.,7,w,
-Speech_PDLC_INTERROGATION_Harley03_01,0,"어서, 코드를, 내놔.",12,w,
-Speech_PDLC_INTERROGATION_Harley03_02,0,"네, 그럴게요. 보세요. 시키는 대로 하잖아요.",26,w,
-Speech_PDLC_INTERROGATION_Harley_Security_01,0,저 문을 통과하려면 어떻게 해야 하지? 거짓말하면 재미없을 거야.,36,w,
-Speech_PDLC_INTERROGATION_Harley_Security_02,0,"오, 이런. 할리가 믿을 만한 녀석들한테 코드 카드를 줬어요. 들어가려면 코드 3개가 필요해요.",53,w,
-Speech_PDLC_INTERROGATION_Harley_Security_02,1,녀석들이 어디 있는지 알려줄게요. 때리지 마세요!,27,w,
-Speech_PDLC_INTERROGATION_Harley_Security_03,0,최선을 다하지.,8,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,"자, 이제 널 어떻게 해줄까?",16,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,"조커 씨라면 어떻게 했을까? 너를 조각조각 잘라서 파이로 만들어 보육원에 보냈을까? 재밌겠지? 네 생각은 어때, 돼지야?",67,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,웃기지 마!,6,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,"이런, 나한테 그런 식으로 말하면 안 될 텐데. 사랑하는 사람이 잔인하게 죽는 바람에 외상 후 스트레스라는 게 생겼거든.",67,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,1,"의사가 그러는데, 어쩌면 자제할 수 없을 정도로 미쳐 날뛰거나 무차별적인 폭력을 휘두를지도 모른다고 했어. 불쌍하지 않아?",68,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,넌 미쳤어! 조커는 대가를 치른 것뿐이야!,23,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,"뭐? 날 정말 미치게 하려고 작정했어? 죽여버릴 거야. 조커 씨를 위해서라도 네 혀를 싹둑 잘라서... 아, 조커 씨... 왜 날 떠났나요? 왜요?",82,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,포기해. GCPD가 들이닥치면 너흰 다 죽는 거야.,28,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,"오, 그래? 근데 그럴 일은 절대 없어.",22,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,미쳤군!,4,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,미치다니? 난 조커를 잃었어. 잊은 건 아니겠지.,27,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,"닥쳐, 이 멍청이들아! 나 지금 생각 중인 거 안 보여?",31,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,슬픈가 보지?,7,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,그 입 다물지 못해? 아직 살려두는 걸 다행으로 알아!,30,w,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,이 얼간이는 대체 누구야?,14,w,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,로빈이다! 죽여!,9,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,"안녕하십니까, 고담 시민 여러분. 비키 베일입니다. 아캄시에서 생중계로 보내드립니다.",47,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,"할리 퀸과 GCPD 사이의 대립은 이틀째를 맞고 있습니다. 조금 전, 고든 경찰청장에게 배트맨의 실종에 대해 질문해 보았습니다.",71,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,"여기 상황은 아직 알 수 없습니다. 보시다시피, GCPD는 지역 사수를 위해 최선을 다하고 있습니다.",56,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,"청장님, 배트맨이 아직 아캄시에 있는지 확인해 보셨나요?",31,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,"베일 양, 지난번에 확인한 바로는, 배트맨은 제 관할에는 오지 않았습니다.",41,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,정말로요? 그의 활동을 비공식적으로 승인하지 않았다는 말씀이신가요? 그러면 조커의 시체는요? 지금 어디에 있는지 알려주시겠어요?,71,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,그만 합시다. 기자들을 내 눈에 안 띄게 내보내.,27,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,이 사건은 2주 전 조커의 죽음에 대한 복수 때문에 발생했다는 소문이 있습니다. 아캄시는 또다시 폐쇄됐습니다.,61,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,"배트맨이 정말 저 안에 있다면 무사하길 바랍니다. 제가 겪어본 바로는, 아캄시는 완전히 무법지대나 다름없기 때문입니다.",66,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,1,지금까지 비키 베일이었습니다.,16,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,"바바라, 실종된 경찰들을 찾았어요. 퀸이 데리고 있어요.",31,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,브루스의 흔적은?,9,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,"없어요. 계속 찾아볼게요. 할리가 경찰들에게 한 얘기를 들어보니, 무슨 계획을 꾸미고 있는 것 같아요. 경찰들은 일단 안전해요.",71,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,조심해.,4,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,잘 될 거예요. 약속하죠.,14,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,그럴까? 지금껏 이런 적은 없었어... 탈리아나 조커에 대해서는 얘기조차 안 했다고.,47,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,일단 찾아서 도와주죠. 그게 우리 일이에요.,24,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,살려줘!,4,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,"여기야, 바보들아!",10,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,이 멍청이를 떼어 놓으라고!,15,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,"잘 들어, 멍청이들아!",12,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,이 방을 잘 지켜줬으면 좋겠어. 아무도 못 들어오게 하라고. 무슨 수를 쓰든 상관없어. 날 실망시키지 마. 안 그러면 조커 씨가 싫어할 테니까 말야.,83,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,"정말로 조커 씨가 아주 많이 화를 낼 거야. 너희를 다 죽일지도 몰라. 아니면 다리를 부러뜨리거나, 눈알을 뽑거나, 수류탄을 먹일 수도 있지.",79,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,1,농담 같아? 조커 씨는 그보다 더한 일도 했어. 그게 바로 조커 씨였지. 항상 확신을 가지고 움직였어. 그런데 이제는 나 혼자야.,72,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,2,너희는 여전히 멍청하고. 제발 나를 실망시키지 마!,28,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,"내려놔, 새 대가리야!",12,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,어지럽단 말야!,8,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,"찾아, 찾아, 찾으라고!",13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,잘 감시해. 어딘가에 있어.,15,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,날 실망시키면 정말 화낼 거야.,17,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,"놓치지 마, 어서 찾아!",13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,박쥐 친구일 뿐이야. 죽여 버려!,18,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,로빈! 혹시 못된 박쥐를 찾는 거야? 너무 늦었어!,28,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,이건 다 조커 씨를 위해서야. 그분을 실망시키지 마.,29,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,누구든 비밀 기지에 들어오는 녀석이 있으면 죽여 버려.,30,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,걱정 마. 이것도 다 계획의 일부니까.,21,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,"떨지 말고 움직여, 얘들아. 수상하게 보이는 사람이 있으면 그냥 머리를 날려버리면 돼. 알았지?",53,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,아캄 수용소 시절이 생각나네. 그땐 조커 씨와 함께였는데...,34,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,"얘들아, 여기야! 멍청이들이 다 쓰러졌어!",23,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,도와줘! 당장!,8,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,멍청이들을 더 불러야겠네. 여기 있는 애들은 다 뻗어버렸어!,33,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,로빈이다! 로빈이야!,11,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,"저기 로빈이 있다! 저기, 저기라고!",20,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,뭐 하는 거야? 녀석이 왔다고!,17,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,"봐, 저쪽이야!",8,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,꼼짝 말고 있어! 내가 죽여줄게!,18,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,대체 어디로 가려는 거야?,14,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,고마워요. 배트맨이 나를 구하려다가 붙잡혔어요. 어디로 데려갔는지는 모르겠군요.,44,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,그년은 미쳤어요. 말도 안 되는 소리만 지껄이더군요.,29,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,놈들을 제대로 두들겨 패줬나요?,17,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,퀸은 배트맨이 곧 죽을 것처럼 말하더군요. 거짓말이죠?,30,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,고마워요. 당신이 로빈이군요. 더 작을 줄 알았는데.,29,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,배트맨은 아직 못 찾았나요? 무사해야 할 텐데.,26,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,아캄시에서는 아직 아무런 소식도 없습니다.,23,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,1,"몇 시간 전에 로빈이 아캄시로 들어가는 걸 목격했다는 제보가 있었지만, 지금까지는 확인되지 않고 있습니다.",59,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,2,만약 그게 사실이라면 배트맨은 어떻게 된 걸까요?,27,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,혹시 배트맨에게 정말 문제가 생긴 걸까요? 아니면 로빈의 단독 행동일까요?,41,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,"기억하시겠지만, 그는 고담 병원 및 다른 몇 개의 병원에 나타났습니다.",39,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,1,바로 휴고 스트레인지의 계획이 TV 화면을 통해서 드러나던 날이었죠. 저는 당시 상황을 두 눈으로 직접 목격했습니다.,65,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,"이제야 밝혀진 사실이지만, 조커의 감염된 피가 병원으로 배달되어 환자들까지 감염시켰던 것입니다.",53,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,하지만 배트맨이 치료제를 전달한 덕분에 조커의 계획에 희생될 뻔했던 사람들은 무사히 치료받을 수 있었습니다.,60,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,"아캄시에서 배트맨을 만났을 당시, 그도 고통스러워 보였습니다. 배트맨도 조커에게 감염되었던 걸까요? 이제는 괜찮은 걸까요?",68,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,1,"그날 밤에는 배트맨이 대답하지 않았지만, 다시 만난다면 꼭 알아내도록 하겠습니다.",45,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,지금까지 비키 베일 쇼였습니다. 추가 소식이 들어오는 대로 다시 전해드리겠습니다.,45,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,"집어 봐, 집어 보라고!",13,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,안 돼. 너무 위험하단 말야. 어떻게 되는지 봤잖아!,29,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,그냥 벨트야.,7,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,"아니, 배트맨의 벨트지.",13,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,그래서? 그건 벨트 아닌가? 뭐야? 전기가 나와서 조금 짜릿할까 봐 겁나?,41,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,하지 마. 쟤 너 놀리려는 거야.,18,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,놀리는 거 아니거든!,11,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,그럴 줄 알았어!,9,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,지난번에 저 벨트를 잡으려던 녀석이 5만 볼트짜리 전기에 감전됐단 말야.,40,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,날 골탕먹이려 하다니! 네가 집어보지그래!,23,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,사양할게. 위험한 물건인 거 맞아.,19,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,배트맨은 죽은 목숨이야.,13,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,배트맨이 죽으면 할리도 좀 진정하겠지?,21,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,할리는 점점 더 미쳐가고 있어.,17,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,저게 얼마나 값어치가 있을 것 같아?,20,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,"배트맨이 죽으면, 저건 내 거야. 매드 해터나 토이맨이 비싸게 쳐주겠지.",40,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,"배트맨이 순순히 벨트를 포기하다니, 믿을 수가 없어.",29,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,그런데 그게 어떻게 여기 있지?,17,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,우리가 박쥐를 잡았을 때 떨어졌어.,19,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,부비트랩 같은 거라도 걸어 놨겠지.,19,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,"그럴 수도 있겠지, 배트맨은 똑똑한 놈이거든. 항상 속임수를 부리고 다니지.",42,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,이제는 아냐. 퀸이 녀석을 잡았으니 곧 죽겠지. 간단해. 조커가 죽었잖아. 배트맨도 죽는 거야. 새로운 세상의 시작이야.,67,w,
-Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,"여기 묶여 있어요, 배트맨.",15,w,
-Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,"제발, 날 풀어줘요.",11,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,"울지 마, 돼지야. 아직은 살아 있잖아?",22,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,"자, 오해는 마. 널 그냥 놔둘 수는 없을 것 같아. 주위를 봐. 내가 안 하면 내 친구 중 한 녀석이 널 죽일 거야. 계속 둘러봐봐.",75,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,1,저격용 소총들 보이지? 정말 위험한 물건이야.,25,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,네 몸의 아주 작은 곳도 정확히 맞힐 수 있다더군. 한 방에 하나씩 말이야.,42,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,"이런 이런. 그렇게 놀랄 것 없어. 생각해 봐. 나는 악당이고, 너는 경찰이야. 결코 사이좋게 지낼 수 없는 사이라고. 생겨먹은 대로 살아야지.",80,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,1,우리가 뭘 어쩌겠어.,11,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,"그러니까 내 입장도 조금 이해가 되지? 그냥 묶여 있으면 돼. 내가 죽여줄게. 참, 그전에 고문을 좀 할 거야. 귀 하나를 자르고... 둘 다 자를까?",84,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,1,아무튼 죽이는 건 변함 없지만.,17,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,벌써 기절하면 어떡해. 지금부터가 재미있는데 말야.,28,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,"울지 마, 돼지야. 이건 시작일 뿐이야.",22,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,오래 버틸수록 많이 아플 거야.,17,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,적당히 끝내줄 줄 알았어?,14,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,아내가 있나? 여자친구는? 널 처리하고 내가 가서 만나도 되겠지?,36,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,팀? 상황이 어때? 그를 찾았어?,18,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,어쩌면요.,5,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,무슨 뜻이야?,7,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,걱정 마요. 거의 다 왔어요. 다시 연락할게요.,26,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,어서! 빨리 서둘러!,11,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,제대로 됐는지 확인하는 중이라고.,18,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,할리는 완전히 흥분상태군. 좀 전에 배트맨을 잡았잖아.,30,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,"그래, 그런데 누가 배트맨을 구하러 오기라도 하면 어쩌지?",32,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,뭐? 그 꼬마 말이야? 그까짓 녀석은 얼마든지 밟을 수 있어.,34,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,캣우먼은? 가끔 배트맨을 도와주잖아.,20,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,그년도 하나도 안 무서워.,14,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,난 무서워. 그러니깐 이걸 확실히 할 거야,23,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,빨리해. 밤새 할 거야?,13,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,어떻게 하는지는 알고 하는 거야?,18,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,이렇게 오래 있을 줄 알았으면 읽을 거라고 챙겨올 걸 그랬네.,34,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,시끄러워. 나 일하고 있는 거 안 보여?,22,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,어디 갈 데라도 있나 보지?,15,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,네가 대신할래?,8,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,덤벼! 머리를 내밀기만 해봐. 날려줄 테다!,24,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,"누군지 모르겠지만, 가까이 오지 마!",20,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,왜 그래? 나한테 덤비는 게 무섭나?,20,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,젠장! 이봐!,7,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,총이 왜 이러지?,9,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,문제없어?,5,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,아직은요. 걱정 마세요. 누구든 여기로 오면 후회하게 만들 겁니다.,37,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,그래야지. 나머지 녀석들하고는 연락이 끊겼거든. 맘에 안 들어.,35,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,신경 쓰지 마세요. 제가 녀석을 죽이기만 하면 해결될 겁니다. 그리고 나면 만날 수 있을까요?,52,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,뭐?,2,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,아니에요.,5,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,나를 어떻게 해 볼 수작이야?,16,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,"그게, 아니라... 저는 그냥 순수하게 도와드리고 싶은 마음에...",37,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,우리 조커 씨가 얼마나 대단한 사람인지 알기나 하고 그런 소릴 하는 거야? 세상 최고의 남자라고. 아직도 보고 싶어 죽겠는데...,72,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,1,너 따위가 감히 그 자리를 넘봐?,18,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,"아뇨, 그게... 오해하신 겁니다.",19,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,오해가 아닌 것 같은데.,13,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,정말이에요.,6,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,"시킨 대로 잘 해내면 용서해 주지. 실패했다간 그냥 두지 않을 거야. 아, 조커 씨. 저런 멍청이들을 어떻게 다루었나요?",67,w,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,이봐? 거기 있어? 무슨 일이야?,18,w,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,대체 되는 일이 하나도... 뭐가 문제야? 이봐! 누군지 몰라도 거기 있는 거 다 알아! 듣고 있어? 거기 있는 거 안다고. 하지만 너무 늦었어.,81,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,"이봐, 긴장 풀어. 우린 안전해. 우리가 여기 있는 줄 아무도 모른다고. 비밀 기지잖아, 안 그래?",55,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,배트맨은 어쩌고? 같이 다니는 그 꼬마도 그렇고.,27,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,배트맨이 조커를 죽인 이후로는 아직 잠잠해.,24,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,"이봐, 배트맨이 조커를 죽인 게 아냐. 수용소에서 직접 투약한 약 때문에 죽은 거라고. 조커 얼굴이 어땠는지 봤잖아.",65,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,내가 들은 얘긴 다르던데.,14,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,잘못 들은 거겠지.,10,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,할리한테 들었단 말야. 할리가 직접 봤으니까 잘 알 거 아냐.,34,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,할리는 못 봤어. 내가 극장 밖에서 할리랑 같이 있었거든. 배트맨이 조커를 들고 나왔지.,49,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,정말?,3,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,내가 궁금한 건 클레이페이스야. 어떻게 조커가 박쥐를 속였을까?,35,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,가끔은 네 머리로 이해할 수 없는 일도 있는 거야.,28,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,갑자기 생각났는데. 배트맨이 들고 나온 사람이 클레이페이스일 수도 있잖아?,41,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,말이 되는 소리를 해라. 그런 멍청한 생각이 어디 있어? 이게 무슨 예능 프로그램인 줄 알아?,52,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,하지만 조커가 둘이 되지 말라는 법도 없지. 맘대로 생각해. 뭔가 큰 게 움직이고 있어. 느낌이 온다고.,58,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,박쥐하고 5분만 있게 해 주면 조커의 복수를 해줄 수 있는데 말이야.,38,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,저 위에 있잖아. 뭘 망설이는 거야?,20,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,망설이는 거 없어.,10,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,그럼 해봐. 당당하게 방으로 들어가서 배트맨을 혼내주라고. 우리는 지켜볼게.,42,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,거기까지 가는 건 도와줄게.,15,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,"아냐, 기다릴 수 있어. 할리도 계획이 있잖아. 내가 방해하면 어떡해. 안 그래?",45,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,왠지 겁먹은 것 같은데?,13,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,아냐. 그냥 얘기가 그렇다는 거지.,19,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,"그래, 맞아.",7,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,이게 누구신가!,8,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,꼬마 로빈이 다시 나타나셨군.,16,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,혼날 준비가 됐나? 꼬마?,14,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,상관없어.,5,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,즐거운 시간이 될 거야. 날개를 부러뜨리고 목도 비틀어주지.,33,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,이리 와서 놀아보자!,11,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,겁먹지 마. 세게 때리지 않을 테니까!,21,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,"겁쟁이로군, 로빈?",10,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,"내 말이 들리니, 꼬마 새야?",16,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,기분이 어때? 배트맨은 자기가 죽어간다는 걸 알고 있을까? 그래야지. 조커 씨의 기분을 똑같이 느껴야 해.,59,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,그래서 내가 이 비밀 방에서 지켜보고 있는 거야. 절대로 우리를 찾아내지 못해. 여기에 조선소가 있다는 건 꿈에도 모를 테니까. 안 그래?,77,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,저기... 할리... 방금 말해버린 것 같은데요...,29,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,"방금 말한 건 못 들은 걸로 해줘. 그냥... 농담이었거든. 그래, 농담이었어. 안녕.",48,w,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,이 폭탄은 익숙한 구조로 되어 있군.,20,w,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,이걸 해체하고 조사해야겠어.,15,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,그럴 줄 알았어. GCPD에서 지난 주에 도난당한 폭발물을 이용해 만든 폭탄이야.,45,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,할리 퀸이 작동 주파수를 바꾸지 않았군.,22,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,이 주파수에 연결된 다른 물체를 찾을 수 있도록 가면에 달린 장치를 조정해야겠어.,45,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,"이거야! 너랑 나, 그리고 여기 전체를 하늘 높이 날려버릴 수 있는 유일한 물건이지.",47,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,그게 오는 걸 못 본 줄 알았지!,18,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,겨우 이 정도야? 멍청하긴!,15,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,뭐야? 내가 그렇게 바보 같은 줄 알아?,22,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,포기해. 날 잡을 순 없어!,15,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,그냥 포기해. 어차피 넌 안 돼!,18,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,조커 씨는 그렇게 쓰러지지 않아. 나도 마찬가지고!,28,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,"이제 너랑 나, 폭탄만 남았구나! 박쥐 대가리야!",27,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,뭐야? 날 그렇게 쉽게 막을 수 있을 거라 생각했어? 나는 그렇게 생각 안 해. 내 폭탄도 그렇고!,55,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,"완벽해! 너는 여기서 죽을 거고, 나는 조커 씨와 영원히 함께 하는 거야!",41,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,이리 와! 날 막아 보라고! 덤벼!,19,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,"왜 그렇게 꼬였어? 내 눈을 보고 미안하다고 사과하는 게 두려워? 그럴 마음은 없는 모양이군. 여기서 끝이다, 박쥐야!",66,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,넌 여기서 불타 죽을 거야!,15,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,조커 씨가 지금 네 꼴을 보면 크게 웃었을걸! 죽어가는 널 보면서 말야!,40,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,마음에 안 들어.,9,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,알아. 하지만 어쩔 수 없잖아. 조커가 죽고 나서 할리는 미쳤어.,36,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,그전부터 미쳐 있었지.,12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,"맞아, 그런데 이제는 더 미쳤어. 복수를 하겠다잖아.",29,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,적어도 박쥐는 잡았지. 녀석이 죽으면 할리가 좀 진정될까?,32,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,아닐걸. 할리는 완전히 맛이 갔어. 미친 복수를 위해 우리를 다 죽이려 할지도 모르는 일이지.,52,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,1,그런 말도 안 되는 일을 하려고 한 인간이 옛날에도 있었잖아.,34,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,맞는 말이야. 우리도 계획을 세워야 해. 상황이 안 좋게 돌아가면 여기서 나갈 수 있게 말이야.,53,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,"안 좋아져? 조커는 죽고, 할리는 미쳤고, 우리는 아직 이 지독한 곳에 갇혀 있어. 여기서 더 안 좋아질 수가 있다는 거야?",69,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,진짜 바닥은 아무도 모르는 거야.,18,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,이게 누구야?,7,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,배트맨의 꼬마 조수가 나타나셨군. 왜 왔지? 배트맨이 보고 싶어서?,37,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,뭘 하려는 거야? 겁쟁이 주제에!,18,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,할리 소식 좀 들었어?,12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,아니. 아직 울고 있을걸.,14,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,빨리 대장을 뽑아야 할 텐데. 이러다 할리가 어떻게 될지 모르겠어.,37,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,그래서? 네가 대장이 되겠다고?,17,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,안 돼?,4,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,꿈도 야무지다.,8,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,내가 못할 이유라도 있어?,14,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,"네 능력이 뭔데? 프리즈는 미친 과학자에 프리즈 건도 있고, 투페이스는 불에 탄 동전으로 해결하고... 넌 뭐냐고?",64,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,나도 하나 만들면 되지.,13,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,잘해 봐. 추수감사절에 가족들을 죄다 죽이는 건 어때? 엄마가 칠면조를 태웠다는 이유로 말이야. 너는 새로운 칠면조를 사주기로 약속하고.,76,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,칠면조 맨? 괜찮은데.,12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,재미없으니까 닥쳐줄래? 널 불태워줄까?,21,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,"왜 그래, 칠면조 맨?",12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,골골 골골.,6,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,닥치라고 했지.,8,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,진정해. 그냥 장난이잖아.,14,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,"한 놈이라도 나를 칠면조 맨이라고 불렀다간, 주먹맛을 보여줄 거야.",37,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,정말로 다른 일을 진지하게 생각해 봐야 한다고.,26,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,이렇게 어둡고 축축한 터널에 다시 숨어 있게 될 줄은 생각도 못했어.,38,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,뭐 좀 찾았어?,8,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,없어. 온통 쓰레기뿐이야! 다른 데랑 똑같아.,25,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,계속 찾아봐. 뭔가 있을 거야. 돈이 있어야 해. 그게 여길 빠져나갈 수 있는 유일한 방법이란 말야.,56,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,있는지 없는지도 모르는 보물을 찾느라 시간을 낭비하는 바람에 다른 해결 방법까지 날려버렸어. 우린 망했다고.,60,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,"포기하지 마. 좋은 게 나올지도 몰라. 무기 상자를 찾아서 팔아넘기거나, 슈퍼 악당의 비밀 아이템이 나올지도 모르지. 안 그래?",71,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,"아니. 우린 여기서 죽고 말 거야. 할리가 완전히 미쳐서 우리 머리에 총알을 박든지, 다른 괴물이 나타나서 죽이겠지.",65,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,코드 하나를 확보했어. 2개가 더 필요해.,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,코드 하나만 더 있으면 할리 퀸의 보안 시스템을 뚫을 수 있어.,35,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,코드를 다 모았군. 다음은 할리 퀸이야.,22,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,코드가 없으면 경찰을 구할 수 없어.,20,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,코드가 없으면 무용지물이야. 코드를 먼저 찾아야 해.,29,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,어떻게 하면 좋을까? 놈들이 우리 부하들을 습격해서 제철소로 데리고 갔어. 성급히 다가갈 수도 없는 상황이야.,61,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,내가 처리하지.,8,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,괜찮겠나? 할리는 자네를 노리고 있어. 함정일지도 몰라.,31,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,물러나서 아무도 다치지 않게 하시오. 나머지는 내가 처리하지.,34,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,지쳐 보이는군.,8,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,자신을 탓하지 마. 자네 잘못이 아니잖나.,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,이 일이 정리되면 다른 문제에 대해 얘기 좀 하지. 기억하고 있겠지?,38,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,거기를 확실하게 지키고 있도록. 그 미친 여자가 빠져나오게 하면 안 돼. 알았나?,45,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,할리 퀸 말인가?,9,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,저 무전기는 경찰 장비야.,14,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,이 주위에 단서가 될 만한 게 있을 거야. 어디로 끌려갔는지 알아낼 수 있을 거야.,46,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,경찰이 흘린 피로군.,11,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,이 단서를 추적해서 어디로 갔는지 알아내야 해.,26,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,퀸의 부하들이 실종된 경찰에 대해 얘기하고 있어. 그들이 여기 있었다면 추적할 단서가 될 만한 게 있을 거야.,61,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,고든 청장이다. 모든 대원은 들어라. 지금부터 아캄시는 폐쇄됐다. 우리는 실종된 대원들을 찾으려 최선을 다하고 있다.,65,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,모든 GCPD 대원은 즉시 퇴각하라. 당장. 영웅 흉내는 필요 없다. 알겠나? 이미 많은 대원을 잃었다.,58,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,"SWAT 팀이 주위에 배치됐으며, 바다로 통하는 출구도 봉쇄된다. 그 여자가 누구도 해칠 수 없도록 하라.",59,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,"실례합니다, 청장님.",11,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,"지금은 때가 아니군요, 베일 양. 이봐! 이 기자 분을 데려가. 당장.",39,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,배트맨이 아캄시에 있나요? 이 봐요! 저한테 손대지 말아주세요! 무슨 비밀이라도 있나요? 뭘 숨기는 거에요?,60,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,"26호, 보고하라.",10,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,"여기는 71호, 10-14, 웨인 대로에 있다. 반복한다. 10-14, 웨인이다.",45,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,모든 대원은 보고하라.,12,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,시청에 10-10 상황이 의심된다.,19,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,10-54는 현재 고담 병원이다.,18,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,"알았다, 963호. 현재 위치를 보고하라.",23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,"상황실, 현재 위치에서 10-12 상황 발생. 지원을 요청한다.",35,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,"총격이다. 대원이 쓰러졌다, 대원이 쓰러졌다! 당장 지원을 보내라!",37,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,현재 위치에서 10-16 상황이 발생한 듯하다. 5번가와 주 도로에서 용의자를 쫓는다.,48,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,"용의자가 쓰러졌다. 반복한다, 용의자가 쓰러졌다.",27,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,지원 팀은 어디 있나?,12,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,"상황실, 나무에 고양이가 걸렸다. 주인은 거의 이성을 잃었다. 지시를 바란다.",43,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,"상황실, 밀러 교차로에 다수의 차량이 뒤엉켜 있다. 구급 팀을 당장 보내라. 밀러에서 10-53 상황이다.",59,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,왜 우리가 여기 있는 거야? 이 멍청한 스위치를 지키려고? 여기는 비밀 기지라면서? 누가 여길 찾아오겠어?,59,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,배트맨?,4,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,"그래, 맞아. 그래도 이건 부술 수 없을걸? 게다가 조커가 죽은 이후로는 나타난 적도 없다던데? 아마 죄책감을 느끼나 봐.",68,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,배트맨이 조커를 죽인 걸까?,15,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,"아니, 그럴 녀석이 아니야.",15,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,변하지 않는 건 없어. 둘이 친구 사이는 아니었잖아.,29,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,그렇지. 아무튼 여기 틀어박혀서 퀸의 명령에 따라 멍청한 스위치나 지키고 있다는 건 변함이 없군.,54,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,안 그랬다간 퀸이 우리 머리에 총알을 박았을 거라고 생각해 봐.,35,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,그럴싸한 이유로군.,10,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,경찰들은 어디로 갔지?,12,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,할리가 옮겼어.,8,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,어디로?,4,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,어디긴 어디겠어?,9,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,"아, 그 비밀...",10,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,"조용히 해, 멍청아.",11,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,뭐?,2,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,아무도 그 사실을 알아선 안 돼. 생각해 보라고. 누군가 마이크로 이 얘기를 엿듣고 있을지 몰라. 어쩌면 배트맨일 수도 있지.,70,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,1,할리한테 끌려가서 박살 나고 싶어?,19,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,배트맨이 여기 있을까?,12,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,그야 모르지. 누가 알겠어?,15,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,글쎄. 조커가 죽은 뒤로는 잠잠해졌다던데.,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,조커를 죽인 다음부터 말이야?,16,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,그야 모르지. 배트맨은 사람을 죽이지 않잖아?,25,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,난 거기 있었어. 배트맨이 극장에서 대장을 안고 걸어나오는 모습을 봤지.,40,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,자기가 죽인 걸 인정하는 듯한 표정이었어.,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,할리는 주저앉았어. 그런 적은 처음이었지.,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,그래도 배트맨이 대장을 죽였다고는 생각 못 하겠어.,28,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,"네 생각이 어떤지는 중요하지 않아. 할리는 경찰들을 붙잡았고, 온갖 미친 짓은 다 하고 있어.",52,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,1,할리가 다른 놈들한테 화풀이하고 있는 게 다행이지. 안 그래?,34,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,이제 안전하오.,8,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,"휴, 이렇게 반가울 수가.",14,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,무슨 일이 있었지? 다른 사람들은?,19,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,습격을 당했어요. 제철소 밖으로 끌려나와 두들겨 맞았습니다. 다른 경찰들은 어딘가로 보냈고 저는 여기로 데려왔어요.,64,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,내가 찾겠소. 여기 숨어서 기다리시오.,21,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,괜찮아요? 할 말 없나요? 그럼 여기서 기다릴게요.,28,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,고마워요. 놈들한테 죽는 줄 알았어요.,21,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,구해줘서 고마워요.,10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,저기 경찰이 있군.,10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,이제야 속이 시원하네!,12,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,배트맨! 놈들을 박살 내요!,15,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,"이런, 아프겠는데!",10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,계속 떠들어 보시지! 뭐가 문제야? 좀 아픈 모양이지?,30,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,어서 구해줘요!,8,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,뭘 기다려요? 어서 구해줘요!,16,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,살려줘요!,5,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,살려줘!,4,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,누구 없어요!,7,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,도와줘요!,5,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,비키 베일이 폐쇄된 아캄시 바깥에서 생중계로 보도합니다. 몇 주전 커다란 사건으로 고담시를 뒤흔든 이곳이 또다시 혼돈에 빠졌습니다.,73,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,"몇 분 전, 배트맨이 고든 경찰청장과 얘기를 나누는 장면을 목격했습니다. 무슨 얘기를 나눈 걸까요?",55,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,몇 명의 경찰관이 실종됐으며 아캄 건물 외부에서 목격되었다는 보고를 들었습니다. 할리 퀸이 연관된 것이 확실시되고 있습니다.,69,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,"퀸은 조커가 죽던 날 밤, 아캄시에서 이송되었습니다. 시에 보고된 정신 분석 결과를 그대로 인용하자면, ""크나큰 상실감에 빠진 상태""라고 합니다.",81,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,"퀸은 3일 전에 임시 수용 시설에서 탈출했습니다. 지금은 제가 있는 이곳의 바로 뒤에 있는 것 같습니다. 스튜디오, 나와주세요.",71,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,"제발, 이럴 것까진 없잖아.",15,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,물론 이럴 것까진 없지. 하지만 멈추진 않을 거야. 미친 인간의 부하 노릇을 하는 게 얼마나 힘든지 알기나 해? 질문도 할 수 없다니까?,76,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,그래. 그런 미친년이 소리 지르는 걸 그냥 듣고만 있는 게 좋겠어?,37,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,"맞아, 짜증 나는 일이지. 하지만, 의자에 앉아서 도넛이나 처먹는 것만큼 하겠어? 그게 진짜 짜증 나는 일이겠지.",63,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,그래서 게임 좀 하려고.,13,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,"원래는 ""죽은 경찰 엉덩이에 꼬리 달기"" 게임을 하려고 했는데, 더 좋은 생각이 났어.",48,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,피냐타 터트리기를 하는 거지!,16,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,"이런, 세상에! 사람 살려!",15,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,네 배 안에 뭐가 들었는지 좀 봐야겠어. 사탕이 없으면 정말 실망스러울 거야.,43,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,배트맨은 오래 버티지 못할 거야. 빨리 꺼내야 해.,28,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,배트맨이 갇힌 곳에 산소가 부족해지고 있어. 서둘러야 해.,32,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,부서지지 않는 유리야. 다른 방법을 찾아야 해.,26,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,유리가 너무 두꺼워. 배트맨을 구하려면 다른 방법을 찾아야 해.,35,w,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,이 문은 잠겨 있어. 다른 길을 찾아야 해.,24,w,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,이쪽으로는 지나갈 수 없어. 문을 용접해 놨어.,26,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,배트맨이 근처에 있어. 꼭 찾아야 해.,21,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,배트맨이 아직 살아있다면 내가 도와야 해. 할리가 도구를 다 빼앗았을 거야.,42,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,도구 벨트의 방어 시스템 덕분에 적들이 차지할 수는 없어. 배트맨이 근처에 있어야 할 텐데. 어서 찾아야 해.,61,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,배트맨을 찾아야 해.,11,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,대체 어디지? 배트맨은 여기 어딘가에 있을 거야.,27,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,"브루스, 어디 있는 거예요?",15,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,젠장. 저기 갇혀 있군. 명상에 빠진 상태인 것 같아. 공기가 줄어들고 있군. 시간이 별로 없어.,54,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,배트맨이라면 어떻게 했을까? 단서를 찾기 전에는 떠날 수 없어.,35,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,할리 퀸을 찾지 않으면 배트맨이 저기서 죽을지도 몰라.,30,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,할리가 만든 조커상 때문에 배트맨에 가까이 갈 수가 없군.,32,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,보안 장치가 동상을 제어하는 모양이군. 키카드를 찾지 않으면 배트맨이 죽을 거야. 할리 퀸을 찾아서 알아내야겠어.,63,w,
-Speech_PDLC_SEQ_BM_HQ_END_01,0,내놔!,3,w,
-Speech_PDLC_SEQ_BM_HQ_END_02,0,"잡아 보라지, 멍청이. 안 그러면... 재미 없을...",30,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,이제 안전해.,7,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,"그렇지 않을걸, 박쥐 대가리야.",17,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,경찰에게 작별인사나 하시지.,15,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,아팠어? 이걸 어쩌나!,12,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,"얘들아, 가라.",8,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,뭐 하는 거지?,8,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,"서둘러, 멍청이들아.",11,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,할리를 열 받게 하지 마.,14,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,찾았어요.,5,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,세상에. 무사한 거야?,12,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,퀸의 함정에 걸렸어요.,12,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,그럼 어서 빼내.,9,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,"여길 보니, 우리 생각보다 훨씬 미친 것 같군요. 이 지역을 조사해서 배트맨을 구할 방법을 찾아볼게요.",57,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,저리 가!,5,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,키카드를 내놔!,8,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,"절대 못 찾을 거다, 멍청아!",16,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,정말?,3,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,안 돼! 내 거야! 이거 놔!,16,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,원하신다면.,6,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,왜 이렇게 오래 걸렸지?,13,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,고마워라는 말은 몰라요?,13,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,경찰한테 무슨 일이 생긴 거야?,17,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,글쎄요.,4,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,"네 걱정이나 하는 게 좋을걸, 박쥐 대가리야. 경찰들은 곧 죽을 거야. 너도 마찬가지고.",49,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,너는 경찰들을 구해. 나는 폭탄을 처리하겠어.,25,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,"어디 잘 해봐, 얼간이들.",14,w,
-Speech_PDLC_THUG1_Random_COLD_01,0,지겨워. 온몸이 꽁꽁 얼었잖아.,17,w,
-Speech_PDLC_THUG1_Random_COLD_02,0,그냥 후딱 처리하고 아캄시를 나가면 안 될까? 얼어 죽겠어.,33,w,
-Speech_PDLC_THUG1_Random_COLD_03,0,얼마나 더 추워야 우리가 코트를 받을 수 있는 거야?,29,w,
-Speech_PDLC_THUG1_Random_COPS_01,0,어쨌든 저 경찰들은 죽을 거야.,17,w,
-Speech_PDLC_THUG1_Random_COPS_02,0,경찰은 맘에 안 들어. 할리가 제대로 혼내줬으면 좋겠군.,31,w,
-Speech_PDLC_THUG1_Random_COPS_03,0,어떻게 나한테 걸리는 놈은 한 마리도 없는 거야?,27,w,
-Speech_PDLC_THUG1_Random_STUFF_01,0,배트맨은 감히 얼굴을 내밀지 못하는군.,21,w,
-Speech_PDLC_THUG1_Random_STUFF_02,0,놈들이 뭐라든 신경 안 써. 배트맨이 조커를 죽인 거야. 다 알아.,37,w,
-Speech_PDLC_THUG1_Random_STUFF_03,0,"어서, 할리. 돼지들을 처리하고 여기서 나가잔 말이야.",30,w,
-Speech_PDLC_THUG1_Random_STUFF_04,0,할리가 다시 데이트를 시작하게 될까?,20,w,
-Speech_PDLC_THUG1_Random_STUFF_05,0,배트맨이나 로빈 같은 놈들을 만나면 머리에 총구멍을 내줘야지.,34,w,
-Speech_PDLC_THUG1_Random_STUFF_06,0,어서 빨리 여기서 나가고 싶어 미치겠어.,22,w,
-Speech_PDLC_THUG2_Random_COLD_01,0,여기는 여전히 춥군.,11,w,
-Speech_PDLC_THUG2_Random_COLD_02,0,할리를 죽이면 따뜻한 옷을 받을 수 있을까?,24,w,
-Speech_PDLC_THUG2_Random_COLD_03,0,이년 때문에 미치겠네. 추워 죽겠어.,20,w,
-Speech_PDLC_THUG2_Random_COPS_01,0,빨리 경찰들을 처리하고 여기서 나가는 게 어때?,26,w,
-Speech_PDLC_THUG2_Random_COPS_02,0,그 멍청한 경찰들은 제 발로 잡힌 셈이야. 앞으로 겪을 일도 다 놈들 탓이지.,43,w,
-Speech_PDLC_THUG2_Random_COPS_03,0,경찰들을 더 밀어넣어서 잡히게 만들 만큼 고든이 멍청하진 않아.,35,w,
-Speech_PDLC_THUG2_Random_STUFF_01,0,이거 예감이 안 좋은데.,13,w,
-Speech_PDLC_THUG2_Random_STUFF_02,0,할리는 아직도 날뛰고 있어. 괜히 자극하고 싶지는 않아.,31,w,
-Speech_PDLC_THUG2_Random_STUFF_03,0,내 생각엔 말이야. 할리는 도움이 필요해. 이딴 복수는 다 때려치워야 한다고.,43,w,
-Speech_PDLC_THUG2_Random_STUFF_04,0,"이봐, 스트레인지의 흔적을 발견한 것 같은데. 저거 그 녀석 귀 아냐? 아니잖아. 그냥 썩은 고기로군.",57,w,
-Speech_PDLC_THUG2_Random_STUFF_05,0,여기서 나가고 싶어. 제발.,15,w,
-Speech_PDLC_THUG2_Random_STUFF_06,0,아직도 조커가 죽었다는 게 믿기질 않아. 제대로 보지도 못했어.,35,w,
-Speech_PDLC_THUG3_Random_COLD_01,0,그 미친년은 옷을 좀 더 따뜻하게 만들 생각은 안 하는 걸까?,34,w,
-Speech_PDLC_THUG3_Random_COLD_02,0,너무 추워.,6,w,
-Speech_PDLC_THUG3_Random_COLD_03,0,어떻게 맨날 이렇게 추울 수 있지?,19,w,
-Speech_PDLC_THUG3_Random_COPS_01,0,저 경찰들은 배트맨을 잡으려는 함정일 뿐이야.,25,w,
-Speech_PDLC_THUG3_Random_COPS_02,0,할리는 벌써 경찰들을 죽여버렸을지도 몰라.,23,w,
-Speech_PDLC_THUG3_Random_COPS_03,0,아캄시에 들어올 만큼 멍청한 경찰이라면 고문을 당해도 싸지.,33,w,
-Speech_PDLC_THUG3_Random_STUFF_01,0,조커가 죽은 뒤로 할리는 완전히 돌아버렸어.,24,w,
-Speech_PDLC_THUG3_Random_STUFF_02,0,"비케 베일이 아직도 여기서 취재를 하고 싶어 하다니, 대단하군.",35,w,
-Speech_PDLC_THUG3_Random_STUFF_03,0,다른 악당들은 이제 여기 없는 건가? 다 떠난 거야?,29,w,
-Speech_PDLC_THUG3_Random_STUFF_04,0,여기가 정말 싫어. 조만간 여길 뜰 거야.,23,w,
-Speech_PDLC_THUG3_Random_STUFF_05,0,조커가 죽다니. 믿을 수가 없어.,18,w,
-Speech_PDLC_THUG3_Random_STUFF_06,0,조커는 똑똑한 인간이야. 죽지 않는다고. 그건 클레이페이스였거나 마네킹이었을 거야. 틀림없어.,52,w,
-Speech_PDLC_THUG5_Random_COLD_01,0,얼어 죽겠네.,7,w,
-Speech_PDLC_THUG5_Random_COLD_02,0,여기서 더 오래 있다간 틀림없이 동상에 걸릴 거야.,28,w,
-Speech_PDLC_THUG5_Random_COLD_03,0,"여름은 아직 멀었나? 이런, 망할 눈이 또 내리잖아.",29,w,
-Speech_PDLC_THUG5_Random_COPS_01,0,내가 경찰을 죽이면 안 되는 이유라도 있나?,24,w,
-Speech_PDLC_THUG5_Random_COPS_02,0,"할리가 경찰들을 이렇게 오래 살려두다니, 놀랍군.",27,w,
-Speech_PDLC_THUG5_Random_COPS_03,0,할리는 완전히 미쳐가고 있어. 그 경찰들은 살아남지 못할 거야.,35,w,
-Speech_PDLC_THUG5_Random_STUFF_01,0,내가 어쩌다가 다시 여기로 온 걸까?,20,w,
-Speech_PDLC_THUG5_Random_STUFF_02,0,빌어먹을 아캄시.,9,w,
-Speech_PDLC_THUG5_Random_STUFF_03,0,여기에는 온통 안 좋은 기억뿐이야. 배트맨이 조커의 시체를 들고 나오던 장면이 떠오르는군.,50,w,
-Speech_PDLC_THUG5_Random_STUFF_04,0,할리가 정말 그걸 손에 넣다니.,17,w,
-Speech_PDLC_THUG5_Random_STUFF_05,0,프리즈는 어떻게 됐을까?,13,w,
-Speech_PDLC_THUG5_Random_STUFF_06,0,브루스 웨인이 여길 살아 나갈거라고 누가 생각이나 했겠어?,32,w,
+Speech_PDLC_DEATH_01,0,이런! 다 죽었네. 그럼 누가 배트맨을 구해주지?,27,w,BANK:3450D742
+Speech_PDLC_DEATH_02,0,"딱하게 됐구나, 새 대가리야.",16,w,BANK:1D813D10
+Speech_PDLC_DEATH_03,0,조커 씨를 죽인 벌이야.,13,w,BANK:358BD18D
+Speech_PDLC_DEATH_04,0,좋아. 좀 아파 보라고!,13,w,BANK:3FC89D7F
+Speech_PDLC_HARLEY_HEADS_01,0,날 내버려둬! 듣고 있어? 날 내버려 두라고!,25,w,BANK:06DD46DC
+Speech_PDLC_HARLEY_HEADS_02,0,뭐? 귀찮게 하지 말라고 몇 번을 말해야 알아듣겠어? 나한테는 시간이 좀 필요할 거라고 의사가 그랬잖아. 조커 씨를 정리할 시간이 필요하다고...,81,w,BANK:1561699A
+Speech_PDLC_HARLEY_HEADS_03,0,정말 멍청하구나? 방해하지 말란 말이야.,22,w,BANK:3A79E081
+Speech_PDLC_HARLEY_HEADS_04,0,"이봐, 멍청아! 그래, 너 말야! 나는 혼자 있고 싶어.",31,w,BANK:220BE18A
+Speech_PDLC_HARLEY_HEADS_04,1,"세상에서 가장 좋은 기막힌 계획을 세웠는데, 이렇게 자꾸 방해하면 그 계획을 완성할 수가 없거든.",54,w,BANK:220BE18A
+Speech_PDLC_HARLEY_HEADS_05,0,"버튼 누르는 게 재미있었나 모르겠다, 이 얼간아. 이제 리스트가 완성됐어. 나랑 조커 씨를 열 받게 한 인간들의 목록 말이야.",70,w,BANK:11B1EAA2
+Speech_PDLC_HARLEY_HEADS_05,1,그런데 이제 조커 씨가 없잖아... 네가 그 대가를 치르게 하고 말 거야!,41,w,BANK:11B1EAA2
+Speech_PDLC_HQ_PA_bombsdeactivated_01,0,"기분 좋아 어쩔 줄을 몰라 하는구나, 박쥐 대가리야.",29,w,BANK:28DF6670
+Speech_PDLC_HQ_PA_bombsdeactivated_02,0,착각하지 마! 아직 끝나지 않았거든. 날 막을 순 없어! 그렇게 두지 않을 거야!,45,w,BANK:2019671A
+Speech_PDLC_HQ_PA_bombsdeactivated_03,0,깜짝 선물을 준비했지. 조커 씨도 만족할 거야. 지금 여기에 같이 있거든. 과연 날 찾을 수 있을까?,56,w,BANK:29CC4567
+Speech_PDLC_INTERROGATION_Harley01_01,0,코드를 내놔! 당장!,11,w,BANK:3A19CD9A
+Speech_PDLC_INTERROGATION_Harley01_02,0,제발 때리지 말아요! 여기 있어요.,19,w,BANK:0E16764A
+Speech_PDLC_INTERROGATION_Harley01_03,0,잘 자라.,5,w,BANK:34D2DDDE
+Speech_PDLC_INTERROGATION_Harley02_01,0,코드를 내놔. 안 그러면 많이 아플 거야.,23,w,BANK:3FC2900F
+Speech_PDLC_INTERROGATION_Harley02_02,0,여기 있어요. 시키는 대로 할게요.,19,w,BANK:3BBD0720
+Speech_PDLC_INTERROGATION_Harley02_03,0,너무 늦었어.,7,w,BANK:0A97788B
+Speech_PDLC_INTERROGATION_Harley03_01,0,"어서, 코드를, 내놔.",12,w,BANK:09A03AC8
+Speech_PDLC_INTERROGATION_Harley03_02,0,"네, 그럴게요. 보세요. 시키는 대로 하잖아요.",26,w,BANK:31E0BDD8
+Speech_PDLC_INTERROGATION_Harley_Security_01,0,저 문을 통과하려면 어떻게 해야 하지? 거짓말하면 재미없을 거야.,36,w,BANK:28EC6B7E
+Speech_PDLC_INTERROGATION_Harley_Security_02,0,"오, 이런. 할리가 믿을 만한 녀석들한테 코드 카드를 줬어요. 들어가려면 코드 3개가 필요해요.",53,w,BANK:0E3CA115
+Speech_PDLC_INTERROGATION_Harley_Security_02,1,녀석들이 어디 있는지 알려줄게요. 때리지 마세요!,27,w,BANK:0E3CA115
+Speech_PDLC_INTERROGATION_Harley_Security_03,0,최선을 다하지.,8,w,BANK:1661C510
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,"자, 이제 널 어떻게 해줄까?",16,w,BANK:0CFB0A18
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,"조커 씨라면 어떻게 했을까? 너를 조각조각 잘라서 파이로 만들어 보육원에 보냈을까? 재밌겠지? 네 생각은 어때, 돼지야?",67,w,BANK:11A42958
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,웃기지 마!,6,w,BANK:1B413E9D
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,"이런, 나한테 그런 식으로 말하면 안 될 텐데. 사랑하는 사람이 잔인하게 죽는 바람에 외상 후 스트레스라는 게 생겼거든.",67,w,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,1,"의사가 그러는데, 어쩌면 자제할 수 없을 정도로 미쳐 날뛰거나 무차별적인 폭력을 휘두를지도 모른다고 했어. 불쌍하지 않아?",68,w,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,넌 미쳤어! 조커는 대가를 치른 것뿐이야!,23,w,BANK:21835574
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,"뭐? 날 정말 미치게 하려고 작정했어? 죽여버릴 거야. 조커 씨를 위해서라도 네 혀를 싹둑 잘라서... 아, 조커 씨... 왜 날 떠났나요? 왜요?",82,w,BANK:21CF58C7
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,포기해. GCPD가 들이닥치면 너흰 다 죽는 거야.,28,w,BANK:36260CF0
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,"오, 그래? 근데 그럴 일은 절대 없어.",22,w,BANK:25AB0F91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,미쳤군!,4,w,BANK:223C4C91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,미치다니? 난 조커를 잃었어. 잊은 건 아니겠지.,27,w,BANK:2E74A68C
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,"닥쳐, 이 멍청이들아! 나 지금 생각 중인 거 안 보여?",31,w,BANK:2147C250
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,슬픈가 보지?,7,w,BANK:33E8504A
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,그 입 다물지 못해? 아직 살려두는 걸 다행으로 알아!,30,w,BANK:3285C44E
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,이 얼간이는 대체 누구야?,14,w,BANK:3F07FBC6
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,로빈이다! 죽여!,9,w,BANK:08834764
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,"안녕하십니까, 고담 시민 여러분. 비키 베일입니다. 아캄시에서 생중계로 보내드립니다.",47,w,BANK:1CE2DF4F
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,"할리 퀸과 GCPD 사이의 대립은 이틀째를 맞고 있습니다. 조금 전, 고든 경찰청장에게 배트맨의 실종에 대해 질문해 보았습니다.",71,w,BANK:35F25615
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,"여기 상황은 아직 알 수 없습니다. 보시다시피, GCPD는 지역 사수를 위해 최선을 다하고 있습니다.",56,w,BANK:3FB17E30
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,"청장님, 배트맨이 아직 아캄시에 있는지 확인해 보셨나요?",31,w,BANK:187AE3DB
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,"베일 양, 지난번에 확인한 바로는, 배트맨은 제 관할에는 오지 않았습니다.",41,w,BANK:1AB41BB1
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,정말로요? 그의 활동을 비공식적으로 승인하지 않았다는 말씀이신가요? 그러면 조커의 시체는요? 지금 어디에 있는지 알려주시겠어요?,71,w,BANK:0109095C
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,그만 합시다. 기자들을 내 눈에 안 띄게 내보내.,27,w,BANK:3FA55924
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,이 사건은 2주 전 조커의 죽음에 대한 복수 때문에 발생했다는 소문이 있습니다. 아캄시는 또다시 폐쇄됐습니다.,61,w,BANK:0CB43903
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,"배트맨이 정말 저 안에 있다면 무사하길 바랍니다. 제가 겪어본 바로는, 아캄시는 완전히 무법지대나 다름없기 때문입니다.",66,w,BANK:08F5B15B
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,1,지금까지 비키 베일이었습니다.,16,w,BANK:08F5B15B
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,"바바라, 실종된 경찰들을 찾았어요. 퀸이 데리고 있어요.",31,w,BANK:1061F1F6
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,브루스의 흔적은?,9,w,BANK:0BF04A0D
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,"없어요. 계속 찾아볼게요. 할리가 경찰들에게 한 얘기를 들어보니, 무슨 계획을 꾸미고 있는 것 같아요. 경찰들은 일단 안전해요.",71,w,BANK:09CF74A5
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,조심해.,4,w,BANK:1D67E080
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,잘 될 거예요. 약속하죠.,14,w,BANK:3D8D3377
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,그럴까? 지금껏 이런 적은 없었어... 탈리아나 조커에 대해서는 얘기조차 안 했다고.,47,w,BANK:3016C7C9
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,일단 찾아서 도와주죠. 그게 우리 일이에요.,24,w,BANK:3E151B39
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,살려줘!,4,w,BANK:2C3FB341
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,"여기야, 바보들아!",10,w,BANK:351917F3
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,이 멍청이를 떼어 놓으라고!,15,w,BANK:0FF333A0
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,"잘 들어, 멍청이들아!",12,w,BANK:1FEE3B62
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,이 방을 잘 지켜줬으면 좋겠어. 아무도 못 들어오게 하라고. 무슨 수를 쓰든 상관없어. 날 실망시키지 마. 안 그러면 조커 씨가 싫어할 테니까 말야.,83,w,BANK:31D2C17C
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,"정말로 조커 씨가 아주 많이 화를 낼 거야. 너희를 다 죽일지도 몰라. 아니면 다리를 부러뜨리거나, 눈알을 뽑거나, 수류탄을 먹일 수도 있지.",79,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,1,농담 같아? 조커 씨는 그보다 더한 일도 했어. 그게 바로 조커 씨였지. 항상 확신을 가지고 움직였어. 그런데 이제는 나 혼자야.,72,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,2,너희는 여전히 멍청하고. 제발 나를 실망시키지 마!,28,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,"내려놔, 새 대가리야!",12,w,BANK:3A864242
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,어지럽단 말야!,8,w,BANK:1551B920
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,"찾아, 찾아, 찾으라고!",13,w,BANK:2FBA9A46
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,잘 감시해. 어딘가에 있어.,15,w,BANK:1119EF00
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,날 실망시키면 정말 화낼 거야.,17,w,BANK:2D3F8AC0
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,"놓치지 마, 어서 찾아!",13,w,BANK:3DC647C5
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,박쥐 친구일 뿐이야. 죽여 버려!,18,w,BANK:22949B2D
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,로빈! 혹시 못된 박쥐를 찾는 거야? 너무 늦었어!,28,w,BANK:2842A8B6
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,이건 다 조커 씨를 위해서야. 그분을 실망시키지 마.,29,w,BANK:31258CF4
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,누구든 비밀 기지에 들어오는 녀석이 있으면 죽여 버려.,30,w,BANK:0BE4C3A1
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,걱정 마. 이것도 다 계획의 일부니까.,21,w,BANK:1E4AF980
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,"떨지 말고 움직여, 얘들아. 수상하게 보이는 사람이 있으면 그냥 머리를 날려버리면 돼. 알았지?",53,w,BANK:341AB2E7
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,아캄 수용소 시절이 생각나네. 그땐 조커 씨와 함께였는데...,34,w,BANK:0F46A18D
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,"얘들아, 여기야! 멍청이들이 다 쓰러졌어!",23,w,BANK:2F936E8E
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,도와줘! 당장!,8,w,BANK:05165A14
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,멍청이들을 더 불러야겠네. 여기 있는 애들은 다 뻗어버렸어!,33,w,BANK:3E0B2BB7
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,로빈이다! 로빈이야!,11,w,BANK:1B33DD62
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,"저기 로빈이 있다! 저기, 저기라고!",20,w,BANK:32ED5D21
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,뭐 하는 거야? 녀석이 왔다고!,17,w,BANK:02D72AAD
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,"봐, 저쪽이야!",8,w,BANK:1459E194
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,꼼짝 말고 있어! 내가 죽여줄게!,18,w,BANK:0A018F03
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,대체 어디로 가려는 거야?,14,w,BANK:2E677029
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,고마워요. 배트맨이 나를 구하려다가 붙잡혔어요. 어디로 데려갔는지는 모르겠군요.,44,w,BANK:04C6B8C5
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,그년은 미쳤어요. 말도 안 되는 소리만 지껄이더군요.,29,w,BANK:1347A349
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,놈들을 제대로 두들겨 패줬나요?,17,w,BANK:213BBE7E
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,퀸은 배트맨이 곧 죽을 것처럼 말하더군요. 거짓말이죠?,30,w,BANK:14FEDDC6
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,고마워요. 당신이 로빈이군요. 더 작을 줄 알았는데.,29,w,BANK:3308A26F
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,배트맨은 아직 못 찾았나요? 무사해야 할 텐데.,26,w,BANK:2EFA1F36
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,아캄시에서는 아직 아무런 소식도 없습니다.,23,w,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,1,"몇 시간 전에 로빈이 아캄시로 들어가는 걸 목격했다는 제보가 있었지만, 지금까지는 확인되지 않고 있습니다.",59,w,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,2,만약 그게 사실이라면 배트맨은 어떻게 된 걸까요?,27,w,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,혹시 배트맨에게 정말 문제가 생긴 걸까요? 아니면 로빈의 단독 행동일까요?,41,w,BANK:225DF543
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,"기억하시겠지만, 그는 고담 병원 및 다른 몇 개의 병원에 나타났습니다.",39,w,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,1,바로 휴고 스트레인지의 계획이 TV 화면을 통해서 드러나던 날이었죠. 저는 당시 상황을 두 눈으로 직접 목격했습니다.,65,w,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,"이제야 밝혀진 사실이지만, 조커의 감염된 피가 병원으로 배달되어 환자들까지 감염시켰던 것입니다.",53,w,BANK:3EAD995B
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,하지만 배트맨이 치료제를 전달한 덕분에 조커의 계획에 희생될 뻔했던 사람들은 무사히 치료받을 수 있었습니다.,60,w,BANK:0C1693A9
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,"아캄시에서 배트맨을 만났을 당시, 그도 고통스러워 보였습니다. 배트맨도 조커에게 감염되었던 걸까요? 이제는 괜찮은 걸까요?",68,w,BANK:12A345BC
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,1,"그날 밤에는 배트맨이 대답하지 않았지만, 다시 만난다면 꼭 알아내도록 하겠습니다.",45,w,BANK:12A345BC
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,지금까지 비키 베일 쇼였습니다. 추가 소식이 들어오는 대로 다시 전해드리겠습니다.,45,w,BANK:04ADD246
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,"집어 봐, 집어 보라고!",13,w,BANK:32A46419
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,안 돼. 너무 위험하단 말야. 어떻게 되는지 봤잖아!,29,w,BANK:0545FB8B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,그냥 벨트야.,7,w,BANK:1E8DD783
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,"아니, 배트맨의 벨트지.",13,w,BANK:303B3C45
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,그래서? 그건 벨트 아닌가? 뭐야? 전기가 나와서 조금 짜릿할까 봐 겁나?,41,w,BANK:1EBD8D0B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,하지 마. 쟤 너 놀리려는 거야.,18,w,BANK:39BEBE5F
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,놀리는 거 아니거든!,11,w,BANK:1EFB40C5
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,그럴 줄 알았어!,9,w,BANK:05EE231D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,지난번에 저 벨트를 잡으려던 녀석이 5만 볼트짜리 전기에 감전됐단 말야.,40,w,BANK:2736E88B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,날 골탕먹이려 하다니! 네가 집어보지그래!,23,w,BANK:277DFCE1
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,사양할게. 위험한 물건인 거 맞아.,19,w,BANK:25AE3C7D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,배트맨은 죽은 목숨이야.,13,w,BANK:03F75FB3
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,배트맨이 죽으면 할리도 좀 진정하겠지?,21,w,BANK:233145C9
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,할리는 점점 더 미쳐가고 있어.,17,w,BANK:29422415
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,저게 얼마나 값어치가 있을 것 같아?,20,w,BANK:0266ACC7
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,"배트맨이 죽으면, 저건 내 거야. 매드 해터나 토이맨이 비싸게 쳐주겠지.",40,w,BANK:2DB04D10
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,"배트맨이 순순히 벨트를 포기하다니, 믿을 수가 없어.",29,w,BANK:018A0A64
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,그런데 그게 어떻게 여기 있지?,17,w,BANK:3DEC525E
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,우리가 박쥐를 잡았을 때 떨어졌어.,19,w,BANK:20F53EA6
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,부비트랩 같은 거라도 걸어 놨겠지.,19,w,BANK:0E23016A
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,"그럴 수도 있겠지, 배트맨은 똑똑한 놈이거든. 항상 속임수를 부리고 다니지.",42,w,BANK:32A4FD49
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,이제는 아냐. 퀸이 녀석을 잡았으니 곧 죽겠지. 간단해. 조커가 죽었잖아. 배트맨도 죽는 거야. 새로운 세상의 시작이야.,67,w,BANK:35D2952F
+Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,"여기 묶여 있어요, 배트맨.",15,w,BANK:1B70C703
+Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,"제발, 날 풀어줘요.",11,w,BANK:301E2D42
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,"울지 마, 돼지야. 아직은 살아 있잖아?",22,w,BANK:203204F5
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,"자, 오해는 마. 널 그냥 놔둘 수는 없을 것 같아. 주위를 봐. 내가 안 하면 내 친구 중 한 녀석이 널 죽일 거야. 계속 둘러봐봐.",75,w,BANK:12A36774
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,1,저격용 소총들 보이지? 정말 위험한 물건이야.,25,w,BANK:12A36774
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,네 몸의 아주 작은 곳도 정확히 맞힐 수 있다더군. 한 방에 하나씩 말이야.,42,w,BANK:2AFCCDC9
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,"이런 이런. 그렇게 놀랄 것 없어. 생각해 봐. 나는 악당이고, 너는 경찰이야. 결코 사이좋게 지낼 수 없는 사이라고. 생겨먹은 대로 살아야지.",80,w,BANK:132DD942
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,1,우리가 뭘 어쩌겠어.,11,w,BANK:132DD942
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,"그러니까 내 입장도 조금 이해가 되지? 그냥 묶여 있으면 돼. 내가 죽여줄게. 참, 그전에 고문을 좀 할 거야. 귀 하나를 자르고... 둘 다 자를까?",84,w,BANK:04738DF0
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,1,아무튼 죽이는 건 변함 없지만.,17,w,BANK:04738DF0
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,벌써 기절하면 어떡해. 지금부터가 재미있는데 말야.,28,w,BANK:201D532B
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,"울지 마, 돼지야. 이건 시작일 뿐이야.",22,w,BANK:02591874
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,오래 버틸수록 많이 아플 거야.,17,w,BANK:1D8D4F15
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,적당히 끝내줄 줄 알았어?,14,w,BANK:187047BD
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,아내가 있나? 여자친구는? 널 처리하고 내가 가서 만나도 되겠지?,36,w,BANK:029EF078
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,팀? 상황이 어때? 그를 찾았어?,18,w,BANK:116FD778
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,어쩌면요.,5,w,BANK:327CCB29
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,무슨 뜻이야?,7,w,BANK:36A33220
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,걱정 마요. 거의 다 왔어요. 다시 연락할게요.,26,w,BANK:245DE1B4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,어서! 빨리 서둘러!,11,w,BANK:3933C9E4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,제대로 됐는지 확인하는 중이라고.,18,w,BANK:106E1E43
+Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,할리는 완전히 흥분상태군. 좀 전에 배트맨을 잡았잖아.,30,w,BANK:098FB73B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,"그래, 그런데 누가 배트맨을 구하러 오기라도 하면 어쩌지?",32,w,BANK:2A6FABBF
+Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,뭐? 그 꼬마 말이야? 그까짓 녀석은 얼마든지 밟을 수 있어.,34,w,BANK:2D2B800F
+Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,캣우먼은? 가끔 배트맨을 도와주잖아.,20,w,BANK:07E7C44B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,그년도 하나도 안 무서워.,14,w,BANK:37249877
+Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,난 무서워. 그러니깐 이걸 확실히 할 거야,23,w,BANK:20B51C82
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,빨리해. 밤새 할 거야?,13,w,BANK:1A4E4CC5
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,어떻게 하는지는 알고 하는 거야?,18,w,BANK:245B96C3
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,이렇게 오래 있을 줄 알았으면 읽을 거라고 챙겨올 걸 그랬네.,34,w,BANK:1BD9757D
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,시끄러워. 나 일하고 있는 거 안 보여?,22,w,BANK:2EE3C8AC
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,어디 갈 데라도 있나 보지?,15,w,BANK:2DA70B5C
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,네가 대신할래?,8,w,BANK:2D402AE8
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,덤벼! 머리를 내밀기만 해봐. 날려줄 테다!,24,w,BANK:0731C200
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,"누군지 모르겠지만, 가까이 오지 마!",20,w,BANK:0DDB5AD7
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,왜 그래? 나한테 덤비는 게 무섭나?,20,w,BANK:06F0B298
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,젠장! 이봐!,7,w,BANK:0F8088F1
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,총이 왜 이러지?,9,w,BANK:2E48F4EF
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,문제없어?,5,w,BANK:24A67548
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,아직은요. 걱정 마세요. 누구든 여기로 오면 후회하게 만들 겁니다.,37,w,BANK:1389B709
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,그래야지. 나머지 녀석들하고는 연락이 끊겼거든. 맘에 안 들어.,35,w,BANK:18816E7B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,신경 쓰지 마세요. 제가 녀석을 죽이기만 하면 해결될 겁니다. 그리고 나면 만날 수 있을까요?,52,w,BANK:288E4AA6
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,뭐?,2,w,BANK:0E85105F
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,아니에요.,5,w,BANK:32CF4602
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,나를 어떻게 해 볼 수작이야?,16,w,BANK:1CA4597E
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,"그게, 아니라... 저는 그냥 순수하게 도와드리고 싶은 마음에...",37,w,BANK:33D21B6B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,우리 조커 씨가 얼마나 대단한 사람인지 알기나 하고 그런 소릴 하는 거야? 세상 최고의 남자라고. 아직도 보고 싶어 죽겠는데...,72,w,BANK:16A67030
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,1,너 따위가 감히 그 자리를 넘봐?,18,w,BANK:16A67030
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,"아뇨, 그게... 오해하신 겁니다.",19,w,BANK:282B96B9
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,오해가 아닌 것 같은데.,13,w,BANK:0013DE9D
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,정말이에요.,6,w,BANK:2BDEDCF0
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,"시킨 대로 잘 해내면 용서해 주지. 실패했다간 그냥 두지 않을 거야. 아, 조커 씨. 저런 멍청이들을 어떻게 다루었나요?",67,w,BANK:35F8D82F
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,이봐? 거기 있어? 무슨 일이야?,18,w,BANK:15E047ED
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,대체 되는 일이 하나도... 뭐가 문제야? 이봐! 누군지 몰라도 거기 있는 거 다 알아! 듣고 있어? 거기 있는 거 안다고. 하지만 너무 늦었어.,81,w,BANK:0779F072
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,"이봐, 긴장 풀어. 우린 안전해. 우리가 여기 있는 줄 아무도 모른다고. 비밀 기지잖아, 안 그래?",55,w,BANK:2CA3B048
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,배트맨은 어쩌고? 같이 다니는 그 꼬마도 그렇고.,27,w,BANK:244ADD26
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,배트맨이 조커를 죽인 이후로는 아직 잠잠해.,24,w,BANK:30C402E5
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,"이봐, 배트맨이 조커를 죽인 게 아냐. 수용소에서 직접 투약한 약 때문에 죽은 거라고. 조커 얼굴이 어땠는지 봤잖아.",65,w,BANK:0F89A05E
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,내가 들은 얘긴 다르던데.,14,w,BANK:113BD59F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,잘못 들은 거겠지.,10,w,BANK:27DDF0D2
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,할리한테 들었단 말야. 할리가 직접 봤으니까 잘 알 거 아냐.,34,w,BANK:2A827716
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,할리는 못 봤어. 내가 극장 밖에서 할리랑 같이 있었거든. 배트맨이 조커를 들고 나왔지.,49,w,BANK:0C7D0E9F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,정말?,3,w,BANK:077704C6
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,내가 궁금한 건 클레이페이스야. 어떻게 조커가 박쥐를 속였을까?,35,w,BANK:1C90277D
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,가끔은 네 머리로 이해할 수 없는 일도 있는 거야.,28,w,BANK:07F8CFD3
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,갑자기 생각났는데. 배트맨이 들고 나온 사람이 클레이페이스일 수도 있잖아?,41,w,BANK:272FD635
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,말이 되는 소리를 해라. 그런 멍청한 생각이 어디 있어? 이게 무슨 예능 프로그램인 줄 알아?,52,w,BANK:1AB5D65F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,하지만 조커가 둘이 되지 말라는 법도 없지. 맘대로 생각해. 뭔가 큰 게 움직이고 있어. 느낌이 온다고.,58,w,BANK:30BBA589
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,박쥐하고 5분만 있게 해 주면 조커의 복수를 해줄 수 있는데 말이야.,38,w,BANK:3C542043
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,저 위에 있잖아. 뭘 망설이는 거야?,20,w,BANK:086A2F9A
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,망설이는 거 없어.,10,w,BANK:02DEBBF6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,그럼 해봐. 당당하게 방으로 들어가서 배트맨을 혼내주라고. 우리는 지켜볼게.,42,w,BANK:3B4702C4
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,거기까지 가는 건 도와줄게.,15,w,BANK:1BDD71A3
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,"아냐, 기다릴 수 있어. 할리도 계획이 있잖아. 내가 방해하면 어떡해. 안 그래?",45,w,BANK:3BD90900
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,왠지 겁먹은 것 같은데?,13,w,BANK:275BC33E
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,아냐. 그냥 얘기가 그렇다는 거지.,19,w,BANK:0291D8A7
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,"그래, 맞아.",7,w,BANK:105977F6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,이게 누구신가!,8,w,BANK:03E20E01
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,꼬마 로빈이 다시 나타나셨군.,16,w,BANK:0AFD6284
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,혼날 준비가 됐나? 꼬마?,14,w,BANK:2C539F28
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,상관없어.,5,w,BANK:0B671AAB
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,즐거운 시간이 될 거야. 날개를 부러뜨리고 목도 비틀어주지.,33,w,BANK:10ACA5DF
+Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,이리 와서 놀아보자!,11,w,BANK:3ED8A2B7
+Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,겁먹지 마. 세게 때리지 않을 테니까!,21,w,BANK:3F470C36
+Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,"겁쟁이로군, 로빈?",10,w,BANK:333337E9
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,"내 말이 들리니, 꼬마 새야?",16,w,BANK:08C2A3F7
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,기분이 어때? 배트맨은 자기가 죽어간다는 걸 알고 있을까? 그래야지. 조커 씨의 기분을 똑같이 느껴야 해.,59,w,BANK:11E8437F
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,그래서 내가 이 비밀 방에서 지켜보고 있는 거야. 절대로 우리를 찾아내지 못해. 여기에 조선소가 있다는 건 꿈에도 모를 테니까. 안 그래?,77,w,BANK:0F0BC75E
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,저기... 할리... 방금 말해버린 것 같은데요...,29,w,BANK:3850C328
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,"방금 말한 건 못 들은 걸로 해줘. 그냥... 농담이었거든. 그래, 농담이었어. 안녕.",48,w,BANK:26EBAAA2
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,이 폭탄은 익숙한 구조로 되어 있군.,20,w,BANK:0EA9328E
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,이걸 해체하고 조사해야겠어.,15,w,BANK:2C4AF387
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,그럴 줄 알았어. GCPD에서 지난 주에 도난당한 폭발물을 이용해 만든 폭탄이야.,45,w,BANK:07EDC74D
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,할리 퀸이 작동 주파수를 바꾸지 않았군.,22,w,BANK:3AFD9507
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,이 주파수에 연결된 다른 물체를 찾을 수 있도록 가면에 달린 장치를 조정해야겠어.,45,w,BANK:1E6555A3
+Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,"이거야! 너랑 나, 그리고 여기 전체를 하늘 높이 날려버릴 수 있는 유일한 물건이지.",47,w,BANK:0B43D29C
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,그게 오는 걸 못 본 줄 알았지!,18,w,BANK:1D731F6F
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,겨우 이 정도야? 멍청하긴!,15,w,BANK:1868CAE7
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,뭐야? 내가 그렇게 바보 같은 줄 알아?,22,w,BANK:0570E739
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,포기해. 날 잡을 순 없어!,15,w,BANK:15C9B80E
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,그냥 포기해. 어차피 넌 안 돼!,18,w,BANK:178FA39D
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,조커 씨는 그렇게 쓰러지지 않아. 나도 마찬가지고!,28,w,BANK:274112D9
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,"이제 너랑 나, 폭탄만 남았구나! 박쥐 대가리야!",27,w,BANK:2EB18498
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,뭐야? 날 그렇게 쉽게 막을 수 있을 거라 생각했어? 나는 그렇게 생각 안 해. 내 폭탄도 그렇고!,55,w,BANK:034E38CD
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,"완벽해! 너는 여기서 죽을 거고, 나는 조커 씨와 영원히 함께 하는 거야!",41,w,BANK:283988EF
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,이리 와! 날 막아 보라고! 덤벼!,19,w,BANK:2692C101
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,"왜 그렇게 꼬였어? 내 눈을 보고 미안하다고 사과하는 게 두려워? 그럴 마음은 없는 모양이군. 여기서 끝이다, 박쥐야!",66,w,BANK:1F7FAD24
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,넌 여기서 불타 죽을 거야!,15,w,BANK:0DEB9D8E
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,조커 씨가 지금 네 꼴을 보면 크게 웃었을걸! 죽어가는 널 보면서 말야!,40,w,BANK:1BF10851
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,마음에 안 들어.,9,w,BANK:2B64B6B3
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,알아. 하지만 어쩔 수 없잖아. 조커가 죽고 나서 할리는 미쳤어.,36,w,BANK:34619058
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,그전부터 미쳐 있었지.,12,w,BANK:1594217F
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,"맞아, 그런데 이제는 더 미쳤어. 복수를 하겠다잖아.",29,w,BANK:02C8F108
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,적어도 박쥐는 잡았지. 녀석이 죽으면 할리가 좀 진정될까?,32,w,BANK:3F91626C
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,아닐걸. 할리는 완전히 맛이 갔어. 미친 복수를 위해 우리를 다 죽이려 할지도 모르는 일이지.,52,w,BANK:12E18873
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,1,그런 말도 안 되는 일을 하려고 한 인간이 옛날에도 있었잖아.,34,w,BANK:12E18873
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,맞는 말이야. 우리도 계획을 세워야 해. 상황이 안 좋게 돌아가면 여기서 나갈 수 있게 말이야.,53,w,BANK:34DAF8DC
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,"안 좋아져? 조커는 죽고, 할리는 미쳤고, 우리는 아직 이 지독한 곳에 갇혀 있어. 여기서 더 안 좋아질 수가 있다는 거야?",69,w,BANK:21CBE1E9
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,진짜 바닥은 아무도 모르는 거야.,18,w,BANK:19EC5E78
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,이게 누구야?,7,w,BANK:3622FFAB
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,배트맨의 꼬마 조수가 나타나셨군. 왜 왔지? 배트맨이 보고 싶어서?,37,w,BANK:03CC6F5B
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,뭘 하려는 거야? 겁쟁이 주제에!,18,w,BANK:2B10FA3B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,할리 소식 좀 들었어?,12,w,BANK:1633E425
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,아니. 아직 울고 있을걸.,14,w,BANK:38903603
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,빨리 대장을 뽑아야 할 텐데. 이러다 할리가 어떻게 될지 모르겠어.,37,w,BANK:2BC42969
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,그래서? 네가 대장이 되겠다고?,17,w,BANK:1D43095B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,안 돼?,4,w,BANK:05225C1B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,꿈도 야무지다.,8,w,BANK:39E29523
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,내가 못할 이유라도 있어?,14,w,BANK:2B720FFE
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,"네 능력이 뭔데? 프리즈는 미친 과학자에 프리즈 건도 있고, 투페이스는 불에 탄 동전으로 해결하고... 넌 뭐냐고?",64,w,BANK:25D180E2
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,나도 하나 만들면 되지.,13,w,BANK:0FA9EBE3
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,잘해 봐. 추수감사절에 가족들을 죄다 죽이는 건 어때? 엄마가 칠면조를 태웠다는 이유로 말이야. 너는 새로운 칠면조를 사주기로 약속하고.,76,w,BANK:0204CB9F
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,칠면조 맨? 괜찮은데.,12,w,BANK:2ABB1370
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,재미없으니까 닥쳐줄래? 널 불태워줄까?,21,w,BANK:05FA7FAF
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,"왜 그래, 칠면조 맨?",12,w,BANK:0354757B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,골골 골골.,6,w,BANK:000C3555
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,닥치라고 했지.,8,w,BANK:38425C65
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,진정해. 그냥 장난이잖아.,14,w,BANK:29B3BE09
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,"한 놈이라도 나를 칠면조 맨이라고 불렀다간, 주먹맛을 보여줄 거야.",37,w,BANK:161D8CE4
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,정말로 다른 일을 진지하게 생각해 봐야 한다고.,26,w,BANK:3585AD2D
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,이렇게 어둡고 축축한 터널에 다시 숨어 있게 될 줄은 생각도 못했어.,38,w,BANK:3C210095
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,뭐 좀 찾았어?,8,w,BANK:31544F1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,없어. 온통 쓰레기뿐이야! 다른 데랑 똑같아.,25,w,BANK:0FF8BD1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,계속 찾아봐. 뭔가 있을 거야. 돈이 있어야 해. 그게 여길 빠져나갈 수 있는 유일한 방법이란 말야.,56,w,BANK:337901E5
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,있는지 없는지도 모르는 보물을 찾느라 시간을 낭비하는 바람에 다른 해결 방법까지 날려버렸어. 우린 망했다고.,60,w,BANK:0E850536
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,"포기하지 마. 좋은 게 나올지도 몰라. 무기 상자를 찾아서 팔아넘기거나, 슈퍼 악당의 비밀 아이템이 나올지도 모르지. 안 그래?",71,w,BANK:243C9890
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,"아니. 우린 여기서 죽고 말 거야. 할리가 완전히 미쳐서 우리 머리에 총알을 박든지, 다른 괴물이 나타나서 죽이겠지.",65,w,BANK:1E30EADA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,코드 하나를 확보했어. 2개가 더 필요해.,23,w,BANK:357C74BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,코드 하나만 더 있으면 할리 퀸의 보안 시스템을 뚫을 수 있어.,35,w,BANK:24BC3ED3
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,코드를 다 모았군. 다음은 할리 퀸이야.,22,w,BANK:2B60E418
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,코드가 없으면 경찰을 구할 수 없어.,20,w,BANK:130B8C46
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,코드가 없으면 무용지물이야. 코드를 먼저 찾아야 해.,29,w,BANK:344B8E73
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,어떻게 하면 좋을까? 놈들이 우리 부하들을 습격해서 제철소로 데리고 갔어. 성급히 다가갈 수도 없는 상황이야.,61,w,BANK:09D8492E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,내가 처리하지.,8,w,BANK:3720884B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,괜찮겠나? 할리는 자네를 노리고 있어. 함정일지도 몰라.,31,w,BANK:1C70EFDA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,물러나서 아무도 다치지 않게 하시오. 나머지는 내가 처리하지.,34,w,BANK:33EFEF4C
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,지쳐 보이는군.,8,w,BANK:0D3A6B4B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,자신을 탓하지 마. 자네 잘못이 아니잖나.,23,w,BANK:3AD4DFD5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,이 일이 정리되면 다른 문제에 대해 얘기 좀 하지. 기억하고 있겠지?,38,w,BANK:12F3545E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,거기를 확실하게 지키고 있도록. 그 미친 여자가 빠져나오게 하면 안 돼. 알았나?,45,w,BANK:31CDC381
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,할리 퀸 말인가?,9,w,BANK:19AB962A
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,저 무전기는 경찰 장비야.,14,w,BANK:2A3BD305
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,이 주위에 단서가 될 만한 게 있을 거야. 어디로 끌려갔는지 알아낼 수 있을 거야.,46,w,BANK:25C90B24
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,경찰이 흘린 피로군.,11,w,BANK:2BCD0921
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,이 단서를 추적해서 어디로 갔는지 알아내야 해.,26,w,BANK:2A30C0A5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,퀸의 부하들이 실종된 경찰에 대해 얘기하고 있어. 그들이 여기 있었다면 추적할 단서가 될 만한 게 있을 거야.,61,w,BANK:3B348FE2
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,고든 청장이다. 모든 대원은 들어라. 지금부터 아캄시는 폐쇄됐다. 우리는 실종된 대원들을 찾으려 최선을 다하고 있다.,65,w,BANK:0E1DDF55
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,모든 GCPD 대원은 즉시 퇴각하라. 당장. 영웅 흉내는 필요 없다. 알겠나? 이미 많은 대원을 잃었다.,58,w,BANK:39DF5F3E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,"SWAT 팀이 주위에 배치됐으며, 바다로 통하는 출구도 봉쇄된다. 그 여자가 누구도 해칠 수 없도록 하라.",59,w,BANK:2C162DCE
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,"실례합니다, 청장님.",11,w,BANK:2E8C88BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,"지금은 때가 아니군요, 베일 양. 이봐! 이 기자 분을 데려가. 당장.",39,w,BANK:272CDDD6
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,배트맨이 아캄시에 있나요? 이 봐요! 저한테 손대지 말아주세요! 무슨 비밀이라도 있나요? 뭘 숨기는 거에요?,60,w,BANK:2B1B18BD
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,"26호, 보고하라.",10,w,BANK:14B2F384
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,"여기는 71호, 10-14, 웨인 대로에 있다. 반복한다. 10-14, 웨인이다.",45,w,BANK:350E080E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,모든 대원은 보고하라.,12,w,BANK:22A548A8
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,시청에 10-10 상황이 의심된다.,19,w,BANK:0C5093CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,10-54는 현재 고담 병원이다.,18,w,BANK:24E1EC7A
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,"알았다, 963호. 현재 위치를 보고하라.",23,w,BANK:0409DB0B
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,"상황실, 현재 위치에서 10-12 상황 발생. 지원을 요청한다.",35,w,BANK:3D4F5DEB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,"총격이다. 대원이 쓰러졌다, 대원이 쓰러졌다! 당장 지원을 보내라!",37,w,BANK:2770E379
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,현재 위치에서 10-16 상황이 발생한 듯하다. 5번가와 주 도로에서 용의자를 쫓는다.,48,w,BANK:28F36511
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,"용의자가 쓰러졌다. 반복한다, 용의자가 쓰러졌다.",27,w,BANK:21475985
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,지원 팀은 어디 있나?,12,w,BANK:3BAC42EA
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,"상황실, 나무에 고양이가 걸렸다. 주인은 거의 이성을 잃었다. 지시를 바란다.",43,w,BANK:29F29D09
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,"상황실, 밀러 교차로에 다수의 차량이 뒤엉켜 있다. 구급 팀을 당장 보내라. 밀러에서 10-53 상황이다.",59,w,BANK:1E77C364
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,왜 우리가 여기 있는 거야? 이 멍청한 스위치를 지키려고? 여기는 비밀 기지라면서? 누가 여길 찾아오겠어?,59,w,BANK:165A3656
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,배트맨?,4,w,BANK:2F8FF7CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,"그래, 맞아. 그래도 이건 부술 수 없을걸? 게다가 조커가 죽은 이후로는 나타난 적도 없다던데? 아마 죄책감을 느끼나 봐.",68,w,BANK:2B3F810E
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,배트맨이 조커를 죽인 걸까?,15,w,BANK:030C5B3D
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,"아니, 그럴 녀석이 아니야.",15,w,BANK:21C9ACFE
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,변하지 않는 건 없어. 둘이 친구 사이는 아니었잖아.,29,w,BANK:2E87BF22
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,그렇지. 아무튼 여기 틀어박혀서 퀸의 명령에 따라 멍청한 스위치나 지키고 있다는 건 변함이 없군.,54,w,BANK:37F9C2F2
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,안 그랬다간 퀸이 우리 머리에 총알을 박았을 거라고 생각해 봐.,35,w,BANK:0D71FC57
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,그럴싸한 이유로군.,10,w,BANK:3C5FD40E
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,경찰들은 어디로 갔지?,12,w,BANK:1212B290
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,할리가 옮겼어.,8,w,BANK:22BAA75A
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,어디로?,4,w,BANK:277D87DE
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,어디긴 어디겠어?,9,w,BANK:0E97E355
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,"아, 그 비밀...",10,w,BANK:27E5B980
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,"조용히 해, 멍청아.",11,w,BANK:377050A2
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,뭐?,2,w,BANK:151C26FA
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,아무도 그 사실을 알아선 안 돼. 생각해 보라고. 누군가 마이크로 이 얘기를 엿듣고 있을지 몰라. 어쩌면 배트맨일 수도 있지.,70,w,BANK:3C20D42F
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,1,할리한테 끌려가서 박살 나고 싶어?,19,w,BANK:3C20D42F
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,배트맨이 여기 있을까?,12,w,BANK:2854B805
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,그야 모르지. 누가 알겠어?,15,w,BANK:1E682185
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,글쎄. 조커가 죽은 뒤로는 잠잠해졌다던데.,23,w,BANK:02DEAF0D
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,조커를 죽인 다음부터 말이야?,16,w,BANK:0691EB22
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,그야 모르지. 배트맨은 사람을 죽이지 않잖아?,25,w,BANK:3914C499
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,난 거기 있었어. 배트맨이 극장에서 대장을 안고 걸어나오는 모습을 봤지.,40,w,BANK:2491FF26
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,자기가 죽인 걸 인정하는 듯한 표정이었어.,23,w,BANK:35083189
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,할리는 주저앉았어. 그런 적은 처음이었지.,23,w,BANK:34DB0EF8
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,그래도 배트맨이 대장을 죽였다고는 생각 못 하겠어.,28,w,BANK:09C374C6
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,"네 생각이 어떤지는 중요하지 않아. 할리는 경찰들을 붙잡았고, 온갖 미친 짓은 다 하고 있어.",52,w,BANK:37B49E20
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,1,할리가 다른 놈들한테 화풀이하고 있는 게 다행이지. 안 그래?,34,w,BANK:37B49E20
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,이제 안전하오.,8,w,BANK:12B43753
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,"휴, 이렇게 반가울 수가.",14,w,BANK:26AFADEC
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,무슨 일이 있었지? 다른 사람들은?,19,w,BANK:1534C01D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,습격을 당했어요. 제철소 밖으로 끌려나와 두들겨 맞았습니다. 다른 경찰들은 어딘가로 보냈고 저는 여기로 데려왔어요.,64,w,BANK:37369E06
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,내가 찾겠소. 여기 숨어서 기다리시오.,21,w,BANK:07B2E7F0
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,괜찮아요? 할 말 없나요? 그럼 여기서 기다릴게요.,28,w,BANK:028C027B
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,고마워요. 놈들한테 죽는 줄 알았어요.,21,w,BANK:0482A72D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,구해줘서 고마워요.,10,w,BANK:07FE75A9
+Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,저기 경찰이 있군.,10,w,BANK:39F3C3CB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,이제야 속이 시원하네!,12,w,BANK:173F1F2D
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,배트맨! 놈들을 박살 내요!,15,w,BANK:137A8FFB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,"이런, 아프겠는데!",10,w,BANK:1B1EEDA5
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,계속 떠들어 보시지! 뭐가 문제야? 좀 아픈 모양이지?,30,w,BANK:026A5C43
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,어서 구해줘요!,8,w,BANK:337F5B1F
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,뭘 기다려요? 어서 구해줘요!,16,w,BANK:2D9F147D
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,살려줘요!,5,w,BANK:38A649DD
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,살려줘!,4,w,BANK:1187B834
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,누구 없어요!,7,w,BANK:1C6E80D0
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,도와줘요!,5,w,BANK:1C2A38AD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,비키 베일이 폐쇄된 아캄시 바깥에서 생중계로 보도합니다. 몇 주전 커다란 사건으로 고담시를 뒤흔든 이곳이 또다시 혼돈에 빠졌습니다.,73,w,BANK:15874FFA
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,"몇 분 전, 배트맨이 고든 경찰청장과 얘기를 나누는 장면을 목격했습니다. 무슨 얘기를 나눈 걸까요?",55,w,BANK:17965418
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,몇 명의 경찰관이 실종됐으며 아캄 건물 외부에서 목격되었다는 보고를 들었습니다. 할리 퀸이 연관된 것이 확실시되고 있습니다.,69,w,BANK:3D36FDBD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,"퀸은 조커가 죽던 날 밤, 아캄시에서 이송되었습니다. 시에 보고된 정신 분석 결과를 그대로 인용하자면, ""크나큰 상실감에 빠진 상태""라고 합니다.",81,w,BANK:08081B7B
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,"퀸은 3일 전에 임시 수용 시설에서 탈출했습니다. 지금은 제가 있는 이곳의 바로 뒤에 있는 것 같습니다. 스튜디오, 나와주세요.",71,w,BANK:314BBE90
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,"제발, 이럴 것까진 없잖아.",15,w,BANK:2F90ECCB
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,물론 이럴 것까진 없지. 하지만 멈추진 않을 거야. 미친 인간의 부하 노릇을 하는 게 얼마나 힘든지 알기나 해? 질문도 할 수 없다니까?,76,w,BANK:05CA77CC
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,그래. 그런 미친년이 소리 지르는 걸 그냥 듣고만 있는 게 좋겠어?,37,w,BANK:3725902B
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,"맞아, 짜증 나는 일이지. 하지만, 의자에 앉아서 도넛이나 처먹는 것만큼 하겠어? 그게 진짜 짜증 나는 일이겠지.",63,w,BANK:0B450535
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,그래서 게임 좀 하려고.,13,w,BANK:2834A733
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,"원래는 ""죽은 경찰 엉덩이에 꼬리 달기"" 게임을 하려고 했는데, 더 좋은 생각이 났어.",48,w,BANK:361BAA7F
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,피냐타 터트리기를 하는 거지!,16,w,BANK:24E79A6A
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,"이런, 세상에! 사람 살려!",15,w,BANK:3750B565
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,네 배 안에 뭐가 들었는지 좀 봐야겠어. 사탕이 없으면 정말 실망스러울 거야.,43,w,BANK:1629885F
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,배트맨은 오래 버티지 못할 거야. 빨리 꺼내야 해.,28,w,BANK:0C5667F3
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,배트맨이 갇힌 곳에 산소가 부족해지고 있어. 서둘러야 해.,32,w,BANK:031CFB12
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,부서지지 않는 유리야. 다른 방법을 찾아야 해.,26,w,BANK:3014EA0A
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,유리가 너무 두꺼워. 배트맨을 구하려면 다른 방법을 찾아야 해.,35,w,BANK:069E7236
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,이 문은 잠겨 있어. 다른 길을 찾아야 해.,24,w,BANK:30AA31F8
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,이쪽으로는 지나갈 수 없어. 문을 용접해 놨어.,26,w,BANK:295EF354
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,배트맨이 근처에 있어. 꼭 찾아야 해.,21,w,BANK:1017353B
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,배트맨이 아직 살아있다면 내가 도와야 해. 할리가 도구를 다 빼앗았을 거야.,42,w,BANK:2533D6BD
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,도구 벨트의 방어 시스템 덕분에 적들이 차지할 수는 없어. 배트맨이 근처에 있어야 할 텐데. 어서 찾아야 해.,61,w,BANK:266ED4C5
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,배트맨을 찾아야 해.,11,w,BANK:3C6E7E7D
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,대체 어디지? 배트맨은 여기 어딘가에 있을 거야.,27,w,BANK:32AF05EE
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,"브루스, 어디 있는 거예요?",15,w,BANK:0E82616B
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,젠장. 저기 갇혀 있군. 명상에 빠진 상태인 것 같아. 공기가 줄어들고 있군. 시간이 별로 없어.,54,w,BANK:12CAF644
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,배트맨이라면 어떻게 했을까? 단서를 찾기 전에는 떠날 수 없어.,35,w,BANK:1D337C46
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,할리 퀸을 찾지 않으면 배트맨이 저기서 죽을지도 몰라.,30,w,BANK:2865CB40
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,할리가 만든 조커상 때문에 배트맨에 가까이 갈 수가 없군.,32,w,BANK:3E5DC667
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,보안 장치가 동상을 제어하는 모양이군. 키카드를 찾지 않으면 배트맨이 죽을 거야. 할리 퀸을 찾아서 알아내야겠어.,63,w,BANK:30B589E8
+Speech_PDLC_SEQ_BM_HQ_END_01,0,내놔!,3,w,BANK:0A314C7F
+Speech_PDLC_SEQ_BM_HQ_END_02,0,"잡아 보라지, 멍청이. 안 그러면... 재미 없을...",30,w,BANK:2FAD761F
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,이제 안전해.,7,w,BANK:01B03902
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,"그렇지 않을걸, 박쥐 대가리야.",17,w,BANK:20A278AF
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,경찰에게 작별인사나 하시지.,15,w,BANK:08406F3D
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,아팠어? 이걸 어쩌나!,12,w,BANK:34F2EA76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,"얘들아, 가라.",8,w,BANK:06E890F9
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,뭐 하는 거지?,8,w,BANK:33A05E76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,"서둘러, 멍청이들아.",11,w,BANK:10C7185B
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,할리를 열 받게 하지 마.,14,w,BANK:30FECD61
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,찾았어요.,5,w,BANK:1BCD3404
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,세상에. 무사한 거야?,12,w,BANK:1DA9F40B
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,퀸의 함정에 걸렸어요.,12,w,BANK:176AAA50
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,그럼 어서 빼내.,9,w,BANK:1D1AEC68
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,"여길 보니, 우리 생각보다 훨씬 미친 것 같군요. 이 지역을 조사해서 배트맨을 구할 방법을 찾아볼게요.",57,w,BANK:0252C9E2
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,저리 가!,5,w,BANK:158889B1
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,키카드를 내놔!,8,w,BANK:2DC3929E
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,"절대 못 찾을 거다, 멍청아!",16,w,BANK:184BA914
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,정말?,3,w,BANK:15B780DA
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,안 돼! 내 거야! 이거 놔!,16,w,BANK:35A2F643
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,원하신다면.,6,w,BANK:2AB8913B
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,왜 이렇게 오래 걸렸지?,13,w,BANK:17355C0D
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,고마워라는 말은 몰라요?,13,w,BANK:19415E84
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,경찰한테 무슨 일이 생긴 거야?,17,w,BANK:02A75DC0
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,글쎄요.,4,w,BANK:15BDA29C
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,"네 걱정이나 하는 게 좋을걸, 박쥐 대가리야. 경찰들은 곧 죽을 거야. 너도 마찬가지고.",49,w,BANK:355264BC
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,너는 경찰들을 구해. 나는 폭탄을 처리하겠어.,25,w,BANK:1B19F083
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,"어디 잘 해봐, 얼간이들.",14,w,BANK:3D0FD282
+Speech_PDLC_THUG1_Random_COLD_01,0,지겨워. 온몸이 꽁꽁 얼었잖아.,17,w,BANK:0074BE4E
+Speech_PDLC_THUG1_Random_COLD_02,0,그냥 후딱 처리하고 아캄시를 나가면 안 될까? 얼어 죽겠어.,33,w,BANK:2FDC3CD5
+Speech_PDLC_THUG1_Random_COLD_03,0,얼마나 더 추워야 우리가 코트를 받을 수 있는 거야?,29,w,BANK:0934BECD
+Speech_PDLC_THUG1_Random_COPS_01,0,어쨌든 저 경찰들은 죽을 거야.,17,w,BANK:304ACA74
+Speech_PDLC_THUG1_Random_COPS_02,0,경찰은 맘에 안 들어. 할리가 제대로 혼내줬으면 좋겠군.,31,w,BANK:3E3CE867
+Speech_PDLC_THUG1_Random_COPS_03,0,어떻게 나한테 걸리는 놈은 한 마리도 없는 거야?,27,w,BANK:10DF5D97
+Speech_PDLC_THUG1_Random_STUFF_01,0,배트맨은 감히 얼굴을 내밀지 못하는군.,21,w,BANK:351AA3B4
+Speech_PDLC_THUG1_Random_STUFF_02,0,놈들이 뭐라든 신경 안 써. 배트맨이 조커를 죽인 거야. 다 알아.,37,w,BANK:12E784F4
+Speech_PDLC_THUG1_Random_STUFF_03,0,"어서, 할리. 돼지들을 처리하고 여기서 나가잔 말이야.",30,w,BANK:29ACCF53
+Speech_PDLC_THUG1_Random_STUFF_04,0,할리가 다시 데이트를 시작하게 될까?,20,w,BANK:09D63499
+Speech_PDLC_THUG1_Random_STUFF_05,0,배트맨이나 로빈 같은 놈들을 만나면 머리에 총구멍을 내줘야지.,34,w,BANK:1DA14AC2
+Speech_PDLC_THUG1_Random_STUFF_06,0,어서 빨리 여기서 나가고 싶어 미치겠어.,22,w,BANK:053A90E8
+Speech_PDLC_THUG2_Random_COLD_01,0,여기는 여전히 춥군.,11,w,BANK:00E177A6
+Speech_PDLC_THUG2_Random_COLD_02,0,할리를 죽이면 따뜻한 옷을 받을 수 있을까?,24,w,BANK:14763E79
+Speech_PDLC_THUG2_Random_COLD_03,0,이년 때문에 미치겠네. 추워 죽겠어.,20,w,BANK:33C99941
+Speech_PDLC_THUG2_Random_COPS_01,0,빨리 경찰들을 처리하고 여기서 나가는 게 어때?,26,w,BANK:2FA96EF8
+Speech_PDLC_THUG2_Random_COPS_02,0,그 멍청한 경찰들은 제 발로 잡힌 셈이야. 앞으로 겪을 일도 다 놈들 탓이지.,43,w,BANK:3878830B
+Speech_PDLC_THUG2_Random_COPS_03,0,경찰들을 더 밀어넣어서 잡히게 만들 만큼 고든이 멍청하진 않아.,35,w,BANK:29CE9004
+Speech_PDLC_THUG2_Random_STUFF_01,0,이거 예감이 안 좋은데.,13,w,BANK:243705C8
+Speech_PDLC_THUG2_Random_STUFF_02,0,할리는 아직도 날뛰고 있어. 괜히 자극하고 싶지는 않아.,31,w,BANK:1EEA5D99
+Speech_PDLC_THUG2_Random_STUFF_03,0,내 생각엔 말이야. 할리는 도움이 필요해. 이딴 복수는 다 때려치워야 한다고.,43,w,BANK:113D4C7A
+Speech_PDLC_THUG2_Random_STUFF_04,0,"이봐, 스트레인지의 흔적을 발견한 것 같은데. 저거 그 녀석 귀 아냐? 아니잖아. 그냥 썩은 고기로군.",57,w,BANK:1E7ABF81
+Speech_PDLC_THUG2_Random_STUFF_05,0,여기서 나가고 싶어. 제발.,15,w,BANK:2CB893CA
+Speech_PDLC_THUG2_Random_STUFF_06,0,아직도 조커가 죽었다는 게 믿기질 않아. 제대로 보지도 못했어.,35,w,BANK:0046BBE0
+Speech_PDLC_THUG3_Random_COLD_01,0,그 미친년은 옷을 좀 더 따뜻하게 만들 생각은 안 하는 걸까?,34,w,BANK:0834351B
+Speech_PDLC_THUG3_Random_COLD_02,0,너무 추워.,6,w,BANK:3D1AD060
+Speech_PDLC_THUG3_Random_COLD_03,0,어떻게 맨날 이렇게 추울 수 있지?,19,w,BANK:1AC769D7
+Speech_PDLC_THUG3_Random_COPS_01,0,저 경찰들은 배트맨을 잡으려는 함정일 뿐이야.,25,w,BANK:184CF027
+Speech_PDLC_THUG3_Random_COPS_02,0,할리는 벌써 경찰들을 죽여버렸을지도 몰라.,23,w,BANK:38D5F652
+Speech_PDLC_THUG3_Random_COPS_03,0,아캄시에 들어올 만큼 멍청한 경찰이라면 고문을 당해도 싸지.,33,w,BANK:0526CD6F
+Speech_PDLC_THUG3_Random_STUFF_01,0,조커가 죽은 뒤로 할리는 완전히 돌아버렸어.,24,w,BANK:3DE298D1
+Speech_PDLC_THUG3_Random_STUFF_02,0,"비케 베일이 아직도 여기서 취재를 하고 싶어 하다니, 대단하군.",35,w,BANK:02BB68D6
+Speech_PDLC_THUG3_Random_STUFF_03,0,다른 악당들은 이제 여기 없는 건가? 다 떠난 거야?,29,w,BANK:18B9E447
+Speech_PDLC_THUG3_Random_STUFF_04,0,여기가 정말 싫어. 조만간 여길 뜰 거야.,23,w,BANK:330D0CC4
+Speech_PDLC_THUG3_Random_STUFF_05,0,조커가 죽다니. 믿을 수가 없어.,18,w,BANK:2605E85A
+Speech_PDLC_THUG3_Random_STUFF_06,0,조커는 똑똑한 인간이야. 죽지 않는다고. 그건 클레이페이스였거나 마네킹이었을 거야. 틀림없어.,52,w,BANK:3D0B88C8
+Speech_PDLC_THUG5_Random_COLD_01,0,얼어 죽겠네.,7,w,BANK:2B04D935
+Speech_PDLC_THUG5_Random_COLD_02,0,여기서 더 오래 있다간 틀림없이 동상에 걸릴 거야.,28,w,BANK:1043B020
+Speech_PDLC_THUG5_Random_COLD_03,0,"여름은 아직 멀었나? 이런, 망할 눈이 또 내리잖아.",29,w,BANK:3EB8455B
+Speech_PDLC_THUG5_Random_COPS_01,0,내가 경찰을 죽이면 안 되는 이유라도 있나?,24,w,BANK:3873EA3A
+Speech_PDLC_THUG5_Random_COPS_02,0,"할리가 경찰들을 이렇게 오래 살려두다니, 놀랍군.",27,w,BANK:30295381
+Speech_PDLC_THUG5_Random_COPS_03,0,할리는 완전히 미쳐가고 있어. 그 경찰들은 살아남지 못할 거야.,35,w,BANK:3E2CB171
+Speech_PDLC_THUG5_Random_STUFF_01,0,내가 어쩌다가 다시 여기로 온 걸까?,20,w,BANK:058C4EA4
+Speech_PDLC_THUG5_Random_STUFF_02,0,빌어먹을 아캄시.,9,w,BANK:12F4C754
+Speech_PDLC_THUG5_Random_STUFF_03,0,여기에는 온통 안 좋은 기억뿐이야. 배트맨이 조커의 시체를 들고 나오던 장면이 떠오르는군.,50,w,BANK:13DB6C8E
+Speech_PDLC_THUG5_Random_STUFF_04,0,할리가 정말 그걸 손에 넣다니.,17,w,BANK:205D3966
+Speech_PDLC_THUG5_Random_STUFF_05,0,프리즈는 어떻게 됐을까?,13,w,BANK:029FE9A0
+Speech_PDLC_THUG5_Random_STUFF_06,0,브루스 웨인이 여길 살아 나갈거라고 누가 생각이나 했겠어?,32,w,BANK:0DB44F68
 Speech_PRED_COPTER_BATMAN_Killed_01,0,목표를 맞췄다. 반복한다. 배트맨을 맞췄다.,24,w,INT:690D7005:0
 Speech_PRED_COPTER_BATMAN_Killed_02,0,목표가 쓰러졌다. 배트맨이 죽었다.,19,w,INT:690D7005:2
 Speech_PRED_COPTER_BATMAN_Killed_03,0,배트맨이 쓰러졌다. 목표가 죽었다.,19,w,INT:690D7005:4
@@ -3629,9 +3629,9 @@ Speech_PRED_J_Automated_Nervous_CH7_steelext_02,0,"얘들아, 걱정하지 마. 
 Speech_PRED_J_Automated_Nervous_CH7_steelext_03,0,"조금 시간이 필요해. 아무도 제철소에 들이지 말도록, 박쥐도, 고양이도, 심지어는 쥐새끼 한 마리도 들이지 마. 물론 할리가 오면 들여보내.",78,w,INT:A63A84B3:22
 Speech_PRED_J_Automated_Nervous_CH7_steelext_04,0,"놈이 너희 전부를 통과할 순 없겠지. 너희 중 몇몇은, 아니, 대부분은 어느 정도 부상을 당하긴 하겠지만,",59,w,INT:A63A84B3:23
 Speech_PRED_J_Automated_Nervous_CH7_steelext_04,1,그래도 적어도 한 녀석은 박쥐의 대가리에 총알을 박아 넣을 만큼 오래 버틸 수 있길 바라겠어.,52,w,INT:A63A84B3:23
-Speech_PRED_J_Automated_Nervous_GCPD_01,0,"얘들아, 정말 여기선 날 실망시키지 않았으면 좋겠어. 하지만 그런다고 해도 내가 짜증을 내진 않을 거야. 난 죽을 테니까. 그리고 할리는 정말, 정말 화가 날 거야.",92,w,
-Speech_PRED_J_Automated_Nervous_GCPD_01,1,그 꼴을 보고 싶진 않겠지?,15,w,
-Speech_PRED_J_Automated_Nervous_GCPD_02,0,배트맨이 할리보다 먼저 GCPD에 들어가지 않는 게 좋았을 텐데.,36,w,
+Speech_PRED_J_Automated_Nervous_GCPD_01,0,"얘들아, 정말 여기선 날 실망시키지 않았으면 좋겠어. 하지만 그런다고 해도 내가 짜증을 내진 않을 거야. 난 죽을 테니까. 그리고 할리는 정말, 정말 화가 날 거야.",92,w,BANK:083376BF
+Speech_PRED_J_Automated_Nervous_GCPD_01,1,그 꼴을 보고 싶진 않겠지?,15,w,BANK:083376BF
+Speech_PRED_J_Automated_Nervous_GCPD_02,0,배트맨이 할리보다 먼저 GCPD에 들어가지 않는 게 좋았을 텐데.,36,w,BANK:21C79A7C
 Speech_PRED_J_Automated_Nervous_GCPD_03,0,"너희 머저리들 중 누가 먼저 배트맨한테 얻어터질지 궁금하군. 어디 보자. 누, 구, 부, 터, 얻, 어, 터, 질, 까, 요?",70,w,INT:A63A84B3:24
 Speech_PRED_J_Automated_Nervous_Male,0,놈이 너희를 멍청이처럼 보이게 만들고 있잖아. 그건 내 몫이라고!,36,w,INT:A63A84B3:28
 Speech_PRED_J_Automated_Nervous_Nervous_train_01,0,녀석을 찾아. 내 목숨이 그놈한테 달렸어. 너희 목숨도 말이야.,35,w,INT:A63A84B3:13
@@ -3733,7 +3733,7 @@ Speech_PRED_PENG_Automated_Nervous_5,0,정말 마음에 안 드는군. 너희를
 Speech_PRED_PENG_Automated_Nervous_6,0,놈을 막아. 이제 너희가 다 계집애처럼 보일 지경이야.,30,w,INT:A4A15205:3
 Speech_PRED_PENG_Automated_NumDownFive,0,"다섯 쓰러졌군. 얘들아, 상황이 좋아 보이지 않아.",28,w,INT:A4A15205:8
 Speech_PRED_PENG_Automated_NumDownFour,0,넷 쓰러졌군. 넷이라니? 누가 지금 웃고 있는 거야?,29,w,INT:A4A15205:30
-Speech_PRED_PENG_Automated_NumDownOne,0,하나 쓰러졌군. 좋은 소식은 아니야. 하지만 남은 너희가 최선을 다해 날 실망시키지 않을 거라 믿어.,56,w,
+Speech_PRED_PENG_Automated_NumDownOne,0,하나 쓰러졌군. 좋은 소식은 아니야. 하지만 남은 너희가 최선을 다해 날 실망시키지 않을 거라 믿어.,56,w,BANK:0B71DB72
 Speech_PRED_PENG_Automated_NumDownThree,0,놈을 찾아. 벌써 셋이나 쓰러졌다고.,20,w,INT:A4A15205:40
 Speech_PRED_PENG_Automated_NumDownThree_2,0,셋이나 쓰러졌다니! 놈한테 당하지 않았으면 도망가는 게 좋을 거야. 내가 직접 너희를 잡아 다리를 부러뜨릴 테니까!,64,w,INT:A4A15205:2
 Speech_PRED_PENG_Automated_NumDownTwo,0,"내가 기대한 광경은 아니로군. 용병은 둘이나 쓰러졌는데, 아직 배트맨은 발견도 못했어.",48,w,INT:A4A15205:39
@@ -3854,7 +3854,7 @@ Speech_PRED_STRANGE_See_Batman_02,0,놈이 저기 있어! 배트맨이 저기 �
 Speech_PRED_STRANGE_See_Batman_03,0,다들 눈이 멀었나? 배트맨이 저기 있다고!,23,w,INT:B3CC4EAE:4
 Speech_PRED_STRANGE_See_Batman_04,0,배트맨이 저기 있다!,11,w,INT:B3CC4EAE:0
 Speech_PRED_STRANGE_See_Batman_05,0,배트맨이 방 안에 있어!,13,w,INT:B3CC4EAE:2
-Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,"넌 이기지 못해. 이길 수 없단 말이다. 나, 휴고 스트레인지가 너의 뒤를 잇는다. 내가 고담시를 구했어.",59,w,
+Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,"넌 이기지 못해. 이길 수 없단 말이다. 나, 휴고 스트레인지가 너의 뒤를 잇는다. 내가 고담시를 구했어.",59,w,BANK:1C3F8264
 Speech_PRED_STRANGE_Strange_to_Tyger_01,0,"영광스러운 날이로군. 프로토콜 10도 발동했고, 배트맨도 곧 죽을 테니 말이야.",44,w,INT:D3C582B5:5
 Speech_PRED_STRANGE_Strange_to_Tyger_02,0,배트맨을 과소평가하지 마. 놈은 여기로 들어올 거야. 너희를 쓰러뜨리려 하겠지. 절대 그런 일이 벌어져선 안 돼.,63,w,INT:D3C582B5:7
 Speech_PRED_STRANGE_Strange_to_Tyger_03,0,이제 고담시의 새로운 시대가 펼쳐지는 거야.,24,w,INT:D3C582B5:1
@@ -4237,9 +4237,9 @@ Speech_PRED_THUG1_FULL_Terrified_T179,0,"이런, 인질이 하나 사라졌어! 
 Speech_PRED_THUG1_FULL_Terrified_T180,0,"인질 둘이 대체 어디로 간 거야. 이런, 대장한테 죽었다.",32,w,INT:C125723E:43
 Speech_PRED_THUG1_FULL_Terrified_T181,0,셋이 사라졌다고? 대장이 날 죽일 거야!,22,w,INT:C125723E:42
 Speech_PRED_THUG1_FULL_Terrified_T182_01,0,나한테서 떨어지지 않으면 이년을 죽여버리겠어!,25,w,INT:C125723E:80
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,"제기랄, 총이 고장 났어.",14,w,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,이 빌어먹을 총은 뭐가 문제야?,17,w,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,"이런, 뭐가 문제야? 작동하라고!",18,w,
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,"제기랄, 총이 고장 났어.",14,w,BANK:3843B96D
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,이 빌어먹을 총은 뭐가 문제야?,17,w,BANK:0977CFED
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,"이런, 뭐가 문제야? 작동하라고!",18,w,BANK:3856B639
 Speech_PRED_THUG1_Generic_G001,0,...,3,a,INT:60609B3D:15
 Speech_PRED_THUG1_Generic_G002,0,날 내려줘!,6,w,INT:60609B3D:11
 Speech_PRED_THUG1_Generic_G002_01,0,도와줘! 도와달라고!,11,w,INT:60609B3D:5
@@ -4262,7 +4262,7 @@ Speech_PRED_THUG1_Generic_G011_01,0,여자를 찾아야 해. 수색해!,15,w,INT
 Speech_PRED_THUG1_Generic_G012,0,쏘지 마! 쏘지 마!,11,w,INT:60609B3D:2
 Speech_PRED_THUG1_Generic_G012_01,0,우리는 아무 짓도 안 했어! 쏘지 마!,21,w,INT:60609B3D:7
 Speech_PRED_THUG1_Generic_G012_02,0,제발! 우리 쏘지 말라고!,14,w,INT:60609B3D:8
-Speech_PRED_THUG1_Nervous_Confident_C001_01,0,뭐?,2,w,
+Speech_PRED_THUG1_Nervous_Confident_C001_01,0,뭐?,2,w,BANK:399F192C
 Speech_PRED_THUG1_Nervous_N001,0,좋지 않은데.,7,w,INT:FE9963E8:78
 Speech_PRED_THUG1_Nervous_N001_01,0,무슨 일이지. 여기는 우리가 지배한다고 생각했는데.,28,w,INT:FE9963E8:73
 Speech_PRED_THUG1_Nervous_N001_02,0,대체 무슨 일이야?,10,w,INT:FE9963E8:59
@@ -4795,9 +4795,9 @@ Speech_PRED_THUG8_FULL_Terrified_T179_01,0,제기랄. 인질을 잃어버렸군.
 Speech_PRED_THUG8_FULL_Terrified_T180,0,인질 둘이 어디로 간 거야?,15,w,INT:59BD7319:69
 Speech_PRED_THUG8_FULL_Terrified_T181,0,인질 셋이 있었잖아? 지금은 아무도 없네.,23,w,INT:59BD7319:0
 Speech_PRED_THUG8_FULL_Terrified_T182_01,0,가까이 다가오면 이년 대가리에 구멍을 내주겠어!,26,w,INT:76550AEB
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,"빌어먹을 총 같으니, 대체 뭐가 문제야?",22,w,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,이 빌어먹을 총은 뭐가 문제야?,17,w,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,"제발, 작동하라고. 작동해!",15,w,
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,"빌어먹을 총 같으니, 대체 뭐가 문제야?",22,w,BANK:00E000F3
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,이 빌어먹을 총은 뭐가 문제야?,17,w,BANK:2CC2015B
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,"제발, 작동하라고. 작동해!",15,w,BANK:2349EB0A
 Speech_PRED_THUG8_Generic_G002,0,날 내려줘!,6,w,INT:6886C1E8:3
 Speech_PRED_THUG8_Generic_G002_01,0,도와줘! 도와달라고!,11,w,INT:6886C1E8:13
 Speech_PRED_THUG8_Generic_G004,0,여기서 풀어줘!,8,w,INT:6886C1E8:0
@@ -4817,7 +4817,7 @@ Speech_PRED_THUG8_Generic_G010_01,0,당장 놈을 찾아야 해!,12,w,INT:6886C1
 Speech_PRED_THUG8_Generic_G011,0,당장 여자를 찾아!,10,w,INT:6886C1E8:6
 Speech_PRED_THUG8_Generic_G011_01,0,여자를 찾아야 해. 수색해!,15,w,INT:6886C1E8:17
 Speech_PRED_THUG8_Generic_G012,0,쏘지 마! 쏘지 마!,11,w,INT:6886C1E8:9
-Speech_PRED_THUG8_Nervous_Confident_C001_01,0,뭐야?,3,w,
+Speech_PRED_THUG8_Nervous_Confident_C001_01,0,뭐야?,3,w,BANK:18047197
 Speech_PRED_THUG8_Nervous_N001,0,좋지 않은데.,7,w,INT:1BE7C29D:61
 Speech_PRED_THUG8_Nervous_N001_01,0,무슨 일이지. 여기는 우리가 지배한다고 생각했는데.,28,w,INT:1BE7C29D:76
 Speech_PRED_THUG8_Nervous_N001_02,0,대체 무슨 일이야?,10,w,INT:1BE7C29D:132
@@ -4995,8 +4995,8 @@ Speech_PRED_TYGER1_Nervous_N012_01,0,바닥의 구멍이야!,9,w,INT:1072F84F:57
 Speech_PRED_TYGER1_Nervous_N016_01,0,응?,2,w,INT:1072F84F:39
 Speech_PRED_TYGER1_Nervous_N017_01,0,죽어라!,4,w,INT:1072F84F:77
 Speech_PRED_TYGER1_Nervous_N018_01,0,목표가 우리 위에서 이동하고 있다.,19,w,INT:1072F84F:10
-Speech_PRED_TYGER1_Nervous_N020_01,0,목표가 사라졌다.,9,w,
-Speech_PRED_TYGER1_Nervous_N020_02,0,목표를 놓쳤다.,8,w,
+Speech_PRED_TYGER1_Nervous_N020_01,0,목표가 사라졌다.,9,w,BANK:0D7355F1
+Speech_PRED_TYGER1_Nervous_N020_02,0,목표를 놓쳤다.,8,w,BANK:2D5B41C9
 Speech_PRED_TYGER1_Nervous_N022_01,0,재장전 중이다.,8,w,INT:1072F84F:0
 Speech_PRED_TYGER1_Nervous_N023_01,0,현 위치 위쪽에서 목표를 발견했다.,19,w,INT:1072F84F:19
 Speech_PRED_TYGER1_Nervous_N025_01,0,알린다. 이동하라.,10,w,INT:1072F84F:78
@@ -5140,8 +5140,8 @@ Speech_PRED_TYGER2_Nervous_N012_01,0,바닥의 구멍이야!,9,w,INT:6B4A49B4:8
 Speech_PRED_TYGER2_Nervous_N016_01,0,응?,2,w,INT:6B4A49B4:29
 Speech_PRED_TYGER2_Nervous_N017_01,0,죽어라!,4,w,INT:6B4A49B4:33
 Speech_PRED_TYGER2_Nervous_N018_01,0,목표가 우리 위에서 이동하고 있다.,19,w,INT:6B4A49B4:64
-Speech_PRED_TYGER2_Nervous_N020_01,0,목표가 사라졌다.,9,w,
-Speech_PRED_TYGER2_Nervous_N020_02,0,목표를 놓쳤다.,8,w,
+Speech_PRED_TYGER2_Nervous_N020_01,0,목표가 사라졌다.,9,w,BANK:013E8A3B
+Speech_PRED_TYGER2_Nervous_N020_02,0,목표를 놓쳤다.,8,w,BANK:2E76A8FA
 Speech_PRED_TYGER2_Nervous_N022_01,0,재장전 중이다.,8,w,INT:6B4A49B4:9
 Speech_PRED_TYGER2_Nervous_N023_01,0,현 위치 위쪽에서 목표를 발견했다.,19,w,INT:6B4A49B4:111
 Speech_PRED_TYGER2_Nervous_N025_01,0,알린다. 이동하라.,10,w,INT:6B4A49B4:11
@@ -5514,7 +5514,7 @@ Speech_RIDDLER_R2_Hostage_scream_at_BM_02,0,"놈은 미쳤어요, 배트맨! 날
 Speech_RIDDLER_R2_Hostage_screams_01,0,날 풀어줘!,6,w,INT:714AE534:2
 Speech_RIDDLER_R2_Hostage_screams_02,0,살려주세요!,6,w,INT:714AE534:0
 Speech_RIDDLER_R2_Hostage_screams_03,0,살려줘요!,5,w,INT:714AE534:1
-Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,"답을 골라, 배트맨.",11,w,
+Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,"답을 골라, 배트맨.",11,w,BANK:0249E644
 Speech_RIDDLER_R2_Post_hostage_save_idles_01,0,"이 코드를 기억해요. 8-6-0, 1-2-0.",25,w,INT:85347B3C:2
 Speech_RIDDLER_R2_Post_hostage_save_idles_02,0,수용소 시절의 니그마가 기억나요. 언제나 자신이 남들보다 뛰어나다고 생각했죠. 놈을 혼쭐 내줘요.,54,w,INT:85347B3C:0
 Speech_RIDDLER_R2_Post_hostage_save_idles_03,0,살려줘서 고마웠어요.,11,w,INT:85347B3C:1
@@ -5687,9 +5687,9 @@ Speech_RIDDLER_R6_buttonloops_R6_Riddler_button_11,0,말도 안 돼!,7,w,INT:6E2
 Speech_RIDDLER_R_Cheat_Cheat,0,그건 반칙이야! 그래도 놀랍군. 네놈이 해결하기 너무 어렵다는 것은 알고 있었지만.,46,w,
 Speech_RIDDLER_R_Cheat_Cheat_2,0,내 문제를 풀려고 반칙을 하다니. 솔직히 실망스럽지는 않군. 너라면 이렇게 할 수밖에 없었겠지.,53,w,
 Speech_RIDDLER_R_Cheat_Cheat_3,0,"반칙이나 쓰는 사람은 성공할 수 없지, 어둠의 기사. 널 쓰러뜨렸을 때를 떠올려봐.",46,w,
-Speech_RIDDLER_R_Cheat_Cheat__2,0,내 문제를 풀려고 반칙을 하다니. 솔직히 실망스럽지는 않군. 너라면 이렇게 할 수밖에 없었겠지.,53,w,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,"네가 그 생각을 못해봤을 거라 생각하나, 배트맨? 네놈의 그 작은 뇌로 상상할 수 있는 모든 경우를 이미 다 생각해봤다고!",68,w,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,내 문제를 피해갈 수 있을 거라 생각했어?,23,w,
+Speech_RIDDLER_R_Cheat_Cheat__2,0,내 문제를 풀려고 반칙을 하다니. 솔직히 실망스럽지는 않군. 너라면 이렇게 할 수밖에 없었겠지.,53,w,BANK:1E3D3796
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,"네가 그 생각을 못해봤을 거라 생각하나, 배트맨? 네놈의 그 작은 뇌로 상상할 수 있는 모든 경우를 이미 다 생각해봤다고!",68,w,BANK:2B16D548
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,내 문제를 피해갈 수 있을 거라 생각했어?,23,w,BANK:359D6351
 Speech_RIDDLER_R_Count_down2_01,0,셋...,4,w,INT:B7EA52E2:2
 Speech_RIDDLER_R_Count_down2_02,0,둘...,4,w,INT:B7EA52E2:3
 Speech_RIDDLER_R_Count_down2_03,0,하나...,5,w,INT:B7EA52E2:1
@@ -5765,7 +5765,7 @@ Speech_RIDDLES_CAMEO_DONOTUSE_59,0,어디서 과거의 멋진 풍경을 볼 수 
 Speech_RIDDLES_CAMEO_DONOTUSE_60,0,"범죄는 세계적인 문제지. 넌 막을 수 없어, 배트맨.",29,w,INT:B52CC069:18
 Speech_RIDDLES_CAMEO_DONOTUSE_61,0,전부 다 읽어봐! 이건 타임즈의 표시인가?,23,w,INT:B52CC069:5
 Speech_RIDDLES_CAMEO_DONOTUSE_62,0,자즈가 아직도 위협적인가? 이 친구가 궁금해서 전화를 했더군.,34,w,INT:B52CC069:27
-Speech_RIDDLES_CAMEO_DONOTUSE_63,0,이 문제는 색다른 관점에서 봐야만 풀 수 있지. 네가 풀 수 있을까?,38,w,
+Speech_RIDDLES_CAMEO_DONOTUSE_63,0,이 문제는 색다른 관점에서 봐야만 풀 수 있지. 네가 풀 수 있을까?,38,w,BANK:0A808E53
 Speech_SEQUENCE_CAT_GOTO_IVY_01,0,"이봐, 아이비? 여기 있어?",15,w,
 Speech_SEQUENCE_CAT_GOTO_IVY_02,0,여기 온 걸 후회할 거야!,14,w,INT:2AD031D1:2
 Speech_SEQUENCE_CAT_GOTO_IVY_04,0,"이런, 아직도 나한테 화가 난 거야? 정말로?",25,w,INT:2AD031D1:9
@@ -5793,7 +5793,7 @@ Speech_SEQUENCE_CATsaveBAT_03,0,내 도움을 바라는 것 같아서 말이야.
 Speech_SEQUENCE_CATsaveBAT_04,0,맞아. 그때 내가 손톱 하나를 빠지게 했지.,24,w,INT:4CFEAD20:5
 Speech_SEQUENCE_CATsaveBAT_05alt,0,그 우울한 녀석은 당신이 맡아. 난 재치 있는 녀석을 맞지.,33,w,INT:4CFEAD20:1
 Speech_SEQUENCE_CATsaveBAT_06,0,이제 우리 둘 다 프로토콜 10의 정체를 알게 된 것 같은데? 막고 싶다면 서둘러야 할 거야.,52,w,INT:4CFEAD20:3
-Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,"나야, 나.",6,w,
+Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,"나야, 나.",6,w,BANK:156F8775
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_01,0,"날 이용하려는 생각이겠지, 하비? 난 쉽게 넘어가지 않아.",32,w,INT:780C3DCC:1
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_04,0,그 더러운 발 당장 치워.,14,w,INT:780C3DCC:2
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_05,0,투페이스가 말하는 거 못 들었어?,18,w,INT:780C3DCC:0
@@ -8982,12 +8982,12 @@ Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_02,0,엿 먹어!,5,w,INT:884
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_03,0,조커는 곧 죽을 거야. 그러면 누가 웃는지 보자고!,28,w,INT:8846369D:8
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_04,0,입 닥쳐!,5,w,INT:8846369D:7
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_05,0,입을 꿰매줄까!,8,w,INT:8846369D:5
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,저 등신들을 제철소로 데려가서 강철 용광로 속에 집어던지자. 그리고 멋진 동상으로 만들어 펭귄 님에게 바치는 건 어때?,66,w,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,저 등신들을 제철소로 데려가서 강철 용광로 속에 집어던지자. 그리고 멋진 동상으로 만들어 펭귄 님에게 바치는 건 어때?,66,w,BANK:3EAB35A2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_07,0,좋은 생각이야. 다들 들었지? 너희는 예술 작품이 될 거야.,33,w,INT:8846369D:0
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_08,0,그만해. 시키는 대로 다 할게.,17,w,INT:8846369D:2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_09,0,난 아니야.,6,w,INT:8846369D:6
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_10,0,무슨 소리야. 놈들이 우릴 죽일 거라고.,22,w,INT:8846369D:9
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,우린 죽은 목숨이야.,11,w,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,우린 죽은 목숨이야.,11,w,BANK:208936A9
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_12,0,그럼 난 시키는 대로 다 하지. 이 등신은 나도 몰라.,30,w,INT:8846369D:4
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_01,0,이제 우리는 어쩌지? 다들 편을 가르고 있어. 우리는 버려질 거야.,37,w,INT:14324CC5:3
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_02,0,누가 이길 것 같아? 조커?,15,w,INT:14324CC5:0

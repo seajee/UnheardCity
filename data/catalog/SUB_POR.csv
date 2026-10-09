@@ -53,7 +53,7 @@ Speech_Bully_C_conv_01,0,"Não me importa o que você fez lá fora. Aqui dentro,
 Speech_Bully_C_conv_02,0,"Oh, Deus, por favor. Não faz isso!",34,a,INT:51FFFB21:3
 Speech_Bully_C_conv_03,0,"Parece que temos um chorão aqui. O que há de errado, chorão? Quer a mamãe? Bem, não me importo. Vou atrás dela também.",118,a,INT:51FFFB21:0
 Speech_Bully_C_conv_04,0,"Não... Não, por favor!",22,a,INT:51FFFB21:1
-Speech_Bully_C_conv_05,0,"Ah, vai ser divertido, verme. Vamos ver quantas lágrimas você consegue derramar.",80,a,
+Speech_Bully_C_conv_05,0,"Ah, vai ser divertido, verme. Vamos ver quantas lágrimas você consegue derramar.",80,a,BANK:2FE73572
 Speech_Bully_D_conv_01,0,"Quanto mais você aguenta, garotinha?",36,a,INT:1AB4A188:4
 Speech_Bully_D_conv_02,0,Por favor... Me ajude!,22,a,INT:1AB4A188:2
 Speech_Bully_D_conv_03,0,"Ninguém vai vir, garotinha. Ou faz o que quero, ou te mato aqui mesmo. É que, se eu tiver que te matar, vou aproveitar bem.",123,a,INT:1AB4A188:1
@@ -230,7 +230,7 @@ Speech_CHAR_BATMAN_No_entry_chimney_4,0,Por que mudar agora?,20,a,INT:35DB4B71:0
 Speech_CHAR_BATMAN_No_entry_chimney_5,0,"Bem, você está com sorte. O outro único caminho é pelos trocadores de calor ao sul do prédio.",93,a,INT:35DB4B71:1
 Speech_CHAR_BATMAN_No_entry_chimney_6,0,Vou marcar no seu mapa.,23,a,INT:35DB4B71:4
 Speech_CHAR_BATMAN_Platform_grenade_01,0,Não posso usar outra granada. Ela deixaria esta camada de gelo que muito instável.,82,a,INT:90AE4DEF
-Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,O refém será ferido se eu tentar fazer isso.,44,a,
+Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,O refém será ferido se eu tentar fazer isso.,44,a,BANK:182D1BA4
 Speech_CHAR_BATMAN_Riddle_01,0,Preciso resolver o enigma antes de sair.,40,a,INT:C4D54B5F
 Speech_CHAR_BATMAN_Rubble_01,0,A fornalha ficou instável demais e fez o túnel desabar.,55,a,INT:C41B0D9F
 Speech_CHAR_BATMAN_Safe_later_01,0,Não há tempo para fazer isso agora. Vai demorar muito para quebrar o gelo.,74,a,INT:56E62E79:0
@@ -505,10 +505,10 @@ Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_7_COLD_Cold_7,0,Mais n
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_8_COLD_Cold_8,0,Como pode não ter dado pra gente alguma coisa para nos manter aquecidos quando fomos jogados aqui?,98,a,INT:E3382B19
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_9_COLD_Cold_9,0,"Ei, Strange! Que tal mandar uns casacos pra gente aqui embaixo? Estamos congelando até a alma!",94,a,INT:E3382B18
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_COLD_Cold,0,"Brrrr, tá frio.",15,a,INT:0D89934C
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,Disseram que o Charada estava de volta. Parece que tinham razão.,64,a,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,Vi umas coisas dessas no asilo. O Charada as deixava pro Batman.,64,a,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,O que há de errado com o doido do Charada? Ele não tem coisa melhor pra fazer do que espalhar pontos de interrogação verdes por Arkham City?,140,a,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,"Então o Charada voltou, hein? Tá na cara. Já vi esses pontos de interrogação esquisitos por Arkham City inteira.",112,a,
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,Disseram que o Charada estava de volta. Parece que tinham razão.,64,a,BANK:25303577
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,Vi umas coisas dessas no asilo. O Charada as deixava pro Batman.,64,a,BANK:17D7BFFE
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,O que há de errado com o doido do Charada? Ele não tem coisa melhor pra fazer do que espalhar pontos de interrogação verdes por Arkham City?,140,a,BANK:13B513D8
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,"Então o Charada voltou, hein? Tá na cara. Já vi esses pontos de interrogação esquisitos por Arkham City inteira.",112,a,BANK:26F7424F
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_2_CH2_J_01_2,0,O Coringa não está doente. Ele só está brincando com todo mundo.,64,a,INT:86347376
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_3_CH2_J_01_3,0,"Acho que a ""última risada"" já começou.",38,a,INT:86347377
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_4_CH2_J_01_4,0,O Coringa é o rei de Arkham City. Só temos que lembrar as pessoas disso.,72,a,INT:86347370
@@ -776,10 +776,10 @@ Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_7_COLD_Cold_7,0,Mais n
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_8_COLD_Cold_8,0,Como pode não ter dado pra gente alguma coisa para nos manter aquecidos quando fomos jogados aqui?,98,a,INT:0F8AA465
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_9_COLD_Cold_9,0,"Ei, Strange! Que tal mandar uns casacos pra gente aqui embaixo? Estamos congelando até a alma!",94,a,INT:0F8AA464
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_COLD_Cold,0,"Brrrr, tá frio.",15,a,INT:CD2831B0
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,Quem deixa pontos de interrogação verdes por aí?,48,a,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,O Charada deixou essas coisas por aí? Parece mesmo coisa dele.,62,a,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,Por que o Charada está espalhando essas coisas por Arkham City inteira?,71,a,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,Quanto será que consigo por uma dessas coisas do Charada?,57,a,
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,Quem deixa pontos de interrogação verdes por aí?,48,a,BANK:39F7F238
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,O Charada deixou essas coisas por aí? Parece mesmo coisa dele.,62,a,BANK:256119F8
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,Por que o Charada está espalhando essas coisas por Arkham City inteira?,71,a,BANK:2E3B6B66
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,Quanto será que consigo por uma dessas coisas do Charada?,57,a,BANK:31D2DA3D
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_01_TEMP_01,0,"Ouvi dizer que a Hera estava aqui. Essa gata é demais, mas de jeito nenhum que vou chegar perto dela.",101,a,INT:9E0E58D3
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_02_TEMP_02,0,"De jeito nenhum que vou chegar perto dessas plantas esquisitas. A Hera pode ser gostosa, mas é perigosa também.",111,a,INT:9E0E58D0
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_03_TEMP_03,0,Ouvi dizer que o Bane tá em algum lugar em Arkham City.,55,a,INT:9E0E58D1
@@ -1423,19 +1423,19 @@ Speech_CHAR_JL1_CH2_to_thugs_02,0,Peguem-no e eu o quebro!,24,a,INT:D3D93DA6:1
 Speech_CHAR_JL1_CH2_to_thugs_03,0,Segurem-no aí no chão!,22,a,INT:D3D93DA6:4
 Speech_CHAR_JL1_CH2_to_thugs_04,0,O que estão fazendo? Segurem firme!,35,a,INT:D3D93DA6:0
 Speech_CHAR_JL1_CH2_to_thugs_05,0,"Façam com que ele fique ocupado, eu faço o resto!",49,a,INT:D3D93DA6:3
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,"Acabem com ele, camaradas!",26,a,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,Não deixem que ele vença!,25,a,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,O morceguinho não é páreo para nós.,35,a,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,Batam nele!,11,a,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,Arranquem a cabeça dele!,24,a,
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,"Acabem com ele, camaradas!",26,a,BANK:1C69EFFF
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,Não deixem que ele vença!,25,a,BANK:07A388FA
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,O morceguinho não é páreo para nós.,35,a,BANK:3FBD7B70
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,Batam nele!,11,a,BANK:194E1BD2
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,Arranquem a cabeça dele!,24,a,BANK:0BA18FF5
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_02,0,Soube que derrotou meu irmão. Ele sempre foi mais fraco do que eu!,66,a,INT:2375D8B5:0
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_03,0,Vou arrancar sua máscara para o Pinguim!,40,a,INT:2375D8B5:1
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,Quebrem as pernas dele!,23,a,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,Arranquem os olhos!,19,a,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,Esmague os ossos!,17,a,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,Não falhem conosco!,19,a,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,Façam com que ele sangre!,25,a,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,Matem o Morcego!,16,a,
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,Quebrem as pernas dele!,23,a,BANK:21FE8D7D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,Arranquem os olhos!,19,a,BANK:1D991221
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,Esmague os ossos!,17,a,BANK:0E260C9D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,Não falhem conosco!,19,a,BANK:0DD61A80
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,Façam com que ele sangre!,25,a,BANK:162B843D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,Matem o Morcego!,16,a,BANK:05FD9E98
 Speech_CHAR_JL2_IDLES_01,0,Você parece tão forte. Você não é tão forte. Eu te mato só com uma mão.,71,a,INT:19629873:3
 Speech_CHAR_JL2_IDLES_06,0,Por que você não morre?,23,a,INT:19629873:0
 Speech_CHAR_JL2_IDLES_07,0,Vou matar você!,15,a,INT:19629873:1
@@ -1452,9 +1452,9 @@ Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,0,"Todos os recrutas novos vão passar po
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,1,"Sei que alguns de vocês podem se sentir desconfortáveis com a ideia de um mercenário russo enorme revistando suas cavidades, mas não se preocupem.",146,a,INT:1BAF8DCD:0
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,2,"Ele quase nunca perfura um órgão vital. Vocês podem até gostar, como eu gostei.",79,a,INT:1BAF8DCD:0
 Speech_CHAR_JOKER_AnswerMachine_One_A_01,0,Você tem uma chamada não atendida. Chamada recebida há três horas.,66,a,INT:C57972AB
-Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,"Sejam bem-vindos, internos. Vocês estão dando seus primeiros passos para um mundo melhor.",89,a,
-Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,1,"Um mundo de diversão, maldade e o melhor de tudo, um mundo no qual a única pessoa para a qual vocês precisam responder sou eu.",126,a,
-Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"O que está fazendo, Morcego? Pensei que fôssemos amigos, trabalhando juntos e tudo mais.",88,a,INT:20CDB23A:0
+Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,"Sejam bem-vindos, internos. Vocês estão dando seus primeiros passos para um mundo melhor.",89,a,BANK:3EF85836
+Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,1,"Um mundo de diversão, maldade e o melhor de tudo, um mundo no qual a única pessoa para a qual vocês precisam responder sou eu.",126,a,BANK:3EF85836
+Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"O que está fazendo, Morcego? Pensei que fôssemos amigos, trabalhando juntos e tudo mais.",88,a,BANK:0DA87E61
 Speech_CHAR_JOKER_CH5_working_with_freeze_02,0,"Daqui do meu leito, enquanto me agarro desesperadamente ao que me resta de vida, parece que você me traiu e começou a trabalhar com a geladeira ambulante.",154,a,INT:20CDB23A:2
 Speech_CHAR_JOKER_CH5_working_with_freeze_03,0,"Bem, nesse jogo entram dois. Experimente voltar àquele boneco de neve traidor no DPGC sem que meus rapazes estourem sua cabeça pontuda. Eu te desafio.",150,a,INT:20CDB23A:1
 Speech_CHAR_JOKER_CH6_SteelMill_noentry_01,0,"Ei, Morcego, sou eu. Enquanto você salvava a Sra. Vale, tomei a liberdade de reforçar a segurança na minha Siderúrgica.",119,a,INT:6FC47FDE:0
@@ -1470,13 +1470,13 @@ Speech_CHAR_JOKER_Come_to_theatre_06,0,"Onde está você, Batman? Estou com seu 
 Speech_CHAR_JOKER_Come_to_theatre_08,0,"Por que demora tanto, Batman? Ah, espere. Já entendi. Quer que eu acabe com esta mulher irritante?",98,a,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Come_to_theatre_08,1,"Afinal, ela deve ficar enchendo sua paciência com todo o blá-blá-blá místico. Então tá. Vou fazer isso. Mas você fica me devendo, certo?",136,a,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Leaving_to_Movie_01,0,Vejo você logo! TCHAAAU!!!,26,a,
-Speech_CHAR_JOKER_Prank_Killing_01,0,"Ei, Morcego. Andei pensando. Deve ser bem difícil para você lutar em Arkham City no seu estado atual.",101,a,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_01,1,"Acho que não preciso lembrar você de que está morrendo, certo? Mas a solução é simples. Pare de lutar com esses idiotas.",120,a,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_01,2,Experimente uma tática diferente. Mate-os.,42,a,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_02,0,"Oi, Morcego. Ora, não fique quieto, fale comigo. Não há nada do que se envergonhar. Só precisa superar essa coisa de não matar.",127,a,INT:3F57927C:1
-Speech_CHAR_JOKER_Prank_Killing_02,1,"Vamos admitir, matar é tão mais fácil do que fazer todo o esforço para mantê-los vivos, não é?",94,a,INT:3F57927C:1
-Speech_CHAR_JOKER_Prank_Killing_03,0,"Mate alguém logo. Mate, mate, mate, mate, mate! Estou vendo nos seus olhos. A raiva, a frustração, os sinais de tensão sexual reprimida.",136,a,INT:3F57927C:0
-Speech_CHAR_JOKER_Prank_Killing_03,1,"Ah, espere, isso é só quando você me vê?",40,a,INT:3F57927C:0
+Speech_CHAR_JOKER_Prank_Killing_01,0,"Ei, Morcego. Andei pensando. Deve ser bem difícil para você lutar em Arkham City no seu estado atual.",101,a,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_01,1,"Acho que não preciso lembrar você de que está morrendo, certo? Mas a solução é simples. Pare de lutar com esses idiotas.",120,a,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_01,2,Experimente uma tática diferente. Mate-os.,42,a,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_02,0,"Oi, Morcego. Ora, não fique quieto, fale comigo. Não há nada do que se envergonhar. Só precisa superar essa coisa de não matar.",127,a,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_02,1,"Vamos admitir, matar é tão mais fácil do que fazer todo o esforço para mantê-los vivos, não é?",94,a,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_03,0,"Mate alguém logo. Mate, mate, mate, mate, mate! Estou vendo nos seus olhos. A raiva, a frustração, os sinais de tensão sexual reprimida.",136,a,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_03,1,"Ah, espere, isso é só quando você me vê?",40,a,BANK:0DA87E61
 Speech_CHAR_RAS_Demon_trials_01,0,"Bem-vindo, Detetive. Sou o grande Rā's al Ghūl. Diante de você está sua primeira Prova do Demônio.",98,w,INT:208541FB:3
 Speech_CHAR_RAS_Demon_trials_02,0,Basta beber do cálice. É simples assim.,39,a,INT:208541FB:7
 Speech_CHAR_RAS_Demon_trials_03,0,"Bom. Sinta o Sangue do Demônio correr por suas veias, restaurando sua saúde e dobrando sua vontade.",99,a,INT:208541FB:2
@@ -1990,9 +1990,9 @@ Speech_CH_ZERO_PENG_TRASHTALK2_03,0,"Não pode fugir! Não pode se esconder. Ter
 Speech_CH_ZERO_PENG_fightcomments_02,0,Não deixem ele fugir!,21,a,INT:862BABCE:1
 Speech_CH_ZERO_PENG_fightcomments_03,0,"Vai pagar por isto, Wayne!",26,a,INT:862BABCE:0
 Speech_CH_ZERO_PENG_fightcomments_04,0,"Quando o bando acabar com você, vou pessoalmente quebrar cada osso das suas duas mãos!",86,a,INT:862BABCE:2
-Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,Machuquem ele! Acho que ele quebrou minha maldita mão!,54,a,
+Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,Machuquem ele! Acho que ele quebrou minha maldita mão!,54,a,BANK:235C3AB2
 Speech_CINEMATIC_CH1_CATWOMAN_SAVED_01,0,Protesto!,9,a,INT:7572263F:12
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,"Saiam, rapazes. É hora da iniciação!",36,a,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,"Saiam, rapazes. É hora da iniciação!",36,a,BANK:25F1B5ED
 Speech_CINEMATIC_CH4_MEET_TALIA_24,0,"Então, que as provas comecem.",29,a,INT:B8C699A7:0
 Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_08,0,Vamos à contagem!,17,a,INT:7B4F0FA6:0
 Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_33,0,"Oh, anime-se, Morcego. O último ato está só começando e vai ser incrível!",73,a,
@@ -2018,73 +2018,73 @@ Speech_CINEMATIC_SPECIAL_NEW_INTRO_29,0,"Se fosse por mim, você já estaria mor
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_30,0,Acho que devo lhe agradecer. Capturar Bruce Wayne é bem mais fácil do que o Batman.,83,a,INT:A7DCFDF1:8
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_30,1,"E agora que temos você, o Protocolo 10 está pronto para começar.",64,a,INT:A7DCFDF1:8
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_31,0,"Será meu legado, um monumento ao seu fracasso. E se tentar me deter, garanto que todos saberão seu segredo.",107,a,INT:A7DCFDF1:23
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,Batman! Ele está aqui!,22,a,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,Cuidado! É o Batman!,20,a,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,Cuidado! É o Morcego!,21,a,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,Cuidado! O Batman tá aqui!,26,a,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,É a Mulher-Gato!,16,a,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,Quem deixou a Mulher-Gato entrar!?,34,a,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,É a Gata!,9,a,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,Que diabos ela tá fazendo aqui?,31,a,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,É o maldito Morcego!,20,a,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,O Morcego tá aqui!,18,a,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,Batman! É o Batman!,19,a,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,Mulher-Gato! Ela tá aqui!,25,a,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,O que a Mulher-Gato tá fazendo aqui?,36,a,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,Mulher-Gato!,12,a,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,O que ela tá fazendo aqui?,26,a,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,É o Batman!,11,a,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,O que o Morcego tá fazendo aqui?,32,a,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,É o Morcego!,12,a,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,É a Mulher-Gato!,16,a,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,Cuidado! É a Gata!,18,a,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,A Mulher-Gato tá aqui!,22,a,
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,Batman! Ele está aqui!,22,a,BANK:180A0B2F
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,Cuidado! É o Batman!,20,a,BANK:2A48CADB
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,Cuidado! É o Morcego!,21,a,BANK:1341040C
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,Cuidado! O Batman tá aqui!,26,a,BANK:1E93E5E9
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,É a Mulher-Gato!,16,a,BANK:0773F93B
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,Quem deixou a Mulher-Gato entrar!?,34,a,BANK:0F9ED982
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,É a Gata!,9,a,BANK:32C19BD6
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,Que diabos ela tá fazendo aqui?,31,a,BANK:0AF108CA
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,É o maldito Morcego!,20,a,BANK:2DC2D5E8
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,O Morcego tá aqui!,18,a,BANK:2132CEE2
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,Batman! É o Batman!,19,a,BANK:0276AFF2
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,Mulher-Gato! Ela tá aqui!,25,a,BANK:19EB9108
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,O que a Mulher-Gato tá fazendo aqui?,36,a,BANK:3E549259
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,Mulher-Gato!,12,a,BANK:112CC18B
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,O que ela tá fazendo aqui?,26,a,BANK:1932B3C5
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,É o Batman!,11,a,BANK:35611822
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,O que o Morcego tá fazendo aqui?,32,a,BANK:2B0F03A2
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,É o Morcego!,12,a,BANK:2D672B34
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,É a Mulher-Gato!,16,a,BANK:02ED1282
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,Cuidado! É a Gata!,18,a,BANK:259F9915
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,A Mulher-Gato tá aqui!,22,a,BANK:173835D9
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_01,0,A droga da arma tá emperrada.,29,a,INT:A2BDE925:3
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_02,0,O que tem de errado com essa arma estúpida?,43,a,INT:A2BDE925:15
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,É o Batman!,11,a,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,O que o Morcego tá fazendo aqui?,32,a,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,É o Morcego!,12,a,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,É a Mulher-Gato!,16,a,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,Cuidado! É a Gata!,18,a,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,A Mulher-Gato tá aqui!,22,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,Batman! Ele está aqui!,22,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,Cuidado! É o Batman!,20,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,Cuidado! É o Morcego!,21,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,Cuidado! O Batman está aqui!,28,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,É a Mulher-Gato!,16,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,Quem deixou a Mulher-Gato entrar!?,34,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,É a Gata!,9,a,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,Que diabos ela tá fazendo aqui?,31,a,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,É o maldito Morcego!,20,a,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,O Morcego tá aqui!,18,a,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,Batman! É o Batman!,19,a,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,Mulher-Gato! Ela tá aqui!,25,a,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,O que a Mulher-Gato tá fazendo aqui?,36,a,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,Mulher-Gato!,12,a,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,O que ela tá fazendo aqui?,26,a,
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,É o Batman!,11,a,BANK:16AF4C04
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,O que o Morcego tá fazendo aqui?,32,a,BANK:08C5C5E3
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,É o Morcego!,12,a,BANK:056DAEE6
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,É a Mulher-Gato!,16,a,BANK:15676A46
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,Cuidado! É a Gata!,18,a,BANK:1F2E70F7
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,A Mulher-Gato tá aqui!,22,a,BANK:0B681136
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,Batman! Ele está aqui!,22,a,BANK:3F5F75CD
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,Cuidado! É o Batman!,20,a,BANK:027D36CC
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,Cuidado! É o Morcego!,21,a,BANK:3CD17C2E
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,Cuidado! O Batman está aqui!,28,a,BANK:1CFEA072
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,É a Mulher-Gato!,16,a,BANK:3BF0F466
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,Quem deixou a Mulher-Gato entrar!?,34,a,BANK:16CE69BD
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,É a Gata!,9,a,BANK:234B4605
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,Que diabos ela tá fazendo aqui?,31,a,BANK:37A1F631
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,É o maldito Morcego!,20,a,BANK:16E7C62C
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,O Morcego tá aqui!,18,a,BANK:0DFD08F5
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,Batman! É o Batman!,19,a,BANK:2601478F
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,Mulher-Gato! Ela tá aqui!,25,a,BANK:0B6B01FC
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,O que a Mulher-Gato tá fazendo aqui?,36,a,BANK:3ACE1462
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,Mulher-Gato!,12,a,BANK:1B7935BE
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,O que ela tá fazendo aqui?,26,a,BANK:1521BC19
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_01,0,Arma maldita. O que há de errado com você?,42,a,INT:8F64CA6A:4
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_02,0,O que tem de errado com essa arma estúpida?,43,a,INT:8F64CA6A:14
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,É o maldito Morcego!,20,a,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,O Morcego tá aqui!,18,a,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,Batman! É o Batman!,19,a,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,Mulher-Gato! Ela tá aqui!,25,a,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,O que a Mulher-Gato tá fazendo aqui?,36,a,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,Mulher-Gato!,12,a,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,O que ela tá fazendo aqui?,26,a,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,É o Batman!,11,a,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,O que o Morcego tá fazendo aqui?,32,a,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,É o Morcego!,12,a,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,É a Mulher-Gato!,16,a,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,Cuidado! É a Gata!,18,a,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,A Mulher-Gato tá aqui!,22,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,Batman! Ele está aqui!,22,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,Cuidado! É o Batman!,20,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,Cuidado! É o Morcego!,21,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,Cuidado! O Batman está aqui!,28,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,É a Mulher-Gato!,16,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,Quem deixou a Mulher-Gato entrar!?,34,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,É a Gata!,9,a,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,Que diabos ela tá fazendo aqui?,31,a,
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,É o maldito Morcego!,20,a,BANK:36471E1A
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,O Morcego tá aqui!,18,a,BANK:12462D19
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,Batman! É o Batman!,19,a,BANK:019D1619
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,Mulher-Gato! Ela tá aqui!,25,a,BANK:1868B0E0
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,O que a Mulher-Gato tá fazendo aqui?,36,a,BANK:270BD2DD
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,Mulher-Gato!,12,a,BANK:3D53D1F8
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,O que ela tá fazendo aqui?,26,a,BANK:328CD9C8
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,É o Batman!,11,a,BANK:0AFEEB8F
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,O que o Morcego tá fazendo aqui?,32,a,BANK:001756C5
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,É o Morcego!,12,a,BANK:2773956E
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,É a Mulher-Gato!,16,a,BANK:2A97A96A
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,Cuidado! É a Gata!,18,a,BANK:197BF42B
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,A Mulher-Gato tá aqui!,22,a,BANK:3AD0A8C7
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,Batman! Ele está aqui!,22,a,BANK:11CFFA79
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,Cuidado! É o Batman!,20,a,BANK:0DC8D6FC
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,Cuidado! É o Morcego!,21,a,BANK:1E0C4633
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,Cuidado! O Batman está aqui!,28,a,BANK:28E075FF
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,É a Mulher-Gato!,16,a,BANK:267C80B4
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,Quem deixou a Mulher-Gato entrar!?,34,a,BANK:006232BA
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,É a Gata!,9,a,BANK:08039256
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,Que diabos ela tá fazendo aqui?,31,a,BANK:37CB6A06
 Speech_COMBAT_BARKS_BANE_Hit_batman_01,0,"Fique fora do meu caminho, Batman!",34,a,INT:0F47E78D:0
 Speech_COMBAT_BARKS_BANE_Hit_batman_02,0,Isso era para esses tolos.,26,a,INT:0F47E78D:2
 Speech_COMBAT_BARKS_BANE_Hit_batman_03,0,"Desculpe, Batman.",17,a,INT:0F47E78D:1
@@ -2212,12 +2212,12 @@ Speech_COURT_B1_Ch1_TwoFace_Order_01_7,0,Vamos! O que vocês estão fazendo aí 
 Speech_COURT_B1_Ch1_TwoFace_Order_01_8,0,Matem-no!,9,a,INT:7596C3EB:6
 Speech_COURT_B1_Ch1_TwoFace_Order_01_9,0,Ele vai fugir! Detenham-no!,27,a,INT:7596C3EB:10
 Speech_COURT_B1_Ch2_Batman_spotted_01,0,Nosso amigo Batman chegou. Peguem-no e cortem-no em dois!,57,a,INT:EC7C04E1
-Speech_COURT_B1_RiddlerHostage_01,0,A Mulher-Gato teve sorte. O Duas-Caras vai pegá-la.,51,a,
-Speech_COURT_B1_RiddlerHostage_02,0,"O Duas-Caras está na moita. Assim que o Coringa for enterrado, o chefe assume.",78,a,
-Speech_COURT_B1_RiddlerHostage_03,0,Quem é o chefe desta bagunça? Precisamos do chefe de volta agora.,65,a,
-Speech_COURT_B1_RiddlerHostage_04,0,O Duas-Caras vai ser o dono da cidade.,38,a,
-Speech_COURT_B1_RiddlerHostage_05,0,O Coringa é notícia velha. O Duas-Caras vem para tirar seu sorrisinho desta cidade.,83,a,
-Speech_COURT_B1_RiddlerHostage_06,0,Este lugar vai para o inferno. Onde está o Duas-Caras quando se precisa dele?,77,a,
+Speech_COURT_B1_RiddlerHostage_01,0,A Mulher-Gato teve sorte. O Duas-Caras vai pegá-la.,51,a,BANK:19D3B908
+Speech_COURT_B1_RiddlerHostage_02,0,"O Duas-Caras está na moita. Assim que o Coringa for enterrado, o chefe assume.",78,a,BANK:19270145
+Speech_COURT_B1_RiddlerHostage_03,0,Quem é o chefe desta bagunça? Precisamos do chefe de volta agora.,65,a,BANK:018CE086
+Speech_COURT_B1_RiddlerHostage_04,0,O Duas-Caras vai ser o dono da cidade.,38,a,BANK:2B89A830
+Speech_COURT_B1_RiddlerHostage_05,0,O Coringa é notícia velha. O Duas-Caras vem para tirar seu sorrisinho desta cidade.,83,a,BANK:16D55BFB
+Speech_COURT_B1_RiddlerHostage_06,0,Este lugar vai para o inferno. Onde está o Duas-Caras quando se precisa dele?,77,a,BANK:1E9452E7
 Speech_COURT_B1_Riddler_inform_thugs_01,0,Ainda não entendo. Por que esse cara tá aqui?,45,a,INT:C99A2A9A:3
 Speech_COURT_B1_Riddler_inform_thugs_02,0,"Já disse, o Duas-Caras quer que a gente cuide dele. Impedir que o Batman chegue até ele.",88,a,INT:C99A2A9A:1
 Speech_COURT_B1_Riddler_inform_thugs_03,0,Você falou com o Duas-Caras? Cadê ele?,38,a,INT:C99A2A9A:4
@@ -2349,8 +2349,8 @@ Speech_DLC_DLCComb_2_INTRO_cast_Robin_03,0,Robin? O Batman sabe que você saiu p
 Speech_DLC_DLCComb_2_INTRO_pre_cast_01,0,Vamos ver quem vai nos oferecer a diversão desta noite.,55,a,INT:6BFBBB2B:2
 Speech_DLC_DLCComb_2_INTRO_pre_cast_02,0,Quem vai lutar esta noite?,26,a,INT:6BFBBB2B:8
 Speech_DLC_DLCComb_2_INTRO_pre_cast_03,0,Vamos ver quem vai voltar para casa na cadeira de rodas?,56,a,INT:6BFBBB2B:5
-Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,Definitivamente estou me dirigindo ao ponto mais frio.,54,a,
-Speech_FORENSICS_Cold_Correct__2,0,O laboratório do Frio deve ser por aqui.,40,a,
+Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,Definitivamente estou me dirigindo ao ponto mais frio.,54,a,BANK:07520AF7
+Speech_FORENSICS_Cold_Correct__2,0,O laboratório do Frio deve ser por aqui.,40,a,BANK:08C5E154
 Speech_FORENSICS_Cold_Done,0,O antigo prédio do DPGC? O Frio deve estar usando um dos antigos laboratórios da perícia. Tenho que chegar lá.,110,a,INT:E662EA8D:0
 Speech_GAME_OVER_Black_Mask_ALL_01,0,O quê? Achou que podia me derrotar? A mim?!,43,a,
 Speech_GAME_OVER_Black_Mask_ALL_02,0,Ninguém enfrenta o Máscara Negra e sobrevive.,45,a,
@@ -2381,7 +2381,7 @@ Speech_GAME_OVER_Joker_DEAD_12,0,"Tudo bem morrer, Morcego. Estarei aqui para pr
 Speech_GAME_OVER_MadHatter_BATMAN_03,0,"Quando você acordar, será meu.",30,a,
 Speech_GAME_OVER_MadHatter_BATMAN_04,0,"Está atrasado, Batman. Atrasado, atrasado, atrasado.",52,a,
 Speech_GAME_OVER_Mr_Freeze_Dead,0,"A morte é fria, Batman.",23,a,
-Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,Vou transformar seu sangue em gelo!,35,a,
+Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,Vou transformar seu sangue em gelo!,35,a,BANK:1AC4F6B4
 Speech_GAME_OVER_Penguin_Dead,0,Descansando um pouquinho? Vai ficar ai pra sempre.,50,a,
 Speech_GAME_OVER_Penguin_Dead_2,0,Alguém corte a máscara da cara dele. Não precisa ser gentil!,60,a,
 Speech_GAME_OVER_Penguin_Dead_3,0,Alguém quer um Bat-traje com pouco uso? Tenho certeza de que o sangue sai ao lavar.,83,a,
@@ -2561,7 +2561,7 @@ Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_03,0,Encontramos
 Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_03,1,"Estamos entocados aqui em cima, no Clube Iceberg. Passe por aqui e vamos lhe mostrar.",85,a,INT:4E277933:0
 Speech_MAP_Challenge_Map_AUGMENTED_Challenge_Map_01,0,Treinamento de Realidade Aumentada on-line.,43,a,INT:5D6AD495
 Speech_MAP_Challenge_Reward_Map_AUGMENTED_Challenge_Reward_Map_01,0,Melhoria de Arpéu Avançado posicionada e pronta para coleta.,60,a,INT:B7F9857B
-Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,O único jeito para encontrar o Pistoleiro é verificando cada um dos locais que se encontram em seu perfil.,106,a,
+Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,O único jeito para encontrar o Pistoleiro é verificando cada um dos locais que se encontram em seu perfil.,106,a,BANK:2FD9AB10
 Speech_MAP_Final_map_SIDE_AZRAEL_Final_map_01,0,Os quatro símbolos criam um selo mestre que parece se encaixar no mapa de Arkham City.,86,a,INT:9BC151A6
 Speech_MAP_Find_marker_SIDE_AZRAEL_Find_marker_01,0,Os símbolos marcaram um ponto no mapa de Arkham City.,53,a,INT:5251D013
 Speech_MAP_Freeze_Nora_Map_SIDE_NORA_Freeze_Nora_Map_01,0,"Consegui rastrear Nora em algum lugar nesta área. Por favor, encontre-a para mim, Batman.",89,a,INT:7DB470F8
@@ -2732,8 +2732,8 @@ Speech_MUSEUM_B2_CH3_Host1_Help_01_2,0,Por favor... me... ajude!,25,a,INT:3AB478
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_A1,0,"Batman, onde estava? Encontrou meu pessoal?",43,a,INT:2E788E7A:2
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_C3,0,O que tem naquela sala ali? Dizem que o Pinguim planeja suas operações lá.,74,a,INT:2E788E7A:1
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Saw_rescue,0,Vi você tirar os outros do gelo. Bom trabalho.,46,a,INT:2E788E7A:0
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,"O-obrigado, Batman. Os o-outros estão s-seguros?",48,a,
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,O P... P-Pinguim... é... perigoso. Cui... Cuidado.,50,a,
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,"O-obrigado, Batman. Os o-outros estão s-seguros?",48,a,BANK:289F462D
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,O P... P-Pinguim... é... perigoso. Cui... Cuidado.,50,a,BANK:1918669C
 Speech_MUSEUM_B2_CH3_Host2_Help_01,0,Por... aqui!,12,a,INT:BCDB60B9:0
 Speech_MUSEUM_B2_CH3_Host2_Help_01_2,0,E-e-estou... aqui!,18,a,INT:BCDB60B9:1
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_A1,0,"Vi você lá, Batman. Suponho que todos do bando do Cobblepot estejam inconscientes.",82,a,INT:2FFC36A3:1
@@ -2741,8 +2741,8 @@ Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_C3,0,Alguém do bando do Cobblepot
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_ICEBERG,0,"O Pinguim levou a gente pro Clube Iceberg para tirar informações. Se ainda falta alguém, aposto que está lá.",108,a,INT:2FFC36A3:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_01,0,Que... frio. Onde o P... Pinguim pegou essa arma?,49,a,INT:ADD4BD05:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_02,0,Ele a roubou do Sr. Frio. Vou pegar de volta.,45,a,INT:ADD4BD05:1
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,"O-obrigado, Batman.",19,a,
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,V-você já encontrou os outros?,30,a,
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,"O-obrigado, Batman.",19,a,BANK:0643FC58
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,V-você já encontrou os outros?,30,a,BANK:11C79BB7
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_01,0,Fique aqui por enquanto.,24,a,INT:FF9F62E9:3
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_02,0,"Sem... p-problemas, senhor.",27,a,INT:FF9F62E9:1
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_03,0,Há... outros de nós.,20,a,INT:FF9F62E9:0
@@ -2753,8 +2753,8 @@ Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_A1,0,"Você nos tirou daquele gelo
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_C3,0,"O Cobblepot vai à guerra contra o Coringa. Já está ruim, mas acho que ele está planejando um massacre.",102,a,INT:0C5FC3DC:0
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_ICEBERG,0,"O bando do Pinguim me arrastou lá para o Clube Iceberg. Ele me fez responder às perguntas dele. Eu não queria, mas ele...",121,a,INT:0C5FC3DC:2
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_ICEBERG,1,Ele me fez dar as respostas que ele queria.,43,a,INT:0C5FC3DC:2
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,Havia outros de nós. Estão seguros?,35,a,
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,Encontrou os outros? Foram levados a uma das salas na porta ao lado.,68,a,
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,Havia outros de nós. Estão seguros?,35,a,BANK:1B63327C
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,Encontrou os outros? Foram levados a uma das salas na porta ao lado.,68,a,BANK:31A48C0B
 Speech_MUSEUM_B2_CH3_Penguin_Shark_01,0,"Desculpe, Batman. Esqueci de falar do meu amiguinho?",52,a,INT:242E6407:2
 Speech_MUSEUM_B2_CH3_Penguin_Shark_02,0,Conheça o Tiny. Quem acharia que um peixe grande seria tão útil? Eu não acharia.,80,a,INT:242E6407:1
 Speech_MUSEUM_B2_CH3_Penguin_Shark_03,0,Ele é como um caminhão de lixo. O que quer que eu solte no tanque simplesmente... desaparece. Puf. Problema resolvido.,118,a,INT:242E6407:0
@@ -3057,511 +3057,511 @@ Speech_OUTCAST_2_Run_BM_Run_4,0,Corra! Corra! O morcego nos encontrou!,38,a,INT:
 Speech_OUTCAST_2_See_BM_See,0,É o Batman!,11,a,INT:06810A3C:1
 Speech_OUTCAST_2_See_BM_See_2,0,É ele!,6,a,INT:06810A3C:0
 Speech_OUTCAST_2_See_BM_See_3,0,Cuidado!,8,a,INT:06810A3C:2
-Speech_PDLC_ADDITIONAL_01,0,"O quê? Achou que ia ser fácil assim? Pense melhor, perdedor! Oh não! Não esperava por essa, né?!",96,a,
-Speech_PDLC_ADDITIONAL_03,0,"Destruam-no, meus robôs.",24,a,
-Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,Preciso desativar essa bomba antes de sair.,43,a,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,É ele que está com o código. Não posso nocauteá-lo até que ele entregue-o para mim.,83,a,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,Aquele capanga está com o código. Preciso deixá-lo por último para que ele diga o que quero saber.,98,a,
-Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,Robin pode cuidar dos policiais. Preciso ir atrás das bombas.,61,a,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,Preciso salvar esse policial. Vão matá-lo se eu for embora.,59,a,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,Não posso sair sem resgatar os policiais.,41,a,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,Vim em busca dos policiais desaparecidos. Não posso sair até que estejam seguros.,81,a,
+Speech_PDLC_ADDITIONAL_01,0,"O quê? Achou que ia ser fácil assim? Pense melhor, perdedor! Oh não! Não esperava por essa, né?!",96,a,BANK:3190EBED
+Speech_PDLC_ADDITIONAL_03,0,"Destruam-no, meus robôs.",24,a,BANK:1190C311
+Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,Preciso desativar essa bomba antes de sair.,43,a,BANK:13AB3015
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,É ele que está com o código. Não posso nocauteá-lo até que ele entregue-o para mim.,83,a,BANK:3018B3E2
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,Aquele capanga está com o código. Preciso deixá-lo por último para que ele diga o que quero saber.,98,a,BANK:3D69CEC5
+Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,Robin pode cuidar dos policiais. Preciso ir atrás das bombas.,61,a,BANK:36326B94
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,Preciso salvar esse policial. Vão matá-lo se eu for embora.,59,a,BANK:2F8CC5F0
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,Não posso sair sem resgatar os policiais.,41,a,BANK:330C7EB3
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,Vim em busca dos policiais desaparecidos. Não posso sair até que estejam seguros.,81,a,BANK:015E03FC
 Speech_PDLC_CINEMATIC_INTRO_09,0,... Você me deixou para morrer. Você me deixou para morrer. Você me deixou--,76,a,
-Speech_PDLC_DEATH_01,0,Oh não! Estão todos mortos. Quem vai salvar o Batman agora?,59,a,
-Speech_PDLC_DEATH_02,0,"Que azar, Cérebro de Pássaro.",29,a,
-Speech_PDLC_DEATH_03,0,Vai pagar por deixar o Sr. C morrer.,36,a,
-Speech_PDLC_DEATH_04,0,Bom. Espero que doa.,20,a,
-Speech_PDLC_HARLEY_HEADS_01,0,Me deixe em paz! Tá me ouvindo? Me deixe em paz!,48,a,
-Speech_PDLC_HARLEY_HEADS_02,0,"O quê? Acho que mandei vocês, idiotas, pararem de me incomodar.",63,a,
-Speech_PDLC_HARLEY_HEADS_02,1,Aquele médico que mandaram para me ver me disse pra reservar tempo pra mim. Disse que ajudaria a superar... O Senhor... C.,122,a,
-Speech_PDLC_HARLEY_HEADS_03,0,"Vocês são estúpidos mesmo, né? Eu já disse, não perturbe.",57,a,
-Speech_PDLC_HARLEY_HEADS_04,0,"Ei, imbecil! É, você! Quero ficar sozinha.",42,a,
-Speech_PDLC_HARLEY_HEADS_04,1,"Estou bolando um plano, preciso garantir que ele seja o melhor do mundo e não vou conseguir com você me incomodando.",116,a,
-Speech_PDLC_HARLEY_HEADS_05,0,"Espero que tenha gostado de apertar esse botão, imbecil. Agora você entrou na lista.",84,a,
-Speech_PDLC_HARLEY_HEADS_05,1,A longa lista de todos que irritaram a mim e ao Sr. C. E... E agora que ele se foi... Cabe a mim fazer você pagar!,114,a,
-Speech_PDLC_HQ_PA_bombsdeactivated_01,0,"Deve estar bem contente, Bat-Cérebro.",37,a,
-Speech_PDLC_HQ_PA_bombsdeactivated_02,0,Não fique! Não acabou. Não pode me deter! Não vou deixar!,57,a,
-Speech_PDLC_HQ_PA_bombsdeactivated_03,0,Tenho uma surpresa pra você. Algo que deixaria meu Coringa orgulhoso. Estou aqui com ele agora.,95,a,
-Speech_PDLC_HQ_PA_bombsdeactivated_03,1,É homem o bastante para vir nos encontrar?,42,a,
-Speech_PDLC_INTERROGATION_Harley01_01,0,O código! Agora.,16,a,
-Speech_PDLC_INTERROGATION_Harley01_02,0,Por favor. Não me machuque! Tá aqui.,36,a,
-Speech_PDLC_INTERROGATION_Harley01_03,0,Boa-noite.,10,a,
-Speech_PDLC_INTERROGATION_Harley02_01,0,O código. Me dê ou prepare-se para a dor.,41,a,
-Speech_PDLC_INTERROGATION_Harley02_02,0,"Tá aqui. Por favor, não quero problemas.",40,a,
-Speech_PDLC_INTERROGATION_Harley02_03,0,Tarde demais.,13,a,
-Speech_PDLC_INTERROGATION_Harley03_01,0,Me - dê - o - código.,21,a,
-Speech_PDLC_INTERROGATION_Harley03_02,0,"Claro, sem problema. Viu? Tô fazendo o que você quer.",53,a,
-Speech_PDLC_INTERROGATION_Harley_Security_01,0,Diga como passar por aquela porta e não perca tempo mentindo. Vou saber.,72,a,
-Speech_PDLC_INTERROGATION_Harley_Security_02,0,Oh Deus. A Arlequina deu cartões de código para as pessoas em quem mais confia.,79,a,
-Speech_PDLC_INTERROGATION_Harley_Security_02,1,Você precisa de três códigos pra entrar. Por favor. Eu digo onde estão. Só não me machuque!,91,a,
-Speech_PDLC_INTERROGATION_Harley_Security_03,0,Farei o que puder.,18,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,"Agora, o que vou fazer com você?",32,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,"O que o Sr. C faria? Cortar você em pedacinhos, rechear umas tortas e mandar pra um orfanato? É engraçado? O que acha, porquinho?",129,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,Vá se ferrar!,13,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,"Ah, não vai querer falar comigo assim.",38,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,1,"Estou com o que se chama de estresse pós-traumático, causado pela morte violenta de uma pessoa amada.",101,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,2,"Meu médico me disse que ele pode gerar surtos incontroláveis de culpa, ou atos aleatórios de violência extrema. Sinto pena dele.",128,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,Você tá louca! Seu namorado teve o que merecia.,47,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,"O quê?! Tá tentando me irritar? Devia te matar por isso. Devia cortar sua língua fora pelo meu Coringa... Oh, Sr. C...",118,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,1,Por que me deixou? Por quê? O que eu fiz?,41,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,Por favor. O DPGC vai invadir este lugar. Vocês todos vão morrer.,65,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,Sério? Acho - que - não.,24,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,Você é louca!,13,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,Não. Estou de luto. É melhor se lembrar disso.,46,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,"Calem a boca, idiotas, tô tentando pensar!",42,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,Isso dói?,9,a,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,"Cale a boca, estúpido. Tem sorte por eu precisar de você ainda.",63,a,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,Quem diabos é esse perdedor?,28,a,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,É o Robin. Matem-no!,20,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,"Boa-noite, Gotham. Aqui é Vicki Vale, ao vivo de Arkham City.",61,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,O cerco entre a Arlequina e o DPGC está no segundo dia.,55,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,1,"Minutos atrás, pedi ao Comissário Gordon que comentasse sobre relatos do sumiço do Batman.",90,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,"A situação está em andamento. Como vê, o DPGC está fazendo o que pode para manter a área cercada.",97,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,"Comissário, pode comentar relatos sobre Batman estar em Arkham City?",68,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,"Da última vez que conferi, Srta. Vale, o Batman não estava sob minha jurisdição.",80,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,Sério? Está dizendo a Gotham que você não apoia extraoficialmente as atividades dele? E quanto ao corpo do Coringa?,115,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,1,Pode dizer a Gotham onde ele está?,34,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,Terminamos aqui. Tirem esses repórteres da minha frente.,56,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,"Persistem rumores de que isso seria uma retaliação pela morte do Coringa há duas semanas. Mais uma vez, Arkham City está sob bloqueio.",134,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,"Se o Batman estiver mesmo lá, espero que esteja seguro.",55,a,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,1,Sei por experiência própria que Arkham City não é um lugar bom para ficar preso. Aqui é Vicki Vale. Teremos mais notícias ao vivo.,130,a,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,"Barbara, encontrei os tiras desaparecidos. A Arlequina tá com eles.",67,a,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,Algum sinal do Bruce?,21,a,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,"Negativo. Vou continuar procurando. A Arlequina disse aos tiras que tem um plano pra eles. Vão ficar a salvo, por enquanto.",123,a,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,Tome cuidado.,13,a,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,"Isso vai terminar bem, prometo.",31,a,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,Você acha? Ele não é o mesmo desde... Ele não fala nada sobre a Talia ou o Coringa.,83,a,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,Vamos ajudá-lo quando o encontrarmos. É o que podemos fazer.,60,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,Ajudem-me!,10,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,"Venham cá, seus idiotas!",24,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,Tira esse idiota de cima de mim!,32,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,"Escutem, imbecis!",17,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,"Quero que este lugar fique seguro. Na verdade, preciso deste lugar muito seguro. Não me importa como vão fazer isso.",116,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,1,"Só não me desapontem. O Sr. C não gostaria que me desapontassem, não é?",71,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,"Não, não gostaria. Ficaria furioso. Provavelmente mataria vocês todos.",70,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,1,"Ou quebraria suas pernas, ou colaria suas pálpebras ou faria vocês comerem uma granada. Diabos, a quem estou enganando?",119,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,2,"Ele faria alguma coisa bem melhor. Ele era o Sr. C, não era? Sempre sabia o que fazer. Só estou aqui, sozinha.",110,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,3,"Confiando em vocês, idiotas. Então não falhem!",46,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,"Me põe no chão, Cérebro de Pássaro!",35,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,Tô tonta!,9,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,"Encontrem, encontrem, encontrem-no!",35,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,Continuem procurando. Ele tá aqui.,34,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,"Se me desapontarem, vou ficar muito brava.",42,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,"Não deixem-no fugir, encontrem-no.",34,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,E só o amiguinho do morcego. Matem-no!,38,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,"Ei, Robin! Tá procurando o Sr. Morcegão? Bem, chegou tarde demais!",66,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,"Vamos fazer isso pelo Sr. C, rapazes. Não o desapontem.",55,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,"Se alguém chegar à minha base secreta, quero esse alguém morto.",63,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,Não se preocupem. É tudo parte do meu plano.,44,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,"Não baixem a guarda, rapazes. Se virem alguém agindo estranho, estourem os miolos dele. Entenderam?",99,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,Isso me lembra de como era no Asilo Arkham. Junto... Junto com o... O Senhor... C.,82,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,"Venham cá, rapazes! Esses perdedores falharam comigo!",53,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,Preciso de ajuda! AGORA!,24,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,Alguém me arrume uma remessa nova de idiotas. Esses aí estão muito sonolentos!,78,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,Robin! É o Robin!,17,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,"Ali está o Robin! Ali, ali, ali!",32,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,O que estão fazendo? Ele tá aqui!,33,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,"Olhem, ele está ali!",20,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,Fique parado Menino Tolo! Preciso te matar!,43,a,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,Aonde você pensa que vai?!,26,a,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,"Obrigado. Batman tentou me salvar, mas pegaram ele. Não sei onde ele está.",74,a,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,Aquela mulher é doida. Devia ter ouvido as coisas que ela dizia.,64,a,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,Espero que você dê uma boa surra nesses caras.,46,a,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,"Ouvi a Arlequina falando de o Batman estar morto. Não é verdade, é?",67,a,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,"Obrigado. Então, você é o Robin. Achei que você era mais baixo.",63,a,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,Já encontrou o Batman? Espero que esteja bem.,45,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,Ainda não temos novidades aqui em Arkham City.,46,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,1,Há relatos imprecisos de que o Robin teria sido visto entrando no local há algumas horas.,89,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,2,"Não podemos confirmar agora se é verdade, mas se for, o que isso significa para o Batman?",89,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,Isso confirma que ele está em apuros em Arkham City? Ou Robin está agindo sozinho?,82,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,"Como devem se lembrar, ele estava presente no Hospital Geral de Gotham e em outros",82,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,1,"hospitais naquele dia fatídico em que a verdade sobre o plano de Hugo Strange foi revelada nas telas de TV e,",109,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,2,"no caso desta repórter, diante dos meus olhos.",46,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,"Como agora sabemos, o sangue infectado do Coringa foi entregue aos hospitais e administrado aos pacientes, infectando-os também.",128,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,"Até onde sabemos, o Batman conseguiu uma cura e parece que todas as vítimas conhecidas da trama do Coringa estão reagindo bem.",126,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,"Quando encontrei Batman em Arkham City, ficou claro que ele também estava sofrendo. Ele foi infectado pelo Coringa?",115,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,1,"Ele está bem agora? Ele se recusou a me responder naquela noite, mas, se o vir de novo, pode ter certeza de que vou descobrir.",126,a,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,"Vocês estão ouvindo o Vicki Vale Show, direto de Gotham. Teremos mais notícias ao vivo aqui, em Arkham City.",108,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,Vai lá! Pega!,13,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,"Sem essa, cara. Essa coisa é perigosa. Viu o que ela fez!",57,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,É só um cinto.,14,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,"Não, é o cinto do Batman.",25,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,"E daí? Ainda assim, é só um cinto. O quê? Tá com medo de um choquinho?",70,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,Não faz isso. Ele quer te ferrar!,33,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,"Não, não quero!",15,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,Eu sabia!,9,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,O último cara que tentou pegar esse cinto tomou uns 50.000 volts na cara.,73,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,Vá se ferrar! Você pega!,24,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,Não mesmo. Essa coisa é perigosa.,33,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,O Batman já tá morto.,21,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,"Quando o Batman morrer, talvez a Arlequina relaxe de uma vez por todas.",71,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,A Arlequina tá cada vez mais maluca.,36,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,Quanto você acha que vale?,26,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,"Quando o Batman morrer, essa coisa é minha. Aposto que o Chapeleiro Louco ou, sei lá, o Homem-Brinquedo pagaria uma boa grana.",126,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,Não acredito que o Batman tenha deixado a gente tirar o cinto dele.,67,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,O que isso tá fazendo aqui afinal?,34,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,Tiramos do Morcego quando pegamos ele.,38,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,Deve ter algum tipo de armadilha.,33,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,"Tem que admitir, cara, o Batman é um maldito de um esperto. Sempre tem uma carta na manga.",90,a,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,"Não mais. A Arlequina pegou ele, e ele vai morrer. Simples. Ele já era. O Coringa morreu. Logo o Batman também vai. É um mundo novo.",132,a,
-Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,"Tô amarrado aqui, Batman.",25,a,
-Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,"Por favor, me tire dessa coisa.",31,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,"Não chora, porco. Ainda tá vivo, não tá?",40,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,Mas não me leve a mal. Não posso garantir que você continue assim. Olhe em volta.,81,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,1,"Se eu não te matar, um dos meus amigos lá em cima vai. Vai. Dá uma olhada. Tá vendo os rifles de precisão? São terríveis.",121,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,"Ouvi dizer que podem mirar em pedacinhos de você e estourá-los, um de cada vez.",79,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,"Ah, vamos. Não deve ser surpresa. Afinal, sou um dos bandidos, certo? Você é um dos mocinhos. A gente não se dá bem.",116,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,1,As coisas são assim. Não podemos fazer nada a respeito.,55,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,"Então, não importa o que eu faça com você, sabe que, eventualmente, se você ainda estiver amarrado e eu ainda tiver chance,",123,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,1,"vou te matar. Diabos, posso te torturar primeiro, cortar fora uma orelha, talvez as duas, mas vou te matar.",107,a,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,"Ah, não vá desmaiar agora. A diversão tá só começando.",54,a,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,"Não chora, porco. Só tô começando.",34,a,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,"Quanto mais tempo você ficar vivo, mais isso vai doer.",54,a,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,Já pensou que acabaria assim?,29,a,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,Tem uma esposa? Uma namorada? Quer que eu vá dar uma olhada nela quando acabar com você?,88,a,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,Tim? O que está acontecendo? Você o encontrou?,46,a,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,Mais ou menos.,14,a,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,O que quer dizer?,17,a,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,Não se preocupe. Acho que tô perto. Eu te aviso.,48,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,Vamos! Vai logo!,16,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,Só tô garantindo que fique direito.,35,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,A Arlequina tá exagerando. O Batman passou por aqui antes e agora ele é nosso.,78,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,"É, mas e se algum outro herói vier salvar ele?",46,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,"O quê? Tipo, aquele garoto com quem ele trabalha? Não tenho medo dele.",70,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,E a Gata? Às vezes ela trabalha com ele.,40,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,Não tenho medo nem dela.,24,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,"Bem, eu tenho. É por isso que vou fazer direito.",48,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,Vamos. Não tenho a noite toda.,30,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,Precisa de instruções pra essa coisa?,37,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,"Se eu soubesse que ia demorar tanto, tinha trazido alguma coisa pra ler.",72,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,Cale a boca. Um de nós tá trabalhando aqui.,43,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,Tem lugar melhor pra ir?,24,a,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,Quer fazer isso? Fique à vontade.,33,a,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,Vamos! Põe a cabeça pra fora pra que eu possa estourar!,55,a,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,"Não sei quem você é, mas não vai chegar mais perto!",51,a,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,O que foi?! Tá com medo de me encarar?!,39,a,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,Que diabos? Ei?!,16,a,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,Alguém tá puxando o gatilho?,28,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,Alguma coisa?,13,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,"Nada ainda. Sem problema. Se alguém passar por aqui, vai se arrepender.",71,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,Melhor mesmo. Perdi contato com o resto dos caras e não tô gostando.,68,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,"Sem problema. Quando eu matar esse otário, vai ficar tudo bem. Daí, que tal eu ir te ver?",89,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,O quê?,6,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,Nada.,5,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,Você me passou uma cantada?,27,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,"Ahn, não. Eu... Digo, só tô sendo camarada. Tentando ajudar.",60,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,Sou uma viúva. Acha que pode se comparar ao meu Coringa? Ele... Era o melhor que uma garota podia ter...,104,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,1,"Sinto tanta falta dele, e você... Acha que pode furar os olhos dele?",68,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,"Não, por favor... Você não entendeu.",36,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,"Ah, eu entendi.",15,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,"Não, sério.",11,a,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,"Faça o que mando e talvez eu te perdoe. Falhe e vai se arrepender. Ah, Sr. C. Como você aguentava esses idiotas?",112,a,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,Olá? Estão aí? O que está acontecendo?,38,a,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,"Ah, pelo amor de... O que há de errado com vocês? Olá! Onde quer que esteja! Sei que está aí. Está ouvindo? Sei que está aí e é tarde demais.",141,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,"Relaxa, cara. A gente tá seguro. Ninguém sabe que a gente tá aqui embaixo. É uma base secreta, não é?",101,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,E o Batman? Ou aquele garoto que anda com ele.,46,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,Não apareceram muito desde que ele matou o Coringa.,51,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,Vamos. O Batman não matou o Coringa. Foi aquela porcaria com que ele se injetou no asilo que matou ele. Você viu como ele ficou.,128,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,Não foi o que ouvi.,19,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,Então ouviu errado.,19,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,"Bem, ouvi da Arlequina e ela deve saber. Ela estava lá.",55,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,"Não, não estava. Eu estava do lado de fora do teatro com ela. O Batman saiu carregando o Coringa.",97,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,Sério?,6,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,O que não entendo é o Cara-de-Barro. Como o Coringa pregou essa peça no Morcego?,80,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,"Acho que, às vezes, a gente não vê o que está bem embaixo do nosso nariz.",73,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,Pensei numa coisa agora. E se foi o Cara-de-Barro que o Batman saiu carregando?,79,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,Agora você tá falando besteira. Essa é a coisa mais estúpida que eu já ouvi. Tá achando que isso é TV ou coisa assim?,117,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,"Ah, e dois Coringas não é bobagem, né? Pense o que quiser, cara. Acho que tem mais coisa acontecendo aqui do que a gente sabe.",126,a,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,1,Sinto isso.,11,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,Cinco minutos com o Morcego. É só o que preciso. Pra vingar o Coringa.,70,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,"Ele tá lá em cima, não tá? O que te impede?",43,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,"Nada, acho.",11,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,"Então vai. Entra naquela sala, sobe e ensina uma lição pro Batman. A gente vai ficar assistindo.",96,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,Eu te ajudo a subir lá.,23,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,"Não, isso pode esperar. A Arlequina tem um plano. Não vou ficar no caminho, né?",79,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,É muito difícil ser um covarde?,31,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,Não sou covarde. Só tô fazendo o que me mandam.,47,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,"Ah, sei.",8,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,"Ora, veja quem é!",17,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,O Robinzinho veio brincar.,26,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,"Tá pronto pra gente chutar a sua bunda, passarinho?",51,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,A gente não se importa.,23,a,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,"Não, a gente vai se divertir. Quebrar suas asas, e talvez seu pescocinho.",73,a,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,Vem aqui brincar!,17,a,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,"Não tenha medo, a gente não vai te machucar muito!",50,a,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,"Tá com medo, Robin?",19,a,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,"Tá me ouvindo aí embaixo, Passarinho?",37,a,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,Como se sente? Acha que ele sabe que vai morrer? Espero que sim. Quero que ele saiba como meu Coringa se sentiu.,112,a,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,É por isso que vou assistir a isso acontecendo na minha sala secreta. Você nunca vai nos encontrar.,99,a,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,1,Nem sabe que tem um estaleiro aqui. Sabe?!,42,a,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,"Ahn. Arlequina... Eu, hã, acho que você acabou de contar...",59,a,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,"Ignore o que eu disse. Eu estava... Estava brincando... É, é isso. Tchau.",73,a,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,O funcionamento dessa bomba me parece familiar.,47,a,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,Preciso desarmá-la e daí examiná-la.,36,a,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,Eu sabia. As bombas foram montadas com explosivos roubados do depósito do DPGC semana passada.,94,a,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,A Arlequina não mudou a frequência de detonação.,48,a,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,Vou calibrar o capuz para encontrar qualquer outro objeto ajustado para essa frequência.,88,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,"Já chega! Só você, eu e a única coisa que pode impedir que este lugar inteiro exploda.",86,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,Como se eu não fosse perceber essa!,35,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,"Vai ter que fazer melhor que isso, imbecil!",43,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,O quê? Acha que sou tão estúpida assim?!,40,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,Desista logo. Não tem como você me pegar!,41,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,"Desista logo, perdedor!",23,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,O Sr. C não cairia nessa e nem eu vou cair!,43,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,"É isso, Bat-Cérebro! Só você, eu e a bomba!",43,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,"O que foi? Acha que pode simplesmente vir aqui e me deter?! Bem, eu e meus explosivos não concordamos!",102,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,É perfeito! Você vai morrer aqui e eu vou ficar com o Sr. C para sempre!,72,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,"Venha, então! Tente me deter! Eu te desafio!",44,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,"Por que a demora!? Tem medo de me olhar nos olhos e dizer que sente muito?! Bem, não vai adiantar. Isso termina aqui, Morcego!",126,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,Vai queimar pelo que fez!,25,a,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,"Se o Sr. C pudesse ver você agora, estaria rindo! Esperando para ver você morrer!",81,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,Não gosto disso.,16,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,"Eu sei, mas que escolha a gente tem? A Arlequina enlouqueceu depois que o Coringa morreu.",89,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,Ela já era louca antes.,23,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,"Ah, bem. Agora está mais louca. Só quer vingança. Você ouviu ela.",65,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,"Pelo menos ela pegou o Morcego. Quando ele morrer, será que ela se acalma?",74,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,Duvido. Ela surtou. Como a gente vai saber que ela não vai matar todos nós em um plano maluco de vingança?,106,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,1,Não seria a primeira vez que alguém tenta algo assim.,53,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,Bem pensado. A gente devia arrumar um plano. Pensar em como dar o fora daqui se as coisas ficarem ruins.,104,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,"Ruins? O Coringa tá morto, a Arlequina tá louca e a gente ainda tá preso neste buraco. Quanto mais pode piorar?",111,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,As coisas sempre pioram.,24,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,"Ah, olha só quem é.",19,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,O ajudante do Batman veio salvar o dia. O que foi? Sente falta dele?,68,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,O que vai fazer? Tá com medo ou o quê?,38,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,A Arlequina deu notícia?,24,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,Não. Ainda deve estar chorando.,31,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,É melhor que ela supere a morte do chefe logo. Está virando um obstáculo.,73,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,E daí? Tá pensando em tomar o controle?,39,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,Quem sabe?,10,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,Isso eu ia querer ver.,22,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,Acha que não consigo?,21,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,"Qual é o seu trunfo? O Frio é um cientista louco com aquela arma congelante, o Duas-Caras tem o rosto queimado... Qual é o seu?",127,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,Vou pensar em alguma coisa.,27,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,"Ah, tá. A melhor coisa que você tem é ter matado aquela família inteira no dia de",81,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,1,Ação de Graças porque sua mãe queimou o peru e você prometeu arrumar outro.,75,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,O Homem-Peru? Gostei.,21,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,Vai calar a boca ou quer que eu faça isso pra você?,51,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,"O que foi, Homem-Peru?",22,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,"Glu, glu, glu.",14,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,Calem a boca. Falo sério.,25,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,Relaxa. A gente só tá brincando com você.,41,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,"O próximo idiota que me chamar de Homem-Peru, eu enfio a mão na cara.",69,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,A gente precisa é de outro trabalho.,36,a,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,Nunca achei que a gente fosse voltar pra cá pra se esconder em um túnel escuro e úmido.,87,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,Encontrou alguma coisa?,23,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,Não. Só tem porcaria! Igual ao resto deste lugar.,49,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,"Continue procurando. Deve ter alguma coisa aqui. A gente precisa de grana, cara. É o único jeito de cair fora desta cidade maluca.",130,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,"Acho que, quando se procura em um monte de caixas aleatórias por uma solução, é porque não tem mais opções. Estamos ferrados.",125,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,Não desista. A gente encontra alguma coisa.,43,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,1,"Quem sabe uma arma que a gente possa vender, ou o depósito secreto de um supervilão. Isso acontece, não?",104,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,Não com a gente. A gente vai morrer aqui.,41,a,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,1,"Se não for a Arlequina surtando e colocando uma arma na nossa cabeça, vai ser algum outro maluco.",97,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,Peguei um código. Preciso de mais dois.,39,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,Mais um código e vou poder passar pelo sistema de segurança da Arlequina.,73,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,"Peguei todos os códigos. Próxima parada, Arlequina.",51,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,"Sem os códigos, não posso salvar os policiais.",46,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,Isso é inútil sem os códigos. Preciso pegá-los primeiro.,56,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,Como adivinhou? Os capangas dela emboscaram meus homens e os arrastaram pra Siderúrgica. A gente não pode chegar perto.,119,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,Vou cuidar disso.,17,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,"Tem certeza? Sabe que ela culpa você, certo? Pode ser uma armadilha.",68,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,Recue e impeça que mais alguém se machuque. Eu cuido do resto.,62,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,Você está terrível.,19,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,Sei que se culpa. Deixe disso. Não foi culpa sua.,49,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,"Quando este problema terminar, precisamos falar daquele outro. Lembra?",70,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,"Continuem cobrindo o local. Não quero que aquela maluca saia de lá, entenderam?",79,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,A Arlequina?,12,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,Aquele rádio pertencia a um policial.,37,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,Pode haver alguma evidência por aqui que indique para onde o levaram. É melhor analisar a cena do crime.,104,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,Este sangue é do policial.,26,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,Preciso segui-lo e ver para onde o levaram.,43,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,Os capangas da Arlequina estavam falando dos policiais perdidos.,64,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,1,"Se estiveram por aqui, podem ter deixado alguma evidência que eu possa seguir.",78,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,"Todas as unidades, aqui é Gordon. A partir de agora, Arkham City está isolada.",78,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,1,"Ainda temos oficiais desaparecidos no local, e estamos fazendo de tudo para encontrá-los.",89,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,"Todos os oficiais do DPGC devem recuar imediatamente. Agora mesmo, gente. Nada de heroísmo, entenderam?",103,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,1,Já perdi gente demais nesse lugar.,34,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,As equipes da SWAT estão posicionadas no perímetro e as saídas para o mar estão sendo contidas.,95,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,1,Não vou perder mais ninguém para aquela mulher.,47,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,"Com licença, Comissário?",24,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,"Não é uma boa hora, Srta. Vale. Você! Leve esta... repórter daqui. Agora.",73,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,"O Batman está em Arkham City? Ei! Tire as mãos de mim, amigo! Que segredo é esse, Comissário?! O que está tentando esconder?",124,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,"Unidade 26, por favor, responda.",32,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,"Unidade 71 relata um 10-14 na Alameda Wayne. Repito, 10-14 na Wayne.",68,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,"Todas as unidades, por favor, respondam.",40,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,Temos uma suspeita de 10-10 na Prefeitura.,42,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,O 10-54 de antes agora está no Hospital Geral.,46,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,"Entendido, unidade 963. Por favor, confira seu endereço.",56,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,Central. Tenho um 10-12 na minha posição. Mandem reforço.,57,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,"Tiroteio. Oficial caído, oficial caído! Preciso de reforço, agora!",66,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,Possível 10-16 na minha posição. Seguindo suspeito na 5ª com a Principal.,73,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,"Suspeito caído. Repito, suspeito caído.",39,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,Onde está meu reforço?,22,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,"Central, estou com um gato preso em uma árvore. A dona está surtando. Por favor, me aconselhe.",94,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,Central. Tenho um engavetamento múltiplo aqui no cruzamento da Miller. Peço equipes de resgate o mais rápido possível. 10-53 na Miller.,135,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,"O que a gente tá fazendo aqui, afinal? Guardando esse teclado estúpido. Cara, achei que este lugar era secreto. Quem vai vir pra cá, afinal?",140,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,O Batman?,9,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,"Ah, sei. Essa coisa não devia ser impossível de burlar? E também ouvi dizer que, desde que o Coringa morreu, ele mal aparece.",125,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,1,Deve estar se sentindo culpado.,31,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,Acha que ele matou o Coringa?,29,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,Não. Não é o estilo dele.,25,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,"As coisas mudam. Eles não eram nada amigos, afinal.",51,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,Verdade. Mas isso ainda não explica por que estamos aqui protegendo um botão idiota pra Arlequina.,98,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,Gosto de pensar que estamos fazendo isso pra que ela não mande uma bala em nossas cabeças. Ou pior.,99,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,Esse é um bom motivo.,21,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,Pra onde os tiras foram?,24,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,A Arlequina mandou transferi-los.,33,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,Pra onde?,9,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,Você sabe pra onde.,19,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,"Ah, pra base secr...",20,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,"Cale a boca, idiota.",20,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,O quê?,6,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,"Ninguém deve saber dela, certo? Pense nisso.",44,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,1,"E se alguém estiver ouvindo com algum microfone, ou pior, o Batman estiver ouvindo? Vai querer contar à Arlequina como estragou tudo?",133,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,Acha que o Batman tá aqui?,26,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,Pode estar. Quem sabe?,22,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,"Não sei. Ouvi dizer que ele deu uma sumida, sabe, depois que o Coringa morreu.",78,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,"Desde que ele o matou, quer dizer.",34,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,"Não dá pra saber. O Batman não mata, certo?",43,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,Eu estava lá. O Batman saiu daquele cinema carregando o chefe.,62,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,Parecia bem culpado pra mim.,28,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,"A Arlequina surtou. Desde então, não é mais a mesma.",52,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,Ainda não acho que o Batman tenha matado ele.,45,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,Não importa o que você acha. A Arlequina tá com aqueles tiras e está mais maluca do que nunca.,94,a,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,1,Só estou feliz por ela ter outra pessoa em quem descontar. Entende?,67,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,Você está a salvo.,18,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,"Cara, como estou feliz de te ver.",33,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,O que aconteceu? Onde estão os outros?,38,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,Fomos emboscados. Arrastaram a gente pra fora da siderúrgica e nos deram uma surra.,83,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,1,Os malditos arrastaram os outros e me trouxeram pra cá.,55,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,Vou encontrá-los. Espere aqui. Se esconda.,42,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,Você está bem? Não quer falar? Sem problemas. Vou ficar esperando por aqui.,75,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,Obrigado. Pensei que iam me matar.,34,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,"Salvou minha vida, cara.",24,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,Aí está um dos policiais.,25,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,Aposto que sente muito agora!,29,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,"Vai, Batman! Dá uma surra neles!",32,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,"Ah, ele machucou vocês?",23,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,"O que vão dizer agora? Oh, o que foi? Está machucando você?",59,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,Vamos. Me põe no chão!,22,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,O que está esperando? Me põe no chão!,37,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,Me ajude!,9,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,Socorro!,8,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,Alguém! Socorro!,16,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,Por favor!,10,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,"Aqui é Vicki Vale, ao vivo do lado de fora da agora condenada Arkham City, que,",79,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,1,"apenas semanas depois dos eventos fatídicos que abalaram Gotham inteira, está no caos mais uma vez.",99,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,"Minutos atrás, vi Batman em pessoa conversando com o Comissário Gordon do DPGC. Sobre o que estavam discutindo?",111,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,"Ouvimos relatos de que alguns policiais desapareceram e, a julgar pelo lado de fora dos prédios de Arkham,",106,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,1,parece bem óbvio que a Arlequina está envolvida.,48,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,"A Arlequina foi transferida de Arkham City na noite em que seu namorado, o Coringa, morreu.",91,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,1,"Relatórios psiquiátricos arquivados na prefeitura indicam que ela estava, citando diretamente o médico responsável,",115,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,2,"""perdendo a cabeça de vez"".",27,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,A Arlequina escapou da detenção provisória há três dias. Parece que seu local atual está bem atrás de mim. De volta para o estúdio.,131,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,Por favor. Não precisa fazer isso.,34,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,"Claro que a gente não precisa, mas isso não vai nos deter. Sabe como é difícil ser um capanga?",94,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,1,Ouvir ordens de uma pessoa louca e segui-las sem questionar?,60,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,É. Acha que eu gosto de ouvir os gritos daquela maluca?,55,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,"Exatamente. É difícil. Claro, não é difícil como ficar sentado, comendo rosquinhas. Isso deve ser difícil mesmo.",112,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,É por isso que vamos relaxar com um jogo.,41,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,"Ia ser ""prenda a cauda no tira morto"", mas daí, a gente teve uma ideia melhor.",78,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,É hora da pichorra!,19,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,"Oh, Deus, não! Socorro!",23,a,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,"Quero ver o que você tem por dentro e se não for doce, vou ficar bem desapontado.",81,a,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,O tempo do Batman tá acabando. Preciso tirar ele dessa coisa rápido.,68,a,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,O ar tá acabando nessa coisa em que prenderam o Batman. Preciso me apressar.,76,a,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,O vidro não quebra. Preciso encontrar outro jeito de salvar ele.,64,a,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,Esse vidro é grosso demais. Preciso encontrar outro jeito pra libertar o Batman.,80,a,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,Essa porta tá trancada. Preciso encontrar um caminho diferente.,63,a,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,Não consigo passar por aqui. Soldaram a porta.,46,a,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,"O Batman deve estar por perto, preciso continuar procurando.",60,a,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,"Se ainda estiver vivo, o Batman vai precisar da minha ajuda. A Arlequina deve ter pego os aparelhos dele.",105,a,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,"O sistema de defesa do cinto de utilidades impediu que os capangas usassem as coisas dele. Se tiver sorte, ele vai estar por perto.",131,a,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,1,Preciso encontrá-lo.,20,a,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,Preciso encontrar o Batman.,27,a,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,O Batman deve estar por aqui em algum lugar.,44,a,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,"Vamos, Bruce, cadê você?",24,a,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,"Droga. Ele tá preso nessa coisa. Parece que entrou em estado de meditação. Não tenho muito tempo, ele tá ficando sem ar.",120,a,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,Faça o que o Batman faria. Não saia sem procurar evidências.,60,a,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,Preciso encontrar a Arlequina ou o Batman vai morrer naquela coisa.,67,a,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,A Arlequina construiu um monumento pro Coringa que está me impedindo de chegar ao Batman.,89,a,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,Parece que esse painel de segurança controla a estátua. O Batman vai morrer lá dentro se eu não encontrar a chave.,114,a,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,1,Acho que preciso encontrar a Arlequina e pedir pra ela.,55,a,
-Speech_PDLC_SEQ_BM_HQ_END_01,0,Me dê isso!,11,a,
-Speech_PDLC_SEQ_BM_HQ_END_02,0,"Tome, idiota. Não vai... te ajudar... em nada.",46,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,Você está a salvo.,18,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,"Acho que não, Bat-Cérebro.",26,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,É hora de matar um tira.,24,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,Isso dói? Que pena!,19,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,"Vamos, rapazes.",15,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,O que isso faz?,15,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,"Depressa, idiotas.",18,a,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,"Vamos, não irrite a Arlequina.",30,a,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,Encontrei ele.,14,a,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,Graças a Deus. Ele está bem?,28,a,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,A Arlequina prendeu ele.,24,a,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,"Bem, liberte-o.",15,a,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,"A julgar por este lugar, ela é mais louca do que a gente pensava. Vou vasculhar a área e descobrir como salvar ele.",115,a,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,Me larga!,9,a,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,A chave!,8,a,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,"Nunca vai encontrar, imbecil!",29,a,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,Sério?,6,a,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,Não! Isso é meu! Me solta!,26,a,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,Já que pediu...,15,a,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,O que fez você demorar?,23,a,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,"Já ouviu falar em ""obrigado""?",29,a,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,O que aconteceu com os policiais?,33,a,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,Acho que não.,13,a,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,"Não precisa se preocupar com eles, Bat-Cérebro. Eles vão morrer logo, ah, e vocês também!",89,a,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,Você salva os policiais. Eu cuido das bombas.,45,a,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,"Boa sorte, perdedores.",22,a,
-Speech_PDLC_THUG1_Random_COLD_01,0,Ainda estou aqui. Ainda congelando aqui fora.,45,a,
-Speech_PDLC_THUG1_Random_COLD_02,0,A gente não pode terminar com isso e dar o fora de Arkham City? Tô congelando aqui.,83,a,
-Speech_PDLC_THUG1_Random_COLD_03,0,Quanto mais vai ter de esfriar até alguém dar casacos pra gente?,64,a,
-Speech_PDLC_THUG1_Random_COPS_01,0,"De um jeito ou de outro, aqueles tiras já eram.",47,a,
-Speech_PDLC_THUG1_Random_COPS_02,0,Nunca gostei de tiras. Espero que a Arlequina dê um bom jeito neles.,68,a,
-Speech_PDLC_THUG1_Random_COPS_03,0,Como é que eu não vou ter a chance de acabar com um dos porcos?,63,a,
-Speech_PDLC_THUG1_Random_STUFF_01,0,O Batman nem ousa dar as caras por aqui.,40,a,
-Speech_PDLC_THUG1_Random_STUFF_02,0,Não me importa o que dizem. Sei que o Batman matou o Coringa. Sei disso.,72,a,
-Speech_PDLC_THUG1_Random_STUFF_03,0,"Vamos, Arlequina. Acabe com os tiras e vamos dar o fora daqui.",62,a,
-Speech_PDLC_THUG1_Random_STUFF_04,0,Será que a Arlequina vai começar a namorar de novo?,51,a,
-Speech_PDLC_THUG1_Random_STUFF_05,0,"Se eu vir o Batman, o Robin ou qualquer um dos outros mocinhos, mando uma bala no meio dos olhos deles.",103,a,
-Speech_PDLC_THUG1_Random_STUFF_06,0,Mal posso esperar pra sair daqui de uma vez por todas.,54,a,
-Speech_PDLC_THUG2_Random_COLD_01,0,Ainda está um frio de lascar por aqui.,38,a,
-Speech_PDLC_THUG2_Random_COLD_02,0,Arrancaria um pedaço da Arlequina nos dar roupas mais quentes?,62,a,
-Speech_PDLC_THUG2_Random_COLD_03,0,Tô cheio de ficar congelando por causa dessa mulher.,52,a,
-Speech_PDLC_THUG2_Random_COPS_01,0,Por que a gente não acaba logo com os tiras e dá o fora daqui?,62,a,
-Speech_PDLC_THUG2_Random_COPS_02,0,Aqueles tiras imbecis não deviam ter se deixado capturar. O que acontecer agora será culpa deles.,97,a,
-Speech_PDLC_THUG2_Random_COPS_03,0,Acho que o Gordon não é burro o bastante pra deixar mais tiras dele serem pegos.,80,a,
-Speech_PDLC_THUG2_Random_STUFF_01,0,"Cara, tô com uma sensação ruim sobre isso.",42,a,
-Speech_PDLC_THUG2_Random_STUFF_02,0,A Arlequina ainda tá irritada. De jeito nenhum que vou irritar ela.,67,a,
-Speech_PDLC_THUG2_Random_STUFF_03,0,"Pra mim, a Arlequina devia ir procurar ajuda. Desistir dessa história de vingança.",82,a,
-Speech_PDLC_THUG2_Random_STUFF_04,0,"Ei, acho que encontrei um pedacinho do Strange. É a orelha dele? Não, é só um pedaço de carne podre.",100,a,
-Speech_PDLC_THUG2_Random_STUFF_05,0,Quero dar o fora na primeira chance que tiver.,46,a,
-Speech_PDLC_THUG2_Random_STUFF_06,0,Não acredito que o Coringa tá morto. Não parece real.,53,a,
-Speech_PDLC_THUG3_Random_COLD_01,0,Aquela louca já pensou em deixar esses malditos trajes um pouco mais quentes?,77,a,
-Speech_PDLC_THUG3_Random_COLD_02,0,Frio demais.,12,a,
-Speech_PDLC_THUG3_Random_COLD_03,0,Como é que sempre tá tão frio aqui?,35,a,
-Speech_PDLC_THUG3_Random_COPS_01,0,Acho que os tiras são só uma armadilha pra pegar o Batman.,58,a,
-Speech_PDLC_THUG3_Random_COPS_02,0,A Arlequina já deve ter matado os tiras.,40,a,
-Speech_PDLC_THUG3_Random_COPS_03,0,"Se um tira é burro o bastante pra vir pra Arkham City, merece toda a tortura que sofrer.",88,a,
-Speech_PDLC_THUG3_Random_STUFF_01,0,A Arlequina enlouqueceu ainda mais depois que o Coringa morreu.,63,a,
-Speech_PDLC_THUG3_Random_STUFF_02,0,Não acredito que essa Vicki Vale ainda queira dar notícias daqui.,65,a,
-Speech_PDLC_THUG3_Random_STUFF_03,0,Será que tem algum outro bandido por aqui? Todos foram transferidos?,68,a,
-Speech_PDLC_THUG3_Random_STUFF_04,0,"Odeio isto aqui. Quanto mais rápido sair, melhor.",49,a,
-Speech_PDLC_THUG3_Random_STUFF_05,0,Sem chance de o Coringa estar morto. Não acredito.,50,a,
-Speech_PDLC_THUG3_Random_STUFF_06,0,"O Coringa é um filho da mãe esperto. Ele não tá morto. Foi o Cara-de-Barro, ou algum manequim. Deve ter sido.",109,a,
-Speech_PDLC_THUG5_Random_COLD_01,0,"Putz, frio demais.",18,a,
-Speech_PDLC_THUG5_Random_COLD_02,0,"Se eu ficar aqui fora por mais tempo, vou congelar, ou coisa pior.",66,a,
-Speech_PDLC_THUG5_Random_COLD_03,0,"Já chegou o verão? Oh, não. É só mais um pouco da maldita neve.",63,a,
-Speech_PDLC_THUG5_Random_COPS_01,0,Como é que eu nunca tenho a sorte de matar um tira?,51,a,
-Speech_PDLC_THUG5_Random_COPS_02,0,Que surpresa a Arlequina ter mantido os tiras vivos por tanto tempo.,68,a,
-Speech_PDLC_THUG5_Random_COPS_03,0,A Arlequina surtou de vez. Aqueles tiras não têm chance.,56,a,
-Speech_PDLC_THUG5_Random_STUFF_01,0,O que eu tô fazendo aqui de volta?,34,a,
-Speech_PDLC_THUG5_Random_STUFF_02,0,Arkham City. O mesmo buraco de sempre.,38,a,
-Speech_PDLC_THUG5_Random_STUFF_03,0,Este lugar tá cheio de lembranças ruins. Fico me lembrando do Batman levando o corpo do Coringa.,96,a,
-Speech_PDLC_THUG5_Random_STUFF_04,0,A Arlequina armou bonito pro Morcego agora.,43,a,
-Speech_PDLC_THUG5_Random_STUFF_05,0,O que será que aconteceu com o Frio?,36,a,
-Speech_PDLC_THUG5_Random_STUFF_06,0,Quem imaginou que o Bruce Wayne ia sair daqui vivo?,51,a,
+Speech_PDLC_DEATH_01,0,Oh não! Estão todos mortos. Quem vai salvar o Batman agora?,59,a,BANK:3450D742
+Speech_PDLC_DEATH_02,0,"Que azar, Cérebro de Pássaro.",29,a,BANK:1D813D10
+Speech_PDLC_DEATH_03,0,Vai pagar por deixar o Sr. C morrer.,36,a,BANK:358BD18D
+Speech_PDLC_DEATH_04,0,Bom. Espero que doa.,20,a,BANK:3FC89D7F
+Speech_PDLC_HARLEY_HEADS_01,0,Me deixe em paz! Tá me ouvindo? Me deixe em paz!,48,a,BANK:06DD46DC
+Speech_PDLC_HARLEY_HEADS_02,0,"O quê? Acho que mandei vocês, idiotas, pararem de me incomodar.",63,a,BANK:1561699A
+Speech_PDLC_HARLEY_HEADS_02,1,Aquele médico que mandaram para me ver me disse pra reservar tempo pra mim. Disse que ajudaria a superar... O Senhor... C.,122,a,BANK:1561699A
+Speech_PDLC_HARLEY_HEADS_03,0,"Vocês são estúpidos mesmo, né? Eu já disse, não perturbe.",57,a,BANK:3A79E081
+Speech_PDLC_HARLEY_HEADS_04,0,"Ei, imbecil! É, você! Quero ficar sozinha.",42,a,BANK:220BE18A
+Speech_PDLC_HARLEY_HEADS_04,1,"Estou bolando um plano, preciso garantir que ele seja o melhor do mundo e não vou conseguir com você me incomodando.",116,a,BANK:220BE18A
+Speech_PDLC_HARLEY_HEADS_05,0,"Espero que tenha gostado de apertar esse botão, imbecil. Agora você entrou na lista.",84,a,BANK:11B1EAA2
+Speech_PDLC_HARLEY_HEADS_05,1,A longa lista de todos que irritaram a mim e ao Sr. C. E... E agora que ele se foi... Cabe a mim fazer você pagar!,114,a,BANK:11B1EAA2
+Speech_PDLC_HQ_PA_bombsdeactivated_01,0,"Deve estar bem contente, Bat-Cérebro.",37,a,BANK:28DF6670
+Speech_PDLC_HQ_PA_bombsdeactivated_02,0,Não fique! Não acabou. Não pode me deter! Não vou deixar!,57,a,BANK:2019671A
+Speech_PDLC_HQ_PA_bombsdeactivated_03,0,Tenho uma surpresa pra você. Algo que deixaria meu Coringa orgulhoso. Estou aqui com ele agora.,95,a,BANK:29CC4567
+Speech_PDLC_HQ_PA_bombsdeactivated_03,1,É homem o bastante para vir nos encontrar?,42,a,BANK:29CC4567
+Speech_PDLC_INTERROGATION_Harley01_01,0,O código! Agora.,16,a,BANK:3A19CD9A
+Speech_PDLC_INTERROGATION_Harley01_02,0,Por favor. Não me machuque! Tá aqui.,36,a,BANK:0E16764A
+Speech_PDLC_INTERROGATION_Harley01_03,0,Boa-noite.,10,a,BANK:34D2DDDE
+Speech_PDLC_INTERROGATION_Harley02_01,0,O código. Me dê ou prepare-se para a dor.,41,a,BANK:3FC2900F
+Speech_PDLC_INTERROGATION_Harley02_02,0,"Tá aqui. Por favor, não quero problemas.",40,a,BANK:3BBD0720
+Speech_PDLC_INTERROGATION_Harley02_03,0,Tarde demais.,13,a,BANK:0A97788B
+Speech_PDLC_INTERROGATION_Harley03_01,0,Me - dê - o - código.,21,a,BANK:09A03AC8
+Speech_PDLC_INTERROGATION_Harley03_02,0,"Claro, sem problema. Viu? Tô fazendo o que você quer.",53,a,BANK:31E0BDD8
+Speech_PDLC_INTERROGATION_Harley_Security_01,0,Diga como passar por aquela porta e não perca tempo mentindo. Vou saber.,72,a,BANK:28EC6B7E
+Speech_PDLC_INTERROGATION_Harley_Security_02,0,Oh Deus. A Arlequina deu cartões de código para as pessoas em quem mais confia.,79,a,BANK:0E3CA115
+Speech_PDLC_INTERROGATION_Harley_Security_02,1,Você precisa de três códigos pra entrar. Por favor. Eu digo onde estão. Só não me machuque!,91,a,BANK:0E3CA115
+Speech_PDLC_INTERROGATION_Harley_Security_03,0,Farei o que puder.,18,a,BANK:1661C510
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,"Agora, o que vou fazer com você?",32,a,BANK:0CFB0A18
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,"O que o Sr. C faria? Cortar você em pedacinhos, rechear umas tortas e mandar pra um orfanato? É engraçado? O que acha, porquinho?",129,a,BANK:11A42958
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,Vá se ferrar!,13,a,BANK:1B413E9D
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,"Ah, não vai querer falar comigo assim.",38,a,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,1,"Estou com o que se chama de estresse pós-traumático, causado pela morte violenta de uma pessoa amada.",101,a,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,2,"Meu médico me disse que ele pode gerar surtos incontroláveis de culpa, ou atos aleatórios de violência extrema. Sinto pena dele.",128,a,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,Você tá louca! Seu namorado teve o que merecia.,47,a,BANK:21835574
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,"O quê?! Tá tentando me irritar? Devia te matar por isso. Devia cortar sua língua fora pelo meu Coringa... Oh, Sr. C...",118,a,BANK:21CF58C7
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,1,Por que me deixou? Por quê? O que eu fiz?,41,a,BANK:21CF58C7
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,Por favor. O DPGC vai invadir este lugar. Vocês todos vão morrer.,65,a,BANK:36260CF0
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,Sério? Acho - que - não.,24,a,BANK:25AB0F91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,Você é louca!,13,a,BANK:223C4C91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,Não. Estou de luto. É melhor se lembrar disso.,46,a,BANK:2E74A68C
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,"Calem a boca, idiotas, tô tentando pensar!",42,a,BANK:2147C250
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,Isso dói?,9,a,BANK:33E8504A
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,"Cale a boca, estúpido. Tem sorte por eu precisar de você ainda.",63,a,BANK:3285C44E
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,Quem diabos é esse perdedor?,28,a,BANK:3F07FBC6
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,É o Robin. Matem-no!,20,a,BANK:08834764
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,"Boa-noite, Gotham. Aqui é Vicki Vale, ao vivo de Arkham City.",61,a,BANK:1CE2DF4F
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,O cerco entre a Arlequina e o DPGC está no segundo dia.,55,a,BANK:35F25615
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,1,"Minutos atrás, pedi ao Comissário Gordon que comentasse sobre relatos do sumiço do Batman.",90,a,BANK:35F25615
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,"A situação está em andamento. Como vê, o DPGC está fazendo o que pode para manter a área cercada.",97,a,BANK:3FB17E30
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,"Comissário, pode comentar relatos sobre Batman estar em Arkham City?",68,a,BANK:187AE3DB
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,"Da última vez que conferi, Srta. Vale, o Batman não estava sob minha jurisdição.",80,a,BANK:1AB41BB1
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,Sério? Está dizendo a Gotham que você não apoia extraoficialmente as atividades dele? E quanto ao corpo do Coringa?,115,a,BANK:0109095C
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,1,Pode dizer a Gotham onde ele está?,34,a,BANK:0109095C
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,Terminamos aqui. Tirem esses repórteres da minha frente.,56,a,BANK:3FA55924
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,"Persistem rumores de que isso seria uma retaliação pela morte do Coringa há duas semanas. Mais uma vez, Arkham City está sob bloqueio.",134,a,BANK:0CB43903
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,"Se o Batman estiver mesmo lá, espero que esteja seguro.",55,a,BANK:08F5B15B
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,1,Sei por experiência própria que Arkham City não é um lugar bom para ficar preso. Aqui é Vicki Vale. Teremos mais notícias ao vivo.,130,a,BANK:08F5B15B
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,"Barbara, encontrei os tiras desaparecidos. A Arlequina tá com eles.",67,a,BANK:1061F1F6
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,Algum sinal do Bruce?,21,a,BANK:0BF04A0D
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,"Negativo. Vou continuar procurando. A Arlequina disse aos tiras que tem um plano pra eles. Vão ficar a salvo, por enquanto.",123,a,BANK:09CF74A5
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,Tome cuidado.,13,a,BANK:1D67E080
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,"Isso vai terminar bem, prometo.",31,a,BANK:3D8D3377
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,Você acha? Ele não é o mesmo desde... Ele não fala nada sobre a Talia ou o Coringa.,83,a,BANK:3016C7C9
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,Vamos ajudá-lo quando o encontrarmos. É o que podemos fazer.,60,a,BANK:3E151B39
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,Ajudem-me!,10,a,BANK:2C3FB341
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,"Venham cá, seus idiotas!",24,a,BANK:351917F3
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,Tira esse idiota de cima de mim!,32,a,BANK:0FF333A0
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,"Escutem, imbecis!",17,a,BANK:1FEE3B62
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,"Quero que este lugar fique seguro. Na verdade, preciso deste lugar muito seguro. Não me importa como vão fazer isso.",116,a,BANK:31D2C17C
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,1,"Só não me desapontem. O Sr. C não gostaria que me desapontassem, não é?",71,a,BANK:31D2C17C
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,"Não, não gostaria. Ficaria furioso. Provavelmente mataria vocês todos.",70,a,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,1,"Ou quebraria suas pernas, ou colaria suas pálpebras ou faria vocês comerem uma granada. Diabos, a quem estou enganando?",119,a,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,2,"Ele faria alguma coisa bem melhor. Ele era o Sr. C, não era? Sempre sabia o que fazer. Só estou aqui, sozinha.",110,a,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,3,"Confiando em vocês, idiotas. Então não falhem!",46,a,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,"Me põe no chão, Cérebro de Pássaro!",35,a,BANK:3A864242
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,Tô tonta!,9,a,BANK:1551B920
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,"Encontrem, encontrem, encontrem-no!",35,a,BANK:2FBA9A46
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,Continuem procurando. Ele tá aqui.,34,a,BANK:1119EF00
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,"Se me desapontarem, vou ficar muito brava.",42,a,BANK:2D3F8AC0
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,"Não deixem-no fugir, encontrem-no.",34,a,BANK:3DC647C5
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,E só o amiguinho do morcego. Matem-no!,38,a,BANK:22949B2D
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,"Ei, Robin! Tá procurando o Sr. Morcegão? Bem, chegou tarde demais!",66,a,BANK:2842A8B6
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,"Vamos fazer isso pelo Sr. C, rapazes. Não o desapontem.",55,a,BANK:31258CF4
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,"Se alguém chegar à minha base secreta, quero esse alguém morto.",63,a,BANK:0BE4C3A1
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,Não se preocupem. É tudo parte do meu plano.,44,a,BANK:1E4AF980
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,"Não baixem a guarda, rapazes. Se virem alguém agindo estranho, estourem os miolos dele. Entenderam?",99,a,BANK:341AB2E7
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,Isso me lembra de como era no Asilo Arkham. Junto... Junto com o... O Senhor... C.,82,a,BANK:0F46A18D
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,"Venham cá, rapazes! Esses perdedores falharam comigo!",53,a,BANK:2F936E8E
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,Preciso de ajuda! AGORA!,24,a,BANK:05165A14
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,Alguém me arrume uma remessa nova de idiotas. Esses aí estão muito sonolentos!,78,a,BANK:3E0B2BB7
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,Robin! É o Robin!,17,a,BANK:1B33DD62
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,"Ali está o Robin! Ali, ali, ali!",32,a,BANK:32ED5D21
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,O que estão fazendo? Ele tá aqui!,33,a,BANK:02D72AAD
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,"Olhem, ele está ali!",20,a,BANK:1459E194
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,Fique parado Menino Tolo! Preciso te matar!,43,a,BANK:0A018F03
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,Aonde você pensa que vai?!,26,a,BANK:2E677029
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,"Obrigado. Batman tentou me salvar, mas pegaram ele. Não sei onde ele está.",74,a,BANK:04C6B8C5
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,Aquela mulher é doida. Devia ter ouvido as coisas que ela dizia.,64,a,BANK:1347A349
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,Espero que você dê uma boa surra nesses caras.,46,a,BANK:213BBE7E
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,"Ouvi a Arlequina falando de o Batman estar morto. Não é verdade, é?",67,a,BANK:14FEDDC6
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,"Obrigado. Então, você é o Robin. Achei que você era mais baixo.",63,a,BANK:3308A26F
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,Já encontrou o Batman? Espero que esteja bem.,45,a,BANK:2EFA1F36
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,Ainda não temos novidades aqui em Arkham City.,46,a,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,1,Há relatos imprecisos de que o Robin teria sido visto entrando no local há algumas horas.,89,a,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,2,"Não podemos confirmar agora se é verdade, mas se for, o que isso significa para o Batman?",89,a,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,Isso confirma que ele está em apuros em Arkham City? Ou Robin está agindo sozinho?,82,a,BANK:225DF543
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,"Como devem se lembrar, ele estava presente no Hospital Geral de Gotham e em outros",82,a,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,1,"hospitais naquele dia fatídico em que a verdade sobre o plano de Hugo Strange foi revelada nas telas de TV e,",109,a,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,2,"no caso desta repórter, diante dos meus olhos.",46,a,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,"Como agora sabemos, o sangue infectado do Coringa foi entregue aos hospitais e administrado aos pacientes, infectando-os também.",128,a,BANK:3EAD995B
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,"Até onde sabemos, o Batman conseguiu uma cura e parece que todas as vítimas conhecidas da trama do Coringa estão reagindo bem.",126,a,BANK:0C1693A9
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,"Quando encontrei Batman em Arkham City, ficou claro que ele também estava sofrendo. Ele foi infectado pelo Coringa?",115,a,BANK:12A345BC
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,1,"Ele está bem agora? Ele se recusou a me responder naquela noite, mas, se o vir de novo, pode ter certeza de que vou descobrir.",126,a,BANK:12A345BC
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,"Vocês estão ouvindo o Vicki Vale Show, direto de Gotham. Teremos mais notícias ao vivo aqui, em Arkham City.",108,a,BANK:04ADD246
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,Vai lá! Pega!,13,a,BANK:32A46419
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,"Sem essa, cara. Essa coisa é perigosa. Viu o que ela fez!",57,a,BANK:0545FB8B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,É só um cinto.,14,a,BANK:1E8DD783
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,"Não, é o cinto do Batman.",25,a,BANK:303B3C45
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,"E daí? Ainda assim, é só um cinto. O quê? Tá com medo de um choquinho?",70,a,BANK:1EBD8D0B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,Não faz isso. Ele quer te ferrar!,33,a,BANK:39BEBE5F
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,"Não, não quero!",15,a,BANK:1EFB40C5
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,Eu sabia!,9,a,BANK:05EE231D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,O último cara que tentou pegar esse cinto tomou uns 50.000 volts na cara.,73,a,BANK:2736E88B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,Vá se ferrar! Você pega!,24,a,BANK:277DFCE1
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,Não mesmo. Essa coisa é perigosa.,33,a,BANK:25AE3C7D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,O Batman já tá morto.,21,a,BANK:03F75FB3
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,"Quando o Batman morrer, talvez a Arlequina relaxe de uma vez por todas.",71,a,BANK:233145C9
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,A Arlequina tá cada vez mais maluca.,36,a,BANK:29422415
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,Quanto você acha que vale?,26,a,BANK:0266ACC7
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,"Quando o Batman morrer, essa coisa é minha. Aposto que o Chapeleiro Louco ou, sei lá, o Homem-Brinquedo pagaria uma boa grana.",126,a,BANK:2DB04D10
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,Não acredito que o Batman tenha deixado a gente tirar o cinto dele.,67,a,BANK:018A0A64
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,O que isso tá fazendo aqui afinal?,34,a,BANK:3DEC525E
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,Tiramos do Morcego quando pegamos ele.,38,a,BANK:20F53EA6
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,Deve ter algum tipo de armadilha.,33,a,BANK:0E23016A
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,"Tem que admitir, cara, o Batman é um maldito de um esperto. Sempre tem uma carta na manga.",90,a,BANK:32A4FD49
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,"Não mais. A Arlequina pegou ele, e ele vai morrer. Simples. Ele já era. O Coringa morreu. Logo o Batman também vai. É um mundo novo.",132,a,BANK:35D2952F
+Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,"Tô amarrado aqui, Batman.",25,a,BANK:1B70C703
+Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,"Por favor, me tire dessa coisa.",31,a,BANK:301E2D42
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,"Não chora, porco. Ainda tá vivo, não tá?",40,a,BANK:203204F5
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,Mas não me leve a mal. Não posso garantir que você continue assim. Olhe em volta.,81,a,BANK:12A36774
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,1,"Se eu não te matar, um dos meus amigos lá em cima vai. Vai. Dá uma olhada. Tá vendo os rifles de precisão? São terríveis.",121,a,BANK:12A36774
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,"Ouvi dizer que podem mirar em pedacinhos de você e estourá-los, um de cada vez.",79,a,BANK:2AFCCDC9
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,"Ah, vamos. Não deve ser surpresa. Afinal, sou um dos bandidos, certo? Você é um dos mocinhos. A gente não se dá bem.",116,a,BANK:132DD942
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,1,As coisas são assim. Não podemos fazer nada a respeito.,55,a,BANK:132DD942
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,"Então, não importa o que eu faça com você, sabe que, eventualmente, se você ainda estiver amarrado e eu ainda tiver chance,",123,a,BANK:04738DF0
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,1,"vou te matar. Diabos, posso te torturar primeiro, cortar fora uma orelha, talvez as duas, mas vou te matar.",107,a,BANK:04738DF0
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,"Ah, não vá desmaiar agora. A diversão tá só começando.",54,a,BANK:201D532B
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,"Não chora, porco. Só tô começando.",34,a,BANK:02591874
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,"Quanto mais tempo você ficar vivo, mais isso vai doer.",54,a,BANK:1D8D4F15
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,Já pensou que acabaria assim?,29,a,BANK:187047BD
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,Tem uma esposa? Uma namorada? Quer que eu vá dar uma olhada nela quando acabar com você?,88,a,BANK:029EF078
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,Tim? O que está acontecendo? Você o encontrou?,46,a,BANK:116FD778
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,Mais ou menos.,14,a,BANK:327CCB29
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,O que quer dizer?,17,a,BANK:36A33220
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,Não se preocupe. Acho que tô perto. Eu te aviso.,48,a,BANK:245DE1B4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,Vamos! Vai logo!,16,a,BANK:3933C9E4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,Só tô garantindo que fique direito.,35,a,BANK:106E1E43
+Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,A Arlequina tá exagerando. O Batman passou por aqui antes e agora ele é nosso.,78,a,BANK:098FB73B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,"É, mas e se algum outro herói vier salvar ele?",46,a,BANK:2A6FABBF
+Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,"O quê? Tipo, aquele garoto com quem ele trabalha? Não tenho medo dele.",70,a,BANK:2D2B800F
+Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,E a Gata? Às vezes ela trabalha com ele.,40,a,BANK:07E7C44B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,Não tenho medo nem dela.,24,a,BANK:37249877
+Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,"Bem, eu tenho. É por isso que vou fazer direito.",48,a,BANK:20B51C82
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,Vamos. Não tenho a noite toda.,30,a,BANK:1A4E4CC5
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,Precisa de instruções pra essa coisa?,37,a,BANK:245B96C3
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,"Se eu soubesse que ia demorar tanto, tinha trazido alguma coisa pra ler.",72,a,BANK:1BD9757D
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,Cale a boca. Um de nós tá trabalhando aqui.,43,a,BANK:2EE3C8AC
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,Tem lugar melhor pra ir?,24,a,BANK:2DA70B5C
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,Quer fazer isso? Fique à vontade.,33,a,BANK:2D402AE8
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,Vamos! Põe a cabeça pra fora pra que eu possa estourar!,55,a,BANK:0731C200
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,"Não sei quem você é, mas não vai chegar mais perto!",51,a,BANK:0DDB5AD7
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,O que foi?! Tá com medo de me encarar?!,39,a,BANK:06F0B298
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,Que diabos? Ei?!,16,a,BANK:0F8088F1
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,Alguém tá puxando o gatilho?,28,a,BANK:2E48F4EF
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,Alguma coisa?,13,a,BANK:24A67548
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,"Nada ainda. Sem problema. Se alguém passar por aqui, vai se arrepender.",71,a,BANK:1389B709
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,Melhor mesmo. Perdi contato com o resto dos caras e não tô gostando.,68,a,BANK:18816E7B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,"Sem problema. Quando eu matar esse otário, vai ficar tudo bem. Daí, que tal eu ir te ver?",89,a,BANK:288E4AA6
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,O quê?,6,a,BANK:0E85105F
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,Nada.,5,a,BANK:32CF4602
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,Você me passou uma cantada?,27,a,BANK:1CA4597E
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,"Ahn, não. Eu... Digo, só tô sendo camarada. Tentando ajudar.",60,a,BANK:33D21B6B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,Sou uma viúva. Acha que pode se comparar ao meu Coringa? Ele... Era o melhor que uma garota podia ter...,104,a,BANK:16A67030
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,1,"Sinto tanta falta dele, e você... Acha que pode furar os olhos dele?",68,a,BANK:16A67030
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,"Não, por favor... Você não entendeu.",36,a,BANK:282B96B9
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,"Ah, eu entendi.",15,a,BANK:0013DE9D
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,"Não, sério.",11,a,BANK:2BDEDCF0
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,"Faça o que mando e talvez eu te perdoe. Falhe e vai se arrepender. Ah, Sr. C. Como você aguentava esses idiotas?",112,a,BANK:35F8D82F
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,Olá? Estão aí? O que está acontecendo?,38,a,BANK:15E047ED
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,"Ah, pelo amor de... O que há de errado com vocês? Olá! Onde quer que esteja! Sei que está aí. Está ouvindo? Sei que está aí e é tarde demais.",141,a,BANK:0779F072
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,"Relaxa, cara. A gente tá seguro. Ninguém sabe que a gente tá aqui embaixo. É uma base secreta, não é?",101,a,BANK:2CA3B048
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,E o Batman? Ou aquele garoto que anda com ele.,46,a,BANK:244ADD26
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,Não apareceram muito desde que ele matou o Coringa.,51,a,BANK:30C402E5
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,Vamos. O Batman não matou o Coringa. Foi aquela porcaria com que ele se injetou no asilo que matou ele. Você viu como ele ficou.,128,a,BANK:0F89A05E
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,Não foi o que ouvi.,19,a,BANK:113BD59F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,Então ouviu errado.,19,a,BANK:27DDF0D2
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,"Bem, ouvi da Arlequina e ela deve saber. Ela estava lá.",55,a,BANK:2A827716
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,"Não, não estava. Eu estava do lado de fora do teatro com ela. O Batman saiu carregando o Coringa.",97,a,BANK:0C7D0E9F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,Sério?,6,a,BANK:077704C6
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,O que não entendo é o Cara-de-Barro. Como o Coringa pregou essa peça no Morcego?,80,a,BANK:1C90277D
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,"Acho que, às vezes, a gente não vê o que está bem embaixo do nosso nariz.",73,a,BANK:07F8CFD3
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,Pensei numa coisa agora. E se foi o Cara-de-Barro que o Batman saiu carregando?,79,a,BANK:272FD635
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,Agora você tá falando besteira. Essa é a coisa mais estúpida que eu já ouvi. Tá achando que isso é TV ou coisa assim?,117,a,BANK:1AB5D65F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,"Ah, e dois Coringas não é bobagem, né? Pense o que quiser, cara. Acho que tem mais coisa acontecendo aqui do que a gente sabe.",126,a,BANK:30BBA589
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,1,Sinto isso.,11,a,BANK:30BBA589
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,Cinco minutos com o Morcego. É só o que preciso. Pra vingar o Coringa.,70,a,BANK:3C542043
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,"Ele tá lá em cima, não tá? O que te impede?",43,a,BANK:086A2F9A
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,"Nada, acho.",11,a,BANK:02DEBBF6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,"Então vai. Entra naquela sala, sobe e ensina uma lição pro Batman. A gente vai ficar assistindo.",96,a,BANK:3B4702C4
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,Eu te ajudo a subir lá.,23,a,BANK:1BDD71A3
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,"Não, isso pode esperar. A Arlequina tem um plano. Não vou ficar no caminho, né?",79,a,BANK:3BD90900
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,É muito difícil ser um covarde?,31,a,BANK:275BC33E
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,Não sou covarde. Só tô fazendo o que me mandam.,47,a,BANK:0291D8A7
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,"Ah, sei.",8,a,BANK:105977F6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,"Ora, veja quem é!",17,a,BANK:03E20E01
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,O Robinzinho veio brincar.,26,a,BANK:0AFD6284
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,"Tá pronto pra gente chutar a sua bunda, passarinho?",51,a,BANK:2C539F28
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,A gente não se importa.,23,a,BANK:0B671AAB
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,"Não, a gente vai se divertir. Quebrar suas asas, e talvez seu pescocinho.",73,a,BANK:10ACA5DF
+Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,Vem aqui brincar!,17,a,BANK:3ED8A2B7
+Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,"Não tenha medo, a gente não vai te machucar muito!",50,a,BANK:3F470C36
+Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,"Tá com medo, Robin?",19,a,BANK:333337E9
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,"Tá me ouvindo aí embaixo, Passarinho?",37,a,BANK:08C2A3F7
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,Como se sente? Acha que ele sabe que vai morrer? Espero que sim. Quero que ele saiba como meu Coringa se sentiu.,112,a,BANK:11E8437F
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,É por isso que vou assistir a isso acontecendo na minha sala secreta. Você nunca vai nos encontrar.,99,a,BANK:0F0BC75E
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,1,Nem sabe que tem um estaleiro aqui. Sabe?!,42,a,BANK:0F0BC75E
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,"Ahn. Arlequina... Eu, hã, acho que você acabou de contar...",59,a,BANK:3850C328
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,"Ignore o que eu disse. Eu estava... Estava brincando... É, é isso. Tchau.",73,a,BANK:26EBAAA2
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,O funcionamento dessa bomba me parece familiar.,47,a,BANK:0EA9328E
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,Preciso desarmá-la e daí examiná-la.,36,a,BANK:2C4AF387
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,Eu sabia. As bombas foram montadas com explosivos roubados do depósito do DPGC semana passada.,94,a,BANK:07EDC74D
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,A Arlequina não mudou a frequência de detonação.,48,a,BANK:3AFD9507
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,Vou calibrar o capuz para encontrar qualquer outro objeto ajustado para essa frequência.,88,a,BANK:1E6555A3
+Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,"Já chega! Só você, eu e a única coisa que pode impedir que este lugar inteiro exploda.",86,a,BANK:0B43D29C
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,Como se eu não fosse perceber essa!,35,a,BANK:1D731F6F
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,"Vai ter que fazer melhor que isso, imbecil!",43,a,BANK:1868CAE7
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,O quê? Acha que sou tão estúpida assim?!,40,a,BANK:0570E739
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,Desista logo. Não tem como você me pegar!,41,a,BANK:15C9B80E
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,"Desista logo, perdedor!",23,a,BANK:178FA39D
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,O Sr. C não cairia nessa e nem eu vou cair!,43,a,BANK:274112D9
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,"É isso, Bat-Cérebro! Só você, eu e a bomba!",43,a,BANK:2EB18498
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,"O que foi? Acha que pode simplesmente vir aqui e me deter?! Bem, eu e meus explosivos não concordamos!",102,a,BANK:034E38CD
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,É perfeito! Você vai morrer aqui e eu vou ficar com o Sr. C para sempre!,72,a,BANK:283988EF
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,"Venha, então! Tente me deter! Eu te desafio!",44,a,BANK:2692C101
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,"Por que a demora!? Tem medo de me olhar nos olhos e dizer que sente muito?! Bem, não vai adiantar. Isso termina aqui, Morcego!",126,a,BANK:1F7FAD24
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,Vai queimar pelo que fez!,25,a,BANK:0DEB9D8E
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,"Se o Sr. C pudesse ver você agora, estaria rindo! Esperando para ver você morrer!",81,a,BANK:1BF10851
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,Não gosto disso.,16,a,BANK:2B64B6B3
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,"Eu sei, mas que escolha a gente tem? A Arlequina enlouqueceu depois que o Coringa morreu.",89,a,BANK:34619058
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,Ela já era louca antes.,23,a,BANK:1594217F
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,"Ah, bem. Agora está mais louca. Só quer vingança. Você ouviu ela.",65,a,BANK:02C8F108
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,"Pelo menos ela pegou o Morcego. Quando ele morrer, será que ela se acalma?",74,a,BANK:3F91626C
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,Duvido. Ela surtou. Como a gente vai saber que ela não vai matar todos nós em um plano maluco de vingança?,106,a,BANK:12E18873
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,1,Não seria a primeira vez que alguém tenta algo assim.,53,a,BANK:12E18873
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,Bem pensado. A gente devia arrumar um plano. Pensar em como dar o fora daqui se as coisas ficarem ruins.,104,a,BANK:34DAF8DC
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,"Ruins? O Coringa tá morto, a Arlequina tá louca e a gente ainda tá preso neste buraco. Quanto mais pode piorar?",111,a,BANK:21CBE1E9
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,As coisas sempre pioram.,24,a,BANK:19EC5E78
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,"Ah, olha só quem é.",19,a,BANK:3622FFAB
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,O ajudante do Batman veio salvar o dia. O que foi? Sente falta dele?,68,a,BANK:03CC6F5B
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,O que vai fazer? Tá com medo ou o quê?,38,a,BANK:2B10FA3B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,A Arlequina deu notícia?,24,a,BANK:1633E425
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,Não. Ainda deve estar chorando.,31,a,BANK:38903603
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,É melhor que ela supere a morte do chefe logo. Está virando um obstáculo.,73,a,BANK:2BC42969
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,E daí? Tá pensando em tomar o controle?,39,a,BANK:1D43095B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,Quem sabe?,10,a,BANK:05225C1B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,Isso eu ia querer ver.,22,a,BANK:39E29523
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,Acha que não consigo?,21,a,BANK:2B720FFE
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,"Qual é o seu trunfo? O Frio é um cientista louco com aquela arma congelante, o Duas-Caras tem o rosto queimado... Qual é o seu?",127,a,BANK:25D180E2
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,Vou pensar em alguma coisa.,27,a,BANK:0FA9EBE3
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,"Ah, tá. A melhor coisa que você tem é ter matado aquela família inteira no dia de",81,a,BANK:0204CB9F
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,1,Ação de Graças porque sua mãe queimou o peru e você prometeu arrumar outro.,75,a,BANK:0204CB9F
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,O Homem-Peru? Gostei.,21,a,BANK:2ABB1370
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,Vai calar a boca ou quer que eu faça isso pra você?,51,a,BANK:05FA7FAF
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,"O que foi, Homem-Peru?",22,a,BANK:0354757B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,"Glu, glu, glu.",14,a,BANK:000C3555
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,Calem a boca. Falo sério.,25,a,BANK:38425C65
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,Relaxa. A gente só tá brincando com você.,41,a,BANK:29B3BE09
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,"O próximo idiota que me chamar de Homem-Peru, eu enfio a mão na cara.",69,a,BANK:161D8CE4
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,A gente precisa é de outro trabalho.,36,a,BANK:3585AD2D
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,Nunca achei que a gente fosse voltar pra cá pra se esconder em um túnel escuro e úmido.,87,a,BANK:3C210095
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,Encontrou alguma coisa?,23,a,BANK:31544F1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,Não. Só tem porcaria! Igual ao resto deste lugar.,49,a,BANK:0FF8BD1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,"Continue procurando. Deve ter alguma coisa aqui. A gente precisa de grana, cara. É o único jeito de cair fora desta cidade maluca.",130,a,BANK:337901E5
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,"Acho que, quando se procura em um monte de caixas aleatórias por uma solução, é porque não tem mais opções. Estamos ferrados.",125,a,BANK:0E850536
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,Não desista. A gente encontra alguma coisa.,43,a,BANK:243C9890
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,1,"Quem sabe uma arma que a gente possa vender, ou o depósito secreto de um supervilão. Isso acontece, não?",104,a,BANK:243C9890
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,Não com a gente. A gente vai morrer aqui.,41,a,BANK:1E30EADA
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,1,"Se não for a Arlequina surtando e colocando uma arma na nossa cabeça, vai ser algum outro maluco.",97,a,BANK:1E30EADA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,Peguei um código. Preciso de mais dois.,39,a,BANK:357C74BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,Mais um código e vou poder passar pelo sistema de segurança da Arlequina.,73,a,BANK:24BC3ED3
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,"Peguei todos os códigos. Próxima parada, Arlequina.",51,a,BANK:2B60E418
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,"Sem os códigos, não posso salvar os policiais.",46,a,BANK:130B8C46
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,Isso é inútil sem os códigos. Preciso pegá-los primeiro.,56,a,BANK:344B8E73
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,Como adivinhou? Os capangas dela emboscaram meus homens e os arrastaram pra Siderúrgica. A gente não pode chegar perto.,119,a,BANK:09D8492E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,Vou cuidar disso.,17,a,BANK:3720884B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,"Tem certeza? Sabe que ela culpa você, certo? Pode ser uma armadilha.",68,a,BANK:1C70EFDA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,Recue e impeça que mais alguém se machuque. Eu cuido do resto.,62,a,BANK:33EFEF4C
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,Você está terrível.,19,a,BANK:0D3A6B4B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,Sei que se culpa. Deixe disso. Não foi culpa sua.,49,a,BANK:3AD4DFD5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,"Quando este problema terminar, precisamos falar daquele outro. Lembra?",70,a,BANK:12F3545E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,"Continuem cobrindo o local. Não quero que aquela maluca saia de lá, entenderam?",79,a,BANK:31CDC381
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,A Arlequina?,12,a,BANK:19AB962A
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,Aquele rádio pertencia a um policial.,37,a,BANK:2A3BD305
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,Pode haver alguma evidência por aqui que indique para onde o levaram. É melhor analisar a cena do crime.,104,a,BANK:25C90B24
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,Este sangue é do policial.,26,a,BANK:2BCD0921
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,Preciso segui-lo e ver para onde o levaram.,43,a,BANK:2A30C0A5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,Os capangas da Arlequina estavam falando dos policiais perdidos.,64,a,BANK:3B348FE2
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,1,"Se estiveram por aqui, podem ter deixado alguma evidência que eu possa seguir.",78,a,BANK:3B348FE2
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,"Todas as unidades, aqui é Gordon. A partir de agora, Arkham City está isolada.",78,a,BANK:0E1DDF55
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,1,"Ainda temos oficiais desaparecidos no local, e estamos fazendo de tudo para encontrá-los.",89,a,BANK:0E1DDF55
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,"Todos os oficiais do DPGC devem recuar imediatamente. Agora mesmo, gente. Nada de heroísmo, entenderam?",103,a,BANK:39DF5F3E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,1,Já perdi gente demais nesse lugar.,34,a,BANK:39DF5F3E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,As equipes da SWAT estão posicionadas no perímetro e as saídas para o mar estão sendo contidas.,95,a,BANK:2C162DCE
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,1,Não vou perder mais ninguém para aquela mulher.,47,a,BANK:2C162DCE
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,"Com licença, Comissário?",24,a,BANK:2E8C88BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,"Não é uma boa hora, Srta. Vale. Você! Leve esta... repórter daqui. Agora.",73,a,BANK:272CDDD6
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,"O Batman está em Arkham City? Ei! Tire as mãos de mim, amigo! Que segredo é esse, Comissário?! O que está tentando esconder?",124,a,BANK:2B1B18BD
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,"Unidade 26, por favor, responda.",32,a,BANK:14B2F384
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,"Unidade 71 relata um 10-14 na Alameda Wayne. Repito, 10-14 na Wayne.",68,a,BANK:350E080E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,"Todas as unidades, por favor, respondam.",40,a,BANK:22A548A8
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,Temos uma suspeita de 10-10 na Prefeitura.,42,a,BANK:0C5093CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,O 10-54 de antes agora está no Hospital Geral.,46,a,BANK:24E1EC7A
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,"Entendido, unidade 963. Por favor, confira seu endereço.",56,a,BANK:0409DB0B
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,Central. Tenho um 10-12 na minha posição. Mandem reforço.,57,a,BANK:3D4F5DEB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,"Tiroteio. Oficial caído, oficial caído! Preciso de reforço, agora!",66,a,BANK:2770E379
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,Possível 10-16 na minha posição. Seguindo suspeito na 5ª com a Principal.,73,a,BANK:28F36511
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,"Suspeito caído. Repito, suspeito caído.",39,a,BANK:21475985
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,Onde está meu reforço?,22,a,BANK:3BAC42EA
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,"Central, estou com um gato preso em uma árvore. A dona está surtando. Por favor, me aconselhe.",94,a,BANK:29F29D09
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,Central. Tenho um engavetamento múltiplo aqui no cruzamento da Miller. Peço equipes de resgate o mais rápido possível. 10-53 na Miller.,135,a,BANK:1E77C364
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,"O que a gente tá fazendo aqui, afinal? Guardando esse teclado estúpido. Cara, achei que este lugar era secreto. Quem vai vir pra cá, afinal?",140,a,BANK:165A3656
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,O Batman?,9,a,BANK:2F8FF7CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,"Ah, sei. Essa coisa não devia ser impossível de burlar? E também ouvi dizer que, desde que o Coringa morreu, ele mal aparece.",125,a,BANK:2B3F810E
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,1,Deve estar se sentindo culpado.,31,a,BANK:2B3F810E
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,Acha que ele matou o Coringa?,29,a,BANK:030C5B3D
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,Não. Não é o estilo dele.,25,a,BANK:21C9ACFE
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,"As coisas mudam. Eles não eram nada amigos, afinal.",51,a,BANK:2E87BF22
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,Verdade. Mas isso ainda não explica por que estamos aqui protegendo um botão idiota pra Arlequina.,98,a,BANK:37F9C2F2
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,Gosto de pensar que estamos fazendo isso pra que ela não mande uma bala em nossas cabeças. Ou pior.,99,a,BANK:0D71FC57
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,Esse é um bom motivo.,21,a,BANK:3C5FD40E
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,Pra onde os tiras foram?,24,a,BANK:1212B290
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,A Arlequina mandou transferi-los.,33,a,BANK:22BAA75A
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,Pra onde?,9,a,BANK:277D87DE
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,Você sabe pra onde.,19,a,BANK:0E97E355
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,"Ah, pra base secr...",20,a,BANK:27E5B980
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,"Cale a boca, idiota.",20,a,BANK:377050A2
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,O quê?,6,a,BANK:151C26FA
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,"Ninguém deve saber dela, certo? Pense nisso.",44,a,BANK:3C20D42F
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,1,"E se alguém estiver ouvindo com algum microfone, ou pior, o Batman estiver ouvindo? Vai querer contar à Arlequina como estragou tudo?",133,a,BANK:3C20D42F
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,Acha que o Batman tá aqui?,26,a,BANK:2854B805
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,Pode estar. Quem sabe?,22,a,BANK:1E682185
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,"Não sei. Ouvi dizer que ele deu uma sumida, sabe, depois que o Coringa morreu.",78,a,BANK:02DEAF0D
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,"Desde que ele o matou, quer dizer.",34,a,BANK:0691EB22
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,"Não dá pra saber. O Batman não mata, certo?",43,a,BANK:3914C499
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,Eu estava lá. O Batman saiu daquele cinema carregando o chefe.,62,a,BANK:2491FF26
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,Parecia bem culpado pra mim.,28,a,BANK:35083189
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,"A Arlequina surtou. Desde então, não é mais a mesma.",52,a,BANK:34DB0EF8
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,Ainda não acho que o Batman tenha matado ele.,45,a,BANK:09C374C6
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,Não importa o que você acha. A Arlequina tá com aqueles tiras e está mais maluca do que nunca.,94,a,BANK:37B49E20
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,1,Só estou feliz por ela ter outra pessoa em quem descontar. Entende?,67,a,BANK:37B49E20
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,Você está a salvo.,18,a,BANK:12B43753
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,"Cara, como estou feliz de te ver.",33,a,BANK:26AFADEC
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,O que aconteceu? Onde estão os outros?,38,a,BANK:1534C01D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,Fomos emboscados. Arrastaram a gente pra fora da siderúrgica e nos deram uma surra.,83,a,BANK:37369E06
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,1,Os malditos arrastaram os outros e me trouxeram pra cá.,55,a,BANK:37369E06
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,Vou encontrá-los. Espere aqui. Se esconda.,42,a,BANK:07B2E7F0
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,Você está bem? Não quer falar? Sem problemas. Vou ficar esperando por aqui.,75,a,BANK:028C027B
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,Obrigado. Pensei que iam me matar.,34,a,BANK:0482A72D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,"Salvou minha vida, cara.",24,a,BANK:07FE75A9
+Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,Aí está um dos policiais.,25,a,BANK:39F3C3CB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,Aposto que sente muito agora!,29,a,BANK:173F1F2D
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,"Vai, Batman! Dá uma surra neles!",32,a,BANK:137A8FFB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,"Ah, ele machucou vocês?",23,a,BANK:1B1EEDA5
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,"O que vão dizer agora? Oh, o que foi? Está machucando você?",59,a,BANK:026A5C43
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,Vamos. Me põe no chão!,22,a,BANK:337F5B1F
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,O que está esperando? Me põe no chão!,37,a,BANK:2D9F147D
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,Me ajude!,9,a,BANK:38A649DD
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,Socorro!,8,a,BANK:1187B834
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,Alguém! Socorro!,16,a,BANK:1C6E80D0
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,Por favor!,10,a,BANK:1C2A38AD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,"Aqui é Vicki Vale, ao vivo do lado de fora da agora condenada Arkham City, que,",79,a,BANK:15874FFA
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,1,"apenas semanas depois dos eventos fatídicos que abalaram Gotham inteira, está no caos mais uma vez.",99,a,BANK:15874FFA
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,"Minutos atrás, vi Batman em pessoa conversando com o Comissário Gordon do DPGC. Sobre o que estavam discutindo?",111,a,BANK:17965418
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,"Ouvimos relatos de que alguns policiais desapareceram e, a julgar pelo lado de fora dos prédios de Arkham,",106,a,BANK:3D36FDBD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,1,parece bem óbvio que a Arlequina está envolvida.,48,a,BANK:3D36FDBD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,"A Arlequina foi transferida de Arkham City na noite em que seu namorado, o Coringa, morreu.",91,a,BANK:08081B7B
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,1,"Relatórios psiquiátricos arquivados na prefeitura indicam que ela estava, citando diretamente o médico responsável,",115,a,BANK:08081B7B
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,2,"""perdendo a cabeça de vez"".",27,a,BANK:08081B7B
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,A Arlequina escapou da detenção provisória há três dias. Parece que seu local atual está bem atrás de mim. De volta para o estúdio.,131,a,BANK:314BBE90
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,Por favor. Não precisa fazer isso.,34,a,BANK:2F90ECCB
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,"Claro que a gente não precisa, mas isso não vai nos deter. Sabe como é difícil ser um capanga?",94,a,BANK:05CA77CC
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,1,Ouvir ordens de uma pessoa louca e segui-las sem questionar?,60,a,BANK:05CA77CC
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,É. Acha que eu gosto de ouvir os gritos daquela maluca?,55,a,BANK:3725902B
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,"Exatamente. É difícil. Claro, não é difícil como ficar sentado, comendo rosquinhas. Isso deve ser difícil mesmo.",112,a,BANK:0B450535
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,É por isso que vamos relaxar com um jogo.,41,a,BANK:2834A733
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,"Ia ser ""prenda a cauda no tira morto"", mas daí, a gente teve uma ideia melhor.",78,a,BANK:361BAA7F
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,É hora da pichorra!,19,a,BANK:24E79A6A
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,"Oh, Deus, não! Socorro!",23,a,BANK:3750B565
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,"Quero ver o que você tem por dentro e se não for doce, vou ficar bem desapontado.",81,a,BANK:1629885F
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,O tempo do Batman tá acabando. Preciso tirar ele dessa coisa rápido.,68,a,BANK:0C5667F3
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,O ar tá acabando nessa coisa em que prenderam o Batman. Preciso me apressar.,76,a,BANK:031CFB12
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,O vidro não quebra. Preciso encontrar outro jeito de salvar ele.,64,a,BANK:3014EA0A
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,Esse vidro é grosso demais. Preciso encontrar outro jeito pra libertar o Batman.,80,a,BANK:069E7236
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,Essa porta tá trancada. Preciso encontrar um caminho diferente.,63,a,BANK:30AA31F8
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,Não consigo passar por aqui. Soldaram a porta.,46,a,BANK:295EF354
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,"O Batman deve estar por perto, preciso continuar procurando.",60,a,BANK:1017353B
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,"Se ainda estiver vivo, o Batman vai precisar da minha ajuda. A Arlequina deve ter pego os aparelhos dele.",105,a,BANK:2533D6BD
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,"O sistema de defesa do cinto de utilidades impediu que os capangas usassem as coisas dele. Se tiver sorte, ele vai estar por perto.",131,a,BANK:266ED4C5
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,1,Preciso encontrá-lo.,20,a,BANK:266ED4C5
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,Preciso encontrar o Batman.,27,a,BANK:3C6E7E7D
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,O Batman deve estar por aqui em algum lugar.,44,a,BANK:32AF05EE
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,"Vamos, Bruce, cadê você?",24,a,BANK:0E82616B
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,"Droga. Ele tá preso nessa coisa. Parece que entrou em estado de meditação. Não tenho muito tempo, ele tá ficando sem ar.",120,a,BANK:12CAF644
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,Faça o que o Batman faria. Não saia sem procurar evidências.,60,a,BANK:1D337C46
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,Preciso encontrar a Arlequina ou o Batman vai morrer naquela coisa.,67,a,BANK:2865CB40
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,A Arlequina construiu um monumento pro Coringa que está me impedindo de chegar ao Batman.,89,a,BANK:3E5DC667
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,Parece que esse painel de segurança controla a estátua. O Batman vai morrer lá dentro se eu não encontrar a chave.,114,a,BANK:30B589E8
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,1,Acho que preciso encontrar a Arlequina e pedir pra ela.,55,a,BANK:30B589E8
+Speech_PDLC_SEQ_BM_HQ_END_01,0,Me dê isso!,11,a,BANK:0A314C7F
+Speech_PDLC_SEQ_BM_HQ_END_02,0,"Tome, idiota. Não vai... te ajudar... em nada.",46,a,BANK:2FAD761F
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,Você está a salvo.,18,a,BANK:01B03902
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,"Acho que não, Bat-Cérebro.",26,a,BANK:20A278AF
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,É hora de matar um tira.,24,a,BANK:08406F3D
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,Isso dói? Que pena!,19,a,BANK:34F2EA76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,"Vamos, rapazes.",15,a,BANK:06E890F9
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,O que isso faz?,15,a,BANK:33A05E76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,"Depressa, idiotas.",18,a,BANK:10C7185B
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,"Vamos, não irrite a Arlequina.",30,a,BANK:30FECD61
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,Encontrei ele.,14,a,BANK:1BCD3404
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,Graças a Deus. Ele está bem?,28,a,BANK:1DA9F40B
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,A Arlequina prendeu ele.,24,a,BANK:176AAA50
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,"Bem, liberte-o.",15,a,BANK:1D1AEC68
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,"A julgar por este lugar, ela é mais louca do que a gente pensava. Vou vasculhar a área e descobrir como salvar ele.",115,a,BANK:0252C9E2
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,Me larga!,9,a,BANK:158889B1
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,A chave!,8,a,BANK:2DC3929E
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,"Nunca vai encontrar, imbecil!",29,a,BANK:184BA914
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,Sério?,6,a,BANK:15B780DA
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,Não! Isso é meu! Me solta!,26,a,BANK:35A2F643
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,Já que pediu...,15,a,BANK:2AB8913B
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,O que fez você demorar?,23,a,BANK:17355C0D
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,"Já ouviu falar em ""obrigado""?",29,a,BANK:19415E84
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,O que aconteceu com os policiais?,33,a,BANK:02A75DC0
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,Acho que não.,13,a,BANK:15BDA29C
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,"Não precisa se preocupar com eles, Bat-Cérebro. Eles vão morrer logo, ah, e vocês também!",89,a,BANK:355264BC
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,Você salva os policiais. Eu cuido das bombas.,45,a,BANK:1B19F083
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,"Boa sorte, perdedores.",22,a,BANK:3D0FD282
+Speech_PDLC_THUG1_Random_COLD_01,0,Ainda estou aqui. Ainda congelando aqui fora.,45,a,BANK:0074BE4E
+Speech_PDLC_THUG1_Random_COLD_02,0,A gente não pode terminar com isso e dar o fora de Arkham City? Tô congelando aqui.,83,a,BANK:2FDC3CD5
+Speech_PDLC_THUG1_Random_COLD_03,0,Quanto mais vai ter de esfriar até alguém dar casacos pra gente?,64,a,BANK:0934BECD
+Speech_PDLC_THUG1_Random_COPS_01,0,"De um jeito ou de outro, aqueles tiras já eram.",47,a,BANK:304ACA74
+Speech_PDLC_THUG1_Random_COPS_02,0,Nunca gostei de tiras. Espero que a Arlequina dê um bom jeito neles.,68,a,BANK:3E3CE867
+Speech_PDLC_THUG1_Random_COPS_03,0,Como é que eu não vou ter a chance de acabar com um dos porcos?,63,a,BANK:10DF5D97
+Speech_PDLC_THUG1_Random_STUFF_01,0,O Batman nem ousa dar as caras por aqui.,40,a,BANK:351AA3B4
+Speech_PDLC_THUG1_Random_STUFF_02,0,Não me importa o que dizem. Sei que o Batman matou o Coringa. Sei disso.,72,a,BANK:12E784F4
+Speech_PDLC_THUG1_Random_STUFF_03,0,"Vamos, Arlequina. Acabe com os tiras e vamos dar o fora daqui.",62,a,BANK:29ACCF53
+Speech_PDLC_THUG1_Random_STUFF_04,0,Será que a Arlequina vai começar a namorar de novo?,51,a,BANK:09D63499
+Speech_PDLC_THUG1_Random_STUFF_05,0,"Se eu vir o Batman, o Robin ou qualquer um dos outros mocinhos, mando uma bala no meio dos olhos deles.",103,a,BANK:1DA14AC2
+Speech_PDLC_THUG1_Random_STUFF_06,0,Mal posso esperar pra sair daqui de uma vez por todas.,54,a,BANK:053A90E8
+Speech_PDLC_THUG2_Random_COLD_01,0,Ainda está um frio de lascar por aqui.,38,a,BANK:00E177A6
+Speech_PDLC_THUG2_Random_COLD_02,0,Arrancaria um pedaço da Arlequina nos dar roupas mais quentes?,62,a,BANK:14763E79
+Speech_PDLC_THUG2_Random_COLD_03,0,Tô cheio de ficar congelando por causa dessa mulher.,52,a,BANK:33C99941
+Speech_PDLC_THUG2_Random_COPS_01,0,Por que a gente não acaba logo com os tiras e dá o fora daqui?,62,a,BANK:2FA96EF8
+Speech_PDLC_THUG2_Random_COPS_02,0,Aqueles tiras imbecis não deviam ter se deixado capturar. O que acontecer agora será culpa deles.,97,a,BANK:3878830B
+Speech_PDLC_THUG2_Random_COPS_03,0,Acho que o Gordon não é burro o bastante pra deixar mais tiras dele serem pegos.,80,a,BANK:29CE9004
+Speech_PDLC_THUG2_Random_STUFF_01,0,"Cara, tô com uma sensação ruim sobre isso.",42,a,BANK:243705C8
+Speech_PDLC_THUG2_Random_STUFF_02,0,A Arlequina ainda tá irritada. De jeito nenhum que vou irritar ela.,67,a,BANK:1EEA5D99
+Speech_PDLC_THUG2_Random_STUFF_03,0,"Pra mim, a Arlequina devia ir procurar ajuda. Desistir dessa história de vingança.",82,a,BANK:113D4C7A
+Speech_PDLC_THUG2_Random_STUFF_04,0,"Ei, acho que encontrei um pedacinho do Strange. É a orelha dele? Não, é só um pedaço de carne podre.",100,a,BANK:1E7ABF81
+Speech_PDLC_THUG2_Random_STUFF_05,0,Quero dar o fora na primeira chance que tiver.,46,a,BANK:2CB893CA
+Speech_PDLC_THUG2_Random_STUFF_06,0,Não acredito que o Coringa tá morto. Não parece real.,53,a,BANK:0046BBE0
+Speech_PDLC_THUG3_Random_COLD_01,0,Aquela louca já pensou em deixar esses malditos trajes um pouco mais quentes?,77,a,BANK:0834351B
+Speech_PDLC_THUG3_Random_COLD_02,0,Frio demais.,12,a,BANK:3D1AD060
+Speech_PDLC_THUG3_Random_COLD_03,0,Como é que sempre tá tão frio aqui?,35,a,BANK:1AC769D7
+Speech_PDLC_THUG3_Random_COPS_01,0,Acho que os tiras são só uma armadilha pra pegar o Batman.,58,a,BANK:184CF027
+Speech_PDLC_THUG3_Random_COPS_02,0,A Arlequina já deve ter matado os tiras.,40,a,BANK:38D5F652
+Speech_PDLC_THUG3_Random_COPS_03,0,"Se um tira é burro o bastante pra vir pra Arkham City, merece toda a tortura que sofrer.",88,a,BANK:0526CD6F
+Speech_PDLC_THUG3_Random_STUFF_01,0,A Arlequina enlouqueceu ainda mais depois que o Coringa morreu.,63,a,BANK:3DE298D1
+Speech_PDLC_THUG3_Random_STUFF_02,0,Não acredito que essa Vicki Vale ainda queira dar notícias daqui.,65,a,BANK:02BB68D6
+Speech_PDLC_THUG3_Random_STUFF_03,0,Será que tem algum outro bandido por aqui? Todos foram transferidos?,68,a,BANK:18B9E447
+Speech_PDLC_THUG3_Random_STUFF_04,0,"Odeio isto aqui. Quanto mais rápido sair, melhor.",49,a,BANK:330D0CC4
+Speech_PDLC_THUG3_Random_STUFF_05,0,Sem chance de o Coringa estar morto. Não acredito.,50,a,BANK:2605E85A
+Speech_PDLC_THUG3_Random_STUFF_06,0,"O Coringa é um filho da mãe esperto. Ele não tá morto. Foi o Cara-de-Barro, ou algum manequim. Deve ter sido.",109,a,BANK:3D0B88C8
+Speech_PDLC_THUG5_Random_COLD_01,0,"Putz, frio demais.",18,a,BANK:2B04D935
+Speech_PDLC_THUG5_Random_COLD_02,0,"Se eu ficar aqui fora por mais tempo, vou congelar, ou coisa pior.",66,a,BANK:1043B020
+Speech_PDLC_THUG5_Random_COLD_03,0,"Já chegou o verão? Oh, não. É só mais um pouco da maldita neve.",63,a,BANK:3EB8455B
+Speech_PDLC_THUG5_Random_COPS_01,0,Como é que eu nunca tenho a sorte de matar um tira?,51,a,BANK:3873EA3A
+Speech_PDLC_THUG5_Random_COPS_02,0,Que surpresa a Arlequina ter mantido os tiras vivos por tanto tempo.,68,a,BANK:30295381
+Speech_PDLC_THUG5_Random_COPS_03,0,A Arlequina surtou de vez. Aqueles tiras não têm chance.,56,a,BANK:3E2CB171
+Speech_PDLC_THUG5_Random_STUFF_01,0,O que eu tô fazendo aqui de volta?,34,a,BANK:058C4EA4
+Speech_PDLC_THUG5_Random_STUFF_02,0,Arkham City. O mesmo buraco de sempre.,38,a,BANK:12F4C754
+Speech_PDLC_THUG5_Random_STUFF_03,0,Este lugar tá cheio de lembranças ruins. Fico me lembrando do Batman levando o corpo do Coringa.,96,a,BANK:13DB6C8E
+Speech_PDLC_THUG5_Random_STUFF_04,0,A Arlequina armou bonito pro Morcego agora.,43,a,BANK:205D3966
+Speech_PDLC_THUG5_Random_STUFF_05,0,O que será que aconteceu com o Frio?,36,a,BANK:029FE9A0
+Speech_PDLC_THUG5_Random_STUFF_06,0,Quem imaginou que o Bruce Wayne ia sair daqui vivo?,51,a,BANK:0DB44F68
 Speech_PRED_COPTER_BATMAN_Killed_01,0,"Alvo atingido. Repito, acerto no Batman confirmado.",51,a,INT:690D7005:0
 Speech_PRED_COPTER_BATMAN_Killed_02,0,Alvo atingido. O Batman está morto.,35,a,INT:690D7005:2
 Speech_PRED_COPTER_BATMAN_Killed_03,0,Batman atingido. Alvo morto.,28,a,INT:690D7005:4
@@ -3707,9 +3707,9 @@ Speech_PRED_J_Automated_Nervous_CH7_steelext_03,0,"Preciso de algum tempo aqui. 
 Speech_PRED_J_Automated_Nervous_CH7_steelext_03,1,"Ah, mas deixem a Arlequina entrar quando chegar aí.",51,a,INT:A63A84B3:22
 Speech_PRED_J_Automated_Nervous_CH7_steelext_04,0,"Não há como ele passar por todos vocês. Alguns de vocês, sim, a maioria de vocês, bem, acho que a maioria de vocês vai sofrer alguns ferimentos leves.",150,a,INT:A63A84B3:23
 Speech_PRED_J_Automated_Nervous_CH7_steelext_04,1,Mas sei que pelo menos um de vocês vai sobreviver tempo o bastante para mandar uma bala no cérebro do Morcego.,110,a,INT:A63A84B3:23
-Speech_PRED_J_Automated_Nervous_GCPD_01,0,"Espero que vocês não me desapontem aqui embaixo, rapazes. Mas se me desapontarem, não vou me afligir.",101,a,
-Speech_PRED_J_Automated_Nervous_GCPD_01,1,"Estarei morto e a Arlequina vai ficar muito, muito irritada. E, falando sério, vocês não vão querer ver isso.",109,a,
-Speech_PRED_J_Automated_Nervous_GCPD_02,0,É melhor que o Batman não entre no DPGC antes da Arlequina.,59,a,
+Speech_PRED_J_Automated_Nervous_GCPD_01,0,"Espero que vocês não me desapontem aqui embaixo, rapazes. Mas se me desapontarem, não vou me afligir.",101,a,BANK:083376BF
+Speech_PRED_J_Automated_Nervous_GCPD_01,1,"Estarei morto e a Arlequina vai ficar muito, muito irritada. E, falando sério, vocês não vão querer ver isso.",109,a,BANK:083376BF
+Speech_PRED_J_Automated_Nervous_GCPD_02,0,É melhor que o Batman não entre no DPGC antes da Arlequina.,59,a,BANK:21C79A7C
 Speech_PRED_J_Automated_Nervous_GCPD_03,0,"Estou morrendo de vontade de ver qual de vocês, perdedores, o Batman vai derrubar primeiro. Deixe ver, uni, duni, tê...",119,a,INT:A63A84B3:24
 Speech_PRED_J_Automated_Nervous_Male,0,"Ele faz vocês, idiotas, parecerem tolos. Esse é o meu trabalho!",63,a,INT:A63A84B3:28
 Speech_PRED_J_Automated_Nervous_Nervous_train_01,0,"Encontrem-no. Minha vida depende disso, e as de vocês também.",61,a,INT:A63A84B3:13
@@ -3812,7 +3812,7 @@ Speech_PRED_PENG_Automated_Nervous_5,0,Isso não me deixa feliz. Ele faz vocês 
 Speech_PRED_PENG_Automated_Nervous_6,0,Detenham-no. Ele faz vocês parecerem garotinhas.,48,a,INT:A4A15205:3
 Speech_PRED_PENG_Automated_NumDownFive,0,"Cinco já foram. Não está nada bom, rapazes.",43,a,INT:A4A15205:8
 Speech_PRED_PENG_Automated_NumDownFour,0,Quatro caídos. Quatro? Quem está rindo aqui?,44,a,INT:A4A15205:30
-Speech_PRED_PENG_Automated_NumDownOne,0,"Estou com um a menos. Não é bom, certo? Mesmo assim, sei que o restante de vocês vai se esforçar para não me desapontar.",120,a,
+Speech_PRED_PENG_Automated_NumDownOne,0,"Estou com um a menos. Não é bom, certo? Mesmo assim, sei que o restante de vocês vai se esforçar para não me desapontar.",120,a,BANK:0B71DB72
 Speech_PRED_PENG_Automated_NumDownThree,0,Quero que o encontrem. Ele já pegou três de vocês.,50,a,INT:A4A15205:40
 Speech_PRED_PENG_Automated_NumDownThree_2,0,"Três a menos! Se ele não os pegar, pensem em correr, pois quando eu puser as mãos em vocês, não vão nem poder andar.",116,a,INT:A4A15205:2
 Speech_PRED_PENG_Automated_NumDownTwo,0,"Não é o que eu esperava de vocês. Agora estou com dois a menos, e sem o Batman na minha galeria.",96,a,INT:A4A15205:39
@@ -3945,7 +3945,7 @@ Speech_PRED_STRANGE_See_Batman_02,0,Ele está ali! O Batman está por ali!,36,a,
 Speech_PRED_STRANGE_See_Batman_03,0,Estão cegos? O Batman está por ali!,35,a,INT:B3CC4EAE:4
 Speech_PRED_STRANGE_See_Batman_04,0,O Batman está por ali!,22,a,INT:B3CC4EAE:0
 Speech_PRED_STRANGE_See_Batman_05,0,O Batman está na sala!,22,a,INT:B3CC4EAE:2
-Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,"Você não venceu. Não pode vencer. Eu, Hugo Strange, sou seu sucessor. Eu salvei Gotham.",87,a,
+Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,"Você não venceu. Não pode vencer. Eu, Hugo Strange, sou seu sucessor. Eu salvei Gotham.",87,a,BANK:1C3F8264
 Speech_PRED_STRANGE_Strange_to_Tyger_01,0,"Este é um dia glorioso. O Protocolo 10 foi ativado, e logo o Batman estará morto.",81,a,INT:D3C582B5:5
 Speech_PRED_STRANGE_Strange_to_Tyger_02,0,Não subestimem o Batman. Ele vai tentar entrar aqui. Vai tentar derrotar vocês. Não deixem que ele faça isso.,109,a,INT:D3C582B5:7
 Speech_PRED_STRANGE_Strange_to_Tyger_03,0,Esta é a aurora de uma nova era para Gotham City.,49,a,INT:D3C582B5:1
@@ -4328,9 +4328,9 @@ Speech_PRED_THUG1_FULL_Terrified_T179,0,"Ah, cara, tem um refém faltando! Isso 
 Speech_PRED_THUG1_FULL_Terrified_T180,0,"Onde diabos os dois reféns foram? Ah, cara, o chefe vai me matar por isso.",74,a,INT:C125723E:43
 Speech_PRED_THUG1_FULL_Terrified_T181,0,Três faltando? O chefe vai me matar!,36,a,INT:C125723E:42
 Speech_PRED_THUG1_FULL_Terrified_T182_01,0,Fica longe de mim ou essa vadia morre!,38,a,INT:C125723E:80
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,A droga da arma tá emperrada.,29,a,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,O que tem de errado com essa arma estúpida?,43,a,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,"Vamos, o que há de errado com você? Funciona, maldição.",55,a,
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,A droga da arma tá emperrada.,29,a,BANK:3843B96D
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,O que tem de errado com essa arma estúpida?,43,a,BANK:0977CFED
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,"Vamos, o que há de errado com você? Funciona, maldição.",55,a,BANK:3856B639
 Speech_PRED_THUG1_Generic_G001,0,...,3,a,INT:60609B3D:15
 Speech_PRED_THUG1_Generic_G002,0,Me larga!,9,a,INT:60609B3D:11
 Speech_PRED_THUG1_Generic_G002_01,0,Socorro! Me ajude!,18,a,INT:60609B3D:5
@@ -4353,7 +4353,7 @@ Speech_PRED_THUG1_Generic_G011_01,0,Temos que encontrá-la. Continuem procurando
 Speech_PRED_THUG1_Generic_G012,0,Não atira! Não atira!,21,a,INT:60609B3D:2
 Speech_PRED_THUG1_Generic_G012_01,0,A gente não tá fazendo nada! Não atira!,39,a,INT:60609B3D:7
 Speech_PRED_THUG1_Generic_G012_02,0,Por favor! Não atira na gente!,30,a,INT:60609B3D:8
-Speech_PRED_THUG1_Nervous_Confident_C001_01,0,O quê?,6,a,
+Speech_PRED_THUG1_Nervous_Confident_C001_01,0,O quê?,6,a,BANK:399F192C
 Speech_PRED_THUG1_Nervous_N001,0,Isso não é bom.,15,a,INT:FE9963E8:78
 Speech_PRED_THUG1_Nervous_N001_01,0,O que está havendo aqui? Pensei que a gente tava no comando.,60,a,INT:FE9963E8:73
 Speech_PRED_THUG1_Nervous_N001_02,0,Que diabos tá acontecendo?,26,a,INT:FE9963E8:59
@@ -4886,9 +4886,9 @@ Speech_PRED_THUG8_FULL_Terrified_T179_01,0,Droga. Está faltando um refém. Esta
 Speech_PRED_THUG8_FULL_Terrified_T180,0,Pra onde os dois reféns foram?,30,a,INT:59BD7319:69
 Speech_PRED_THUG8_FULL_Terrified_T181,0,"Tinha três reféns, certo? Agora não tem nenhum.",47,a,INT:59BD7319:0
 Speech_PRED_THUG8_FULL_Terrified_T182_01,0,"Não chega perto, ou esta vadia vai ganhar um buraco na cara!",60,a,INT:76550AEB
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,Arma maldita. O que há de errado com você?,42,a,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,O que tem de errado com essa arma estúpida?,43,a,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,"Vamos, funciona, diabo. Funciona!",33,a,
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,Arma maldita. O que há de errado com você?,42,a,BANK:00E000F3
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,O que tem de errado com essa arma estúpida?,43,a,BANK:2CC2015B
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,"Vamos, funciona, diabo. Funciona!",33,a,BANK:2349EB0A
 Speech_PRED_THUG8_Generic_G001,0,...,3,a,INT:6886C1E8:10
 Speech_PRED_THUG8_Generic_G002,0,Me larga!,9,a,INT:6886C1E8:3
 Speech_PRED_THUG8_Generic_G002_01,0,Socorro! Me ajude!,18,a,INT:6886C1E8:13
@@ -4909,7 +4909,7 @@ Speech_PRED_THUG8_Generic_G010_01,0,Temos que encontrá-lo. AGORA!,29,a,INT:6886
 Speech_PRED_THUG8_Generic_G011,0,Encontrem-na AGORA!,19,a,INT:6886C1E8:6
 Speech_PRED_THUG8_Generic_G011_01,0,Temos que encontrá-la. Continuem procurando!,44,a,INT:6886C1E8:17
 Speech_PRED_THUG8_Generic_G012,0,Não atira! Não atira!,21,a,INT:6886C1E8:9
-Speech_PRED_THUG8_Nervous_Confident_C001_01,0,O quê?,6,a,
+Speech_PRED_THUG8_Nervous_Confident_C001_01,0,O quê?,6,a,BANK:18047197
 Speech_PRED_THUG8_Nervous_N001,0,Isso não é bom.,15,a,INT:1BE7C29D:61
 Speech_PRED_THUG8_Nervous_N001_01,0,O que está havendo aqui? Pensei que a gente tava no comando.,60,a,INT:1BE7C29D:76
 Speech_PRED_THUG8_Nervous_N001_02,0,Que diabos tá acontecendo?,26,a,INT:1BE7C29D:132
@@ -5088,8 +5088,8 @@ Speech_PRED_TYGER1_Nervous_N012_01,0,Buraco no chão!,15,a,INT:1072F84F:57
 Speech_PRED_TYGER1_Nervous_N016_01,0,Hã?,3,a,INT:1072F84F:39
 Speech_PRED_TYGER1_Nervous_N017_01,0,Você vai morrer!,16,a,INT:1072F84F:77
 Speech_PRED_TYGER1_Nervous_N018_01,0,O alvo está se movendo acima de nós.,36,a,INT:1072F84F:10
-Speech_PRED_TYGER1_Nervous_N020_01,0,O alvo desapareceu.,19,a,
-Speech_PRED_TYGER1_Nervous_N020_02,0,Perdi contato com o alvo.,25,a,
+Speech_PRED_TYGER1_Nervous_N020_01,0,O alvo desapareceu.,19,a,BANK:0D7355F1
+Speech_PRED_TYGER1_Nervous_N020_02,0,Perdi contato com o alvo.,25,a,BANK:2D5B41C9
 Speech_PRED_TYGER1_Nervous_N022_01,0,Recarregando.,13,a,INT:1072F84F:0
 Speech_PRED_TYGER1_Nervous_N023_01,0,Alvo avistado acima da minha posição.,37,a,INT:1072F84F:19
 Speech_PRED_TYGER1_Nervous_N025_01,0,Contato. Mexam-se.,18,a,INT:1072F84F:78
@@ -5234,8 +5234,8 @@ Speech_PRED_TYGER2_Nervous_N012_01,0,Buraco no chão!,15,a,INT:6B4A49B4:8
 Speech_PRED_TYGER2_Nervous_N016_01,0,Hã?,3,a,INT:6B4A49B4:29
 Speech_PRED_TYGER2_Nervous_N017_01,0,Você vai morrer!,16,a,INT:6B4A49B4:33
 Speech_PRED_TYGER2_Nervous_N018_01,0,O alvo está se movendo acima de nós.,36,a,INT:6B4A49B4:64
-Speech_PRED_TYGER2_Nervous_N020_01,0,O alvo desapareceu.,19,a,
-Speech_PRED_TYGER2_Nervous_N020_02,0,Perdi contato com o alvo.,25,a,
+Speech_PRED_TYGER2_Nervous_N020_01,0,O alvo desapareceu.,19,a,BANK:013E8A3B
+Speech_PRED_TYGER2_Nervous_N020_02,0,Perdi contato com o alvo.,25,a,BANK:2E76A8FA
 Speech_PRED_TYGER2_Nervous_N022_01,0,Recarregando.,13,a,INT:6B4A49B4:9
 Speech_PRED_TYGER2_Nervous_N023_01,0,Alvo avistado acima da minha posição.,37,a,INT:6B4A49B4:111
 Speech_PRED_TYGER2_Nervous_N025_01,0,Contato. Mexam-se.,18,a,INT:6B4A49B4:11
@@ -5631,7 +5631,7 @@ Speech_RIDDLER_R2_Hostage_scream_at_BM_02,0,"Ele é louco, Batman! Precisa me sa
 Speech_RIDDLER_R2_Hostage_screams_01,0,Me tira dessa coisa!,20,a,INT:714AE534:2
 Speech_RIDDLER_R2_Hostage_screams_02,0,Me ajude!,9,a,INT:714AE534:0
 Speech_RIDDLER_R2_Hostage_screams_03,0,Socorro!,8,a,INT:714AE534:1
-Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,"Faça sua escolha, Batman.",25,a,
+Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,"Faça sua escolha, Batman.",25,a,BANK:0249E644
 Speech_RIDDLER_R2_Post_hostage_save_idles_01,0,"Lembre-se do código. É 8-6-0, 1-2-0.",36,a,INT:85347B3C:2
 Speech_RIDDLER_R2_Post_hostage_save_idles_02,0,Eu me lembro de como o Nigma era no asilo. Sempre se achava melhor do que todo mundo. Sei que você vai acabar com ele.,118,a,INT:85347B3C:0
 Speech_RIDDLER_R2_Post_hostage_save_idles_03,0,Obrigado por sua ajuda.,23,a,INT:85347B3C:1
@@ -5816,10 +5816,10 @@ Speech_RIDDLER_R_Cheat_Cheat,0,Isso é trapaça! Mas não estou surpreso. Sabia 
 Speech_RIDDLER_R_Cheat_Cheat_2,0,Vejo que você recorreu à trapaça para resolver meu enigma. Acho que não devo ficar desapontado.,95,a,
 Speech_RIDDLER_R_Cheat_Cheat_2,1,Era inevitável que você só resolvesse desse jeito.,50,a,
 Speech_RIDDLER_R_Cheat_Cheat_3,0,"Trapaceiros nunca vencem, Cavaleiro das Trevas. Lembre-se disso quando eu derrotar você.",88,a,
-Speech_RIDDLER_R_Cheat_Cheat__2,0,Vejo que você recorreu à trapaça para resolver meu enigma. Acho que não devo ficar desapontado. Era inevitável que você só resolvesse desse jeito.,146,a,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,"Acha que não pensei nisso, Batman? Claro que sim. Sei de cada movimento que você pensa antes que suas sinapses",110,a,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,1,primitivas o considere.,23,a,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,"Então, achou que podia burlar meu quebra-cabeça, não é?",55,a,
+Speech_RIDDLER_R_Cheat_Cheat__2,0,Vejo que você recorreu à trapaça para resolver meu enigma. Acho que não devo ficar desapontado. Era inevitável que você só resolvesse desse jeito.,146,a,BANK:1E3D3796
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,"Acha que não pensei nisso, Batman? Claro que sim. Sei de cada movimento que você pensa antes que suas sinapses",110,a,BANK:2B16D548
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,1,primitivas o considere.,23,a,BANK:2B16D548
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,"Então, achou que podia burlar meu quebra-cabeça, não é?",55,a,BANK:359D6351
 Speech_RIDDLER_R_Count_down2_01,0,Três...,7,a,INT:B7EA52E2:2
 Speech_RIDDLER_R_Count_down2_02,0,Dois...,7,a,INT:B7EA52E2:3
 Speech_RIDDLER_R_Count_down2_03,0,Um...,5,a,INT:B7EA52E2:1
@@ -5895,7 +5895,7 @@ Speech_RIDDLES_CAMEO_DONOTUSE_59,0,Onde podemos ter uma visão maravilhosa do pa
 Speech_RIDDLES_CAMEO_DONOTUSE_60,0,"O crime é um problema global. Você nunca vai acabar com ele, Batman.",68,a,INT:B52CC069:18
 Speech_RIDDLES_CAMEO_DONOTUSE_61,0,"Reportagem completa! Sinal dos tempos, ou sensacionalismo?",58,a,INT:B52CC069:5
 Speech_RIDDLES_CAMEO_DONOTUSE_62,0,Zsasz ainda é uma ameaça? Esse cara acabou descobrindo.,55,a,INT:B52CC069:27
-Speech_RIDDLES_CAMEO_DONOTUSE_63,0,Essa questão só pode ser respondida de uma perspectiva incomum. Você consegue chegar lá?,88,a,
+Speech_RIDDLES_CAMEO_DONOTUSE_63,0,Essa questão só pode ser respondida de uma perspectiva incomum. Você consegue chegar lá?,88,a,BANK:0A808E53
 Speech_SEQUENCE_CAT_GOTO_IVY_01,0,Olá? Hera? Está aí?,19,a,
 Speech_SEQUENCE_CAT_GOTO_IVY_02,0,Não devia ter vindo aqui!,25,a,INT:2AD031D1:2
 Speech_SEQUENCE_CAT_GOTO_IVY_04,0,"Ah, vamos. Você não vai ficar com esse rancor para sempre, vai?",63,a,INT:2AD031D1:9
@@ -5924,7 +5924,7 @@ Speech_SEQUENCE_CATsaveBAT_03,0,Achei que gostaria da minha ajuda.,34,a,INT:4CFE
 Speech_SEQUENCE_CATsaveBAT_04,0,"Tem razão, acho que quebrei uma unha lá.",40,a,INT:4CFEAD20:5
 Speech_SEQUENCE_CATsaveBAT_05alt,0,Você fica com o clima taciturno e eu cuido das gracinhas.,57,a,INT:4CFEAD20:1
 Speech_SEQUENCE_CATsaveBAT_06,0,"Acho que já sabemos o que é o Protocolo 10, certo? Se estiver planejando deter isso, precisa se apressar.",105,a,INT:4CFEAD20:3
-Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,Sou só eu mesmo.,16,a,
+Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,Sou só eu mesmo.,16,a,BANK:156F8775
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_01,0,"Tente me acertar uma, Harvey, tente. Acho que não.",50,a,INT:780C3DCC:1
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_04,0,"Tire suas patas sujas disso, agora.",35,a,INT:780C3DCC:2
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_05,0,Acho que você deve fazer o que ele diz.,39,a,INT:780C3DCC:0
@@ -9194,13 +9194,13 @@ Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_02,0,Vai se ferrar!,14,a,INT
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_03,0,"O Coringa vai morrer logo, daí a gente vai ver quem vai rir!",60,a,INT:8846369D:8
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_04,0,Cala a boca!,12,a,INT:8846369D:7
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_05,0,Ou a gente a costura!,21,a,INT:8846369D:5
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,"Digo pra gente levar esses perdedores pra Siderúrgica,",54,a,
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,1,largar eles num tanque de aço derretido e mandar todos de volta pro Pinguim como boas estátuas pra coleção dele.,112,a,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,"Digo pra gente levar esses perdedores pra Siderúrgica,",54,a,BANK:3EAB35A2
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,1,largar eles num tanque de aço derretido e mandar todos de volta pro Pinguim como boas estátuas pra coleção dele.,112,a,BANK:3EAB35A2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_07,0,Bom plano. Ouviram isso? Vocês vão ser obras de arte.,53,a,INT:8846369D:0
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_08,0,Por favor. A gente faz o que você quiser.,41,a,INT:8846369D:2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_09,0,"Eu, não.",8,a,INT:8846369D:6
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_10,0,Do que você tá falando? Eles vão matar a gente.,47,a,INT:8846369D:9
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,Com certeza que a gente vai.,28,a,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,Com certeza que a gente vai.,28,a,BANK:208936A9
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_12,0,"Eu faço o que vocês quiserem, então. Que se dane esse idiota.",61,a,INT:8846369D:4
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_01,0,"O que a gente faz agora? Olha, eles estão escolhendo lados. A gente vai ficar de fora.",86,a,INT:14324CC5:3
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_02,0,Quem você acha que vai vencer? O Coringa?,41,a,INT:14324CC5:0

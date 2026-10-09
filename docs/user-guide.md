@@ -16,6 +16,16 @@ City (PC, Steam)**. Everything you change can be put back with one click.
 
 ![Main window](img/main.png)
 
+## Language
+There is **one language setting**: the **Language** list at the top of the window. It starts at the language the
+game is set to (Steam > game properties > Language) and applies to everything you edit:
+- **Sounds**: the voice lines of that language, plus the sounds every language shares (music, ambience,
+  effects). The game has voices in English (INT), French, Italian, German and Spanish; for the other languages
+  (Latin American Spanish, Polish, Portuguese, Russian, Japanese, Korean) it plays the English voices, so the
+  editor shows those and says *voices: INT* next to the list.
+- **Subtitles** and **Menu text**: the texts of that language.
+Changing it reloads the lists; the next start is again in the game's language.
+
 ## Find a sound
 - Type in the **search box** (Ctrl+F): words can be parts of the name, a category, a character, your own
   notes or tags, or an ID like `b49cdf48`. All words must match.
@@ -26,11 +36,10 @@ City (PC, Steam)**. Everything you change can be put back with one click.
   sound's name (useful hints for the many unlabelled lines); tick *Include characters mentioned in names*
   to filter on them too.
 - Click a column header to sort (length, size, status, ...). Ctrl/Shift-click selects several rows.
-- Archive **BANK** holds the ~15,400 short effects stored inside soundbanks (footsteps, foley, combat,
+- Archive **BANK** holds the short sounds stored inside soundbanks (footsteps, foley, combat,
   weapons, menu sounds, grunts). Many are named after the game event that plays them (`Play_...`), the
   rest after their bank (`CHR_Bane_3`). The editor shows the bank and how many copies the game keeps of
   the sound; a replacement is written into every copy.
-- **Language** (top left) switches the speech language. Speech is read from the language the game is set to.
 
 ![Browsing by category](img/browse.png)
 
@@ -66,7 +75,7 @@ than the original, since the game may cut it off.
   changes** or **Forget them**. Do not use "verify" to undo mods; use Revert all.
 
 ## Subtitles
-The **Subtitles** tab lists the subtitle of every speech line (11 languages; choose one with *Language*).
+The **Subtitles** tab lists the subtitle of every speech line in the selected language (see *Language*).
 - Search by text or line name, filter by **Character** and **Category** (taken from the linked speech sound),
   or show **Modified only**. Select a row to edit its text below and press **Apply** (or Enter).
 - Each subtitle replaces the original *in place*, so it can be at most as long as the original (the counter
@@ -80,7 +89,7 @@ The **Subtitles** tab lists the subtitle of every speech line (11 languages; cho
 - About 8 % of the subtitles belong to lines the game never plays (placeholders); they have no linked sound.
 
 ## Menu text
-The **Menu text** tab lists every menu, HUD, bio, riddle and credits string of the chosen language (about
+The **Menu text** tab lists every menu, HUD, bio, riddle and credits string of the selected language (about
 7,000), grouped by **File** (e.g. `FRONTEND`, `GFxUI`, `Bios`). Search, edit, apply and revert work like
 subtitles; menu texts can be of any length but cannot contain line breaks (keep the game's own markers such
 as `\n` as they are).

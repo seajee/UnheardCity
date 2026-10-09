@@ -55,7 +55,7 @@ Speech_Bully_C_conv_01,0,"Мне плевать, чем ты занимался 
 Speech_Bully_C_conv_02,0,"Господи, пожалуйста! Не надо!",29,w,INT:51FFFB21:3
 Speech_Bully_C_conv_03,0,"Похоже, у нас тут плакса. В чем дело, плакса? Хочешь к мамочке? Я не против. Возьму и ее.",89,w,INT:51FFFB21:0
 Speech_Bully_C_conv_04,0,"Нет... Пожалуйста, не надо!",27,w,INT:51FFFB21:1
-Speech_Bully_C_conv_05,0,"О, тебе будет весело, придурок. Посмотрим, сколько ты из себя слез выдавишь.",76,w,
+Speech_Bully_C_conv_05,0,"О, тебе будет весело, придурок. Посмотрим, сколько ты из себя слез выдавишь.",76,w,BANK:2FE73572
 Speech_Bully_D_conv_01,0,"Сколько ты еще стерпишь, девчонка?",34,w,INT:1AB4A188:4
 Speech_Bully_D_conv_02,0,Пожалуйста.... помогите!,24,w,INT:1AB4A188:2
 Speech_Bully_D_conv_03,0,"Никто не поможет, девчонка. Делай, что я скажу, или придется тебя убить.",72,w,INT:1AB4A188:1
@@ -233,7 +233,7 @@ Speech_CHAR_BATMAN_No_entry_chimney_4,0,Зачем менять привычки
 Speech_CHAR_BATMAN_No_entry_chimney_5,0,"Что ж, тебе повезло. Единственный путь внутрь - через тепловые трубы к югу от здания.",85,w,INT:35DB4B71:1
 Speech_CHAR_BATMAN_No_entry_chimney_6,0,Я отмечу их на карте.,21,w,INT:35DB4B71:4
 Speech_CHAR_BATMAN_Platform_grenade_01,0,Я не могу взорвать еще одну гранату - этот лед может треснуть.,62,w,INT:90AE4DEF
-Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,"Заложник пострадает, если я это сделаю.",39,w,
+Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,"Заложник пострадает, если я это сделаю.",39,w,BANK:182D1BA4
 Speech_CHAR_BATMAN_Riddle_01,0,"Нужно разгадать загадку, чтобы уйти.",36,w,INT:C4D54B5F
 Speech_CHAR_BATMAN_Rubble_01,0,"Туннель обрушился из-за того, что печь стала нестабильна.",57,w,INT:C41B0D9F
 Speech_CHAR_BATMAN_Safe_later_01,0,"На это сейчас нет времени. Чтобы пробить лед, потребуется слишком много времени.",80,w,INT:56E62E79:0
@@ -509,10 +509,10 @@ Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_7_COLD_Cold_7,0,Опя
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_8_COLD_Cold_8,0,Почему нам не дали теплую одежду когда закидывали сюда?,55,w,INT:E3382B19
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_9_COLD_Cold_9,0,"Эй, Стрейндж! Прислал бы ты нам каких-нибудь шубок да пальтишек! Уже все задницы отморозили!",92,w,INT:E3382B18
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_COLD_Cold,0,"Черт, как холодно.",18,w,INT:0D89934C
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,"Говорят, Загадочник вернулся. Кажется, это правда.",50,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,Я такие видел еще в лечебнице. Загадочник оставлял их для Бэтмена.,66,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,"Что за странный тип этот Загадочник. Делать ему больше нечего, кроме как разбрасывать вопросительные знаки по всему Аркхэм Сити.",128,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,"Значит, Загадочник вернулся. Точно. Я видел знаки вопроса по всему Аркхэм Сити.",79,w,
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,"Говорят, Загадочник вернулся. Кажется, это правда.",50,w,BANK:25303577
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,Я такие видел еще в лечебнице. Загадочник оставлял их для Бэтмена.,66,w,BANK:17D7BFFE
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,"Что за странный тип этот Загадочник. Делать ему больше нечего, кроме как разбрасывать вопросительные знаки по всему Аркхэм Сити.",128,w,BANK:13B513D8
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,"Значит, Загадочник вернулся. Точно. Я видел знаки вопроса по всему Аркхэм Сити.",79,w,BANK:26F7424F
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_2_CH2_J_01_2,0,Джокер не болен. Пытается всех провести.,40,w,INT:86347376
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_3_CH2_J_01_3,0,"Пришло его время ""смеяться последним"".",38,w,INT:86347377
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_4_CH2_J_01_4,0,Джокер - король Аркхэм Сити. Надо лишь напомнить людям об этом и все.,69,w,INT:86347370
@@ -781,10 +781,10 @@ Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_7_COLD_Cold_7,0,Опя
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_8_COLD_Cold_8,0,"Ну почему они не могли выдать теплую одежду, когда засовывали нас сюда?",71,w,INT:0F8AA465
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_9_COLD_Cold_9,0,"Эй, Стрейндж! Может зашлешь нам шубы или пальтишки? Мы уже задницы себе отморозили!",83,w,INT:0F8AA464
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_COLD_Cold,0,"Черт, как холодно.",18,w,INT:CD2831B0
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,Кто оставляет повсюду зеленые знаки вопроса?,44,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,"Это Загадочник их тут оставил? Кажется, это его работа.",55,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,Почему Загадочник оставляет эти знаки по всему Аркхэм Сити?,59,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,"Интересно, сколько можно выручить за одну такую штуку.",54,w,
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,Кто оставляет повсюду зеленые знаки вопроса?,44,w,BANK:39F7F238
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,"Это Загадочник их тут оставил? Кажется, это его работа.",55,w,BANK:256119F8
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,Почему Загадочник оставляет эти знаки по всему Аркхэм Сити?,59,w,BANK:2E3B6B66
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,"Интересно, сколько можно выручить за одну такую штуку.",54,w,BANK:31D2DA3D
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_01_TEMP_01,0,"Говорят, тут Плющ видели. Она, конечно, клевая, но я лучше буду держаться подальше.",83,w,INT:9E0E58D3
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_02_TEMP_02,0,"Не хочу даже близко подходить к маньячным растениям. Плющ, может, и крутая телка, но совсем без головы.",103,w,INT:9E0E58D0
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_03_TEMP_03,0,"Говорят, Бэйн прячется где-то в Аркхэм Сити.",44,w,INT:9E0E58D1
@@ -1430,19 +1430,19 @@ Speech_CHAR_JL1_CH2_to_thugs_02,0,"Держи его, а я размахнусь
 Speech_CHAR_JL1_CH2_to_thugs_03,0,Прижми его к полу!,18,w,INT:D3D93DA6:4
 Speech_CHAR_JL1_CH2_to_thugs_04,0,Что ты делаешь? Держи его ровно!,32,w,INT:D3D93DA6:0
 Speech_CHAR_JL1_CH2_to_thugs_05,0,"Отвлекай его, а я займусь остальным!",36,w,INT:D3D93DA6:3
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,"Мочите его, товарищи!",21,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,Не дайте ему победить!,22,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,Жалкий Бэтмен нам не угроза.,28,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,Мочи его!,9,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,Оторви ему башку!,17,w,
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,"Мочите его, товарищи!",21,w,BANK:1C69EFFF
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,Не дайте ему победить!,22,w,BANK:07A388FA
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,Жалкий Бэтмен нам не угроза.,28,w,BANK:3FBD7B70
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,Мочи его!,9,w,BANK:194E1BD2
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,Оторви ему башку!,17,w,BANK:0BA18FF5
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_02,0,"Говорят, ты победил моего брата. Он был слабее меня!",52,w,INT:2375D8B5:0
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_03,0,Я срежу с тебя маску и подарю Пингвину!,39,w,INT:2375D8B5:1
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,Ломай ему ноги!,15,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,Выдави ему глаза!,17,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,Ломай кости!,12,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,Не подведите нас!,17,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,Пустите ему кровь!,18,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,Мочи мыша!,10,w,
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,Ломай ему ноги!,15,w,BANK:21FE8D7D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,Выдави ему глаза!,17,w,BANK:1D991221
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,Ломай кости!,12,w,BANK:0E260C9D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,Не подведите нас!,17,w,BANK:0DD61A80
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,Пустите ему кровь!,18,w,BANK:162B843D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,Мочи мыша!,10,w,BANK:05FD9E98
 Speech_CHAR_JL2_IDLES_01,0,У тебя только с виду много сил. На самом деле нет! Я убью тебя одной рукой!,75,w,INT:19629873:3
 Speech_CHAR_JL2_IDLES_06,0,Что ж ты никак не сдохнешь?,27,w,INT:19629873:0
 Speech_CHAR_JL2_IDLES_07,0,Я убью тебя!,12,w,INT:19629873:1
@@ -1458,9 +1458,9 @@ Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,0,"Все новобранцы подле
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,1,"Возможно, некоторым не понравится, когда огромный русский наемник полезет к ним во все дыры,",92,w,INT:1BAF8DCD:0
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,2,"но не бойтесь: пока что он еще никому ничего не разорвал до конца. Может, кому-то из вас даже понравится - прямо как мне!",121,w,INT:1BAF8DCD:0
 Speech_CHAR_JOKER_AnswerMachine_One_A_01,0,У вас один пропущенный звонок. Звонок получен три часа назад.,61,w,INT:C57972AB
-Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,"Добро пожаловать, заключенные. Вы только что сделали первый робкий шаг в лучший мир.",84,w,
-Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,1,"Мир веселья и безнаказанности, где отвечать за все придется лишь перед одним человеком - вашим покорным слугой!",111,w,
-Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"Что ты делаешь, Бэтс? Я думал, мы с тобой друзья, действуем заодно и все такое.",79,w,INT:20CDB23A:0
+Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,"Добро пожаловать, заключенные. Вы только что сделали первый робкий шаг в лучший мир.",84,w,BANK:3EF85836
+Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,1,"Мир веселья и безнаказанности, где отвечать за все придется лишь перед одним человеком - вашим покорным слугой!",111,w,BANK:3EF85836
+Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"Что ты делаешь, Бэтс? Я думал, мы с тобой друзья, действуем заодно и все такое.",79,w,BANK:0DA87E61
 Speech_CHAR_JOKER_CH5_working_with_freeze_02,0,"Я лежу при смерти, отчаянно цепляясь за жизнь, но прекрасно вижу, что ты меня предал и решил действовать заодно с морозильником!",128,w,INT:20CDB23A:2
 Speech_CHAR_JOKER_CH5_working_with_freeze_03,0,"Что ж, придется ответить тем же. Попробуй вернуться к подлому снеговику в полицейский участок так,",98,w,INT:20CDB23A:1
 Speech_CHAR_JOKER_CH5_working_with_freeze_03,1,чтобы мои ребята не снесли твою ушастую башку. На спор.,55,w,INT:20CDB23A:1
@@ -1478,13 +1478,13 @@ Speech_CHAR_JOKER_Come_to_theatre_08,0,"Чего же ты так долго, Б
 Speech_CHAR_JOKER_Come_to_theatre_08,1,"Конечно, она уже всех достала со своей мистической галиматьей о собственном величии. Вот что я тебе скажу: я согласен.",118,w,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Come_to_theatre_08,2,"Но с тебя причитается, понял?",29,w,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Leaving_to_Movie_01,0,До скорой встречи! ПОКА-А-А!,28,w,
-Speech_CHAR_JOKER_Prank_Killing_01,0,"Эй, Бэтс. Я тут подумал. Тебе наверняка тяжело пробиваться через Аркхэм Сити в нынешнем-то состоянии.",101,w,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_01,1,"Ведь мне не стоит напоминать, что ты умираешь, да? Решение очень простое. Перестань драться с этими дураками. Попробуй другую тактику.",134,w,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_01,2,Просто убей их.,15,w,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_02,0,"Эй, Бэтс. Только не молчи! Тебе совсем нечего стыдиться. Просто забей на свой принцип отказа от насилия.",104,w,INT:3F57927C:1
-Speech_CHAR_JOKER_Prank_Killing_02,1,"Согласись, убивать намного проще, чем стараться оставить их в живых.",68,w,INT:3F57927C:1
-Speech_CHAR_JOKER_Prank_Killing_03,0,"Убей же кого-нибудь! Убей, убей, убей, убей! Я все вижу в твоих глазах: ярость, отчаяние, подавленное сексуальное напряжение.",125,w,INT:3F57927C:0
-Speech_CHAR_JOKER_Prank_Killing_03,1,Или оно появляется только при виде меня?,40,w,INT:3F57927C:0
+Speech_CHAR_JOKER_Prank_Killing_01,0,"Эй, Бэтс. Я тут подумал. Тебе наверняка тяжело пробиваться через Аркхэм Сити в нынешнем-то состоянии.",101,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_01,1,"Ведь мне не стоит напоминать, что ты умираешь, да? Решение очень простое. Перестань драться с этими дураками. Попробуй другую тактику.",134,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_01,2,Просто убей их.,15,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_02,0,"Эй, Бэтс. Только не молчи! Тебе совсем нечего стыдиться. Просто забей на свой принцип отказа от насилия.",104,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_02,1,"Согласись, убивать намного проще, чем стараться оставить их в живых.",68,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_03,0,"Убей же кого-нибудь! Убей, убей, убей, убей! Я все вижу в твоих глазах: ярость, отчаяние, подавленное сексуальное напряжение.",125,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_03,1,Или оно появляется только при виде меня?,40,w,BANK:0DA87E61
 Speech_CHAR_RAS_Demon_trials_01,0,"Добро пожаловать, детектив. Я - великий Ра'с аль Гул. Тебя ждет первое испытание Демона.",88,w,INT:208541FB:3
 Speech_CHAR_RAS_Demon_trials_02,0,Испей из этой чаши. Все очень просто.,37,w,INT:208541FB:7
 Speech_CHAR_RAS_Demon_trials_03,0,"Хорошо. Почувствуй, как кровь Демона разбегается по жилам, восстанавливая здоровье и подчиняя волю.",99,w,INT:208541FB:2
@@ -1996,9 +1996,9 @@ Speech_CH_ZERO_PENG_TRASHTALK2_03,0,"Тебе не сбежать! И не сп�
 Speech_CH_ZERO_PENG_fightcomments_02,0,Не упустите его!,16,w,INT:862BABCE:1
 Speech_CH_ZERO_PENG_fightcomments_03,0,"Ты за это ответишь, Уэйн!",25,w,INT:862BABCE:0
 Speech_CH_ZERO_PENG_fightcomments_04,0,"Когда они с тобой закончат, я лично сломаю каждую кость у тебя в руках!",71,w,INT:862BABCE:2
-Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,"Врежьте ему! Черт, он мне руку сломал!",38,w,
+Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,"Врежьте ему! Черт, он мне руку сломал!",38,w,BANK:235C3AB2
 Speech_CINEMATIC_CH1_CATWOMAN_SAVED_01,0,Возражение!,11,w,INT:7572263F:12
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,"Давайте, ребята. Испытание начинается!",38,w,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,"Давайте, ребята. Испытание начинается!",38,w,BANK:25F1B5ED
 Speech_CINEMATIC_CH4_MEET_TALIA_24,0,Тогда приступим к испытанию.,28,w,INT:B8C699A7:0
 Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_08,0,Освободить ринг!,16,w,INT:7B4F0FA6:0
 Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_33,0,"Не грузись, Бэтс. Последний акт только начинается, а ведь он просто фееричен!",77,w,
@@ -2025,73 +2025,73 @@ Speech_CINEMATIC_SPECIAL_NEW_INTRO_28,0,Цель захвачена.,15,w,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_29,0,"Будь моя воля, вы бы давно уже были мертвы. Но сейчас вы нужны ему живым.",73,w,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_30,0,"Должен вас поблагодарить. Поймать Брюса Уэйна намного проще, чем Бэтмена. Теперь, получив вас, я могу запускать Протокол 10.",124,w,INT:A7DCFDF1:8
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_31,0,"Он будет моим наследием, памятником твоей неудаче. Если же ты попробуешь помешать мне, я сделаю так, что все узнают твой секрет.",128,w,INT:A7DCFDF1:23
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,Бэтмен! Он здесь!,17,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,Глядите в оба! Это Бэтмен!,26,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,Берегись! Это Бэтмен!,21,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,Берегись! Бэтмен здесь!,23,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,Это Женщина-Кошка!,18,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,Кто впустил сюда Женщину-Кошку?,31,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,Это Кошка!,10,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,Какого черта она тут делает?!,29,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,Это чертов Бэтс!,16,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,Бэтмен здесь!,13,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,Бэтмен! Это Бэтмен!,19,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,Женщина-Кошка! Она тут!,23,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,Что здесь делает Женщина-Кошка?!,32,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,Женщина-Кошка!,14,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,Что она здесь делает?!,22,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,Это Бэтмен!,11,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,Что Бэтмен здесь делает?,24,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,Это Бэтмен!,11,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,Это Женщина-Кошка!,18,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,Берегись! Это Кошка!,20,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,Женщина-Кошка здесь!,20,w,
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,Бэтмен! Он здесь!,17,w,BANK:180A0B2F
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,Глядите в оба! Это Бэтмен!,26,w,BANK:2A48CADB
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,Берегись! Это Бэтмен!,21,w,BANK:1341040C
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,Берегись! Бэтмен здесь!,23,w,BANK:1E93E5E9
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,Это Женщина-Кошка!,18,w,BANK:0773F93B
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,Кто впустил сюда Женщину-Кошку?,31,w,BANK:0F9ED982
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,Это Кошка!,10,w,BANK:32C19BD6
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,Какого черта она тут делает?!,29,w,BANK:0AF108CA
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,Это чертов Бэтс!,16,w,BANK:2DC2D5E8
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,Бэтмен здесь!,13,w,BANK:2132CEE2
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,Бэтмен! Это Бэтмен!,19,w,BANK:0276AFF2
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,Женщина-Кошка! Она тут!,23,w,BANK:19EB9108
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,Что здесь делает Женщина-Кошка?!,32,w,BANK:3E549259
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,Женщина-Кошка!,14,w,BANK:112CC18B
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,Что она здесь делает?!,22,w,BANK:1932B3C5
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,Это Бэтмен!,11,w,BANK:35611822
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,Что Бэтмен здесь делает?,24,w,BANK:2B0F03A2
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,Это Бэтмен!,11,w,BANK:2D672B34
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,Это Женщина-Кошка!,18,w,BANK:02ED1282
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,Берегись! Это Кошка!,20,w,BANK:259F9915
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,Женщина-Кошка здесь!,20,w,BANK:173835D9
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_01,0,Чертов ствол опять заклинило.,29,w,INT:A2BDE925:3
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_02,0,Да что с этой дурацкой пушкой?,30,w,INT:A2BDE925:15
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,Это Бэтмен!,11,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,Что Бэтмен здесь делает?,24,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,Это Бэтмен!,11,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,Это Женщина-Кошка!,18,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,Берегись! Это Кошка!,20,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,Женщина-Кошка здесь!,20,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,Бэтмен! Он здесь!,17,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,Глядите в оба! Это Бэтмен!,26,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,Берегись! Это Бэтмен!,21,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,Берегись! Бэтмен здесь!,23,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,Это Женщина-Кошка!,18,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,Кто впустил сюда Женщину-Кошку?,31,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,Это Кошка!,10,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,Какого черта она тут делает?!,29,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,Это чертов Бэтс!,16,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,Бэтмен здесь!,13,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,Бэтмен! Это Бэтмен!,19,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,Женщина-Кошка! Она тут!,23,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,Что здесь делает Женщина-Кошка?!,32,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,Женщина-Кошка!,14,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,Что она здесь делает?!,22,w,
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,Это Бэтмен!,11,w,BANK:16AF4C04
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,Что Бэтмен здесь делает?,24,w,BANK:08C5C5E3
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,Это Бэтмен!,11,w,BANK:056DAEE6
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,Это Женщина-Кошка!,18,w,BANK:15676A46
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,Берегись! Это Кошка!,20,w,BANK:1F2E70F7
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,Женщина-Кошка здесь!,20,w,BANK:0B681136
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,Бэтмен! Он здесь!,17,w,BANK:3F5F75CD
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,Глядите в оба! Это Бэтмен!,26,w,BANK:027D36CC
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,Берегись! Это Бэтмен!,21,w,BANK:3CD17C2E
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,Берегись! Бэтмен здесь!,23,w,BANK:1CFEA072
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,Это Женщина-Кошка!,18,w,BANK:3BF0F466
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,Кто впустил сюда Женщину-Кошку?,31,w,BANK:16CE69BD
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,Это Кошка!,10,w,BANK:234B4605
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,Какого черта она тут делает?!,29,w,BANK:37A1F631
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,Это чертов Бэтс!,16,w,BANK:16E7C62C
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,Бэтмен здесь!,13,w,BANK:0DFD08F5
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,Бэтмен! Это Бэтмен!,19,w,BANK:2601478F
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,Женщина-Кошка! Она тут!,23,w,BANK:0B6B01FC
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,Что здесь делает Женщина-Кошка?!,32,w,BANK:3ACE1462
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,Женщина-Кошка!,14,w,BANK:1B7935BE
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,Что она здесь делает?!,22,w,BANK:1521BC19
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_01,0,Чертов ствол. Да что опять такое?,33,w,INT:8F64CA6A:4
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_02,0,Да что с этой дурацкой пушкой?,30,w,INT:8F64CA6A:14
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,Это чертов Бэтс!,16,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,Здесь Бэтс!,11,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,Бэтмен! Это Бэтмен!,19,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,Женщина-Кошка! Она тут!,23,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,Что здесь делает Женщина-Кошка?!,32,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,Женщина-Кошка!,14,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,Что она здесь делает?!,22,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,Это Бэтмен!,11,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,Что здесь делает Бэтмен!,24,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,Это Бэтмен!,11,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,Это Женщина-Кошка!,18,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,Берегись! Это Кошка!,20,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,Женщина-Кошка здесь!,20,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,Бэтмен! Он здесь!,17,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,Глядите в оба! Это Бэтмен!,26,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,Берегись! Это Бэтмен!,21,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,Берегись! Бэтмен здесь!,23,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,Это Женщина-Кошка!,18,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,Кто впустил сюда Женщину-Кошку?,31,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,Это Кошка!,10,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,Какого черта она тут делает?!,29,w,
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,Это чертов Бэтс!,16,w,BANK:36471E1A
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,Здесь Бэтс!,11,w,BANK:12462D19
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,Бэтмен! Это Бэтмен!,19,w,BANK:019D1619
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,Женщина-Кошка! Она тут!,23,w,BANK:1868B0E0
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,Что здесь делает Женщина-Кошка?!,32,w,BANK:270BD2DD
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,Женщина-Кошка!,14,w,BANK:3D53D1F8
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,Что она здесь делает?!,22,w,BANK:328CD9C8
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,Это Бэтмен!,11,w,BANK:0AFEEB8F
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,Что здесь делает Бэтмен!,24,w,BANK:001756C5
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,Это Бэтмен!,11,w,BANK:2773956E
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,Это Женщина-Кошка!,18,w,BANK:2A97A96A
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,Берегись! Это Кошка!,20,w,BANK:197BF42B
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,Женщина-Кошка здесь!,20,w,BANK:3AD0A8C7
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,Бэтмен! Он здесь!,17,w,BANK:11CFFA79
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,Глядите в оба! Это Бэтмен!,26,w,BANK:0DC8D6FC
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,Берегись! Это Бэтмен!,21,w,BANK:1E0C4633
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,Берегись! Бэтмен здесь!,23,w,BANK:28E075FF
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,Это Женщина-Кошка!,18,w,BANK:267C80B4
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,Кто впустил сюда Женщину-Кошку?,31,w,BANK:006232BA
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,Это Кошка!,10,w,BANK:08039256
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,Какого черта она тут делает?!,29,w,BANK:37CB6A06
 Speech_COMBAT_BARKS_BANE_Hit_batman_01,0,"С дороги, Бэтмен!",17,w,INT:0F47E78D:0
 Speech_COMBAT_BARKS_BANE_Hit_batman_02,0,Это я приберегал для тех глупцов.,33,w,INT:0F47E78D:2
 Speech_COMBAT_BARKS_BANE_Hit_batman_03,0,"Извини, Бэтмен.",15,w,INT:0F47E78D:1
@@ -2219,12 +2219,12 @@ Speech_COURT_B1_Ch1_TwoFace_Order_01_7,0,Давай! Чем вы там зани
 Speech_COURT_B1_Ch1_TwoFace_Order_01_8,0,Убейте его!,11,w,INT:7596C3EB:6
 Speech_COURT_B1_Ch1_TwoFace_Order_01_9,0,Он не должен уйти! Остановите его!,34,w,INT:7596C3EB:10
 Speech_COURT_B1_Ch2_Batman_spotted_01,0,"Прибыл наш друг, Бэтмен. Схватите его и разрежьте пополам!",58,w,INT:EC7C04E1
-Speech_COURT_B1_RiddlerHostage_01,0,"Женщине-Кошке повезло, но Двуликий отомстит.",44,w,
-Speech_COURT_B1_RiddlerHostage_02,0,"Двуликий залег на дно. Как Джокер копыта откинет, так и вылезет.",64,w,
-Speech_COURT_B1_RiddlerHostage_03,0,Кто управляет этим бардаком? Нужно срочно вернуть босса.,56,w,
-Speech_COURT_B1_RiddlerHostage_04,0,Двуликий приберет город к рукам.,32,w,
-Speech_COURT_B1_RiddlerHostage_05,0,Джокер в прошлом. Двуликий сотрет его нахальную усмешку с лица города.,70,w,
-Speech_COURT_B1_RiddlerHostage_06,0,"Это место катится в ад. Где же Двуликий, когда он так нужен?",60,w,
+Speech_COURT_B1_RiddlerHostage_01,0,"Женщине-Кошке повезло, но Двуликий отомстит.",44,w,BANK:19D3B908
+Speech_COURT_B1_RiddlerHostage_02,0,"Двуликий залег на дно. Как Джокер копыта откинет, так и вылезет.",64,w,BANK:19270145
+Speech_COURT_B1_RiddlerHostage_03,0,Кто управляет этим бардаком? Нужно срочно вернуть босса.,56,w,BANK:018CE086
+Speech_COURT_B1_RiddlerHostage_04,0,Двуликий приберет город к рукам.,32,w,BANK:2B89A830
+Speech_COURT_B1_RiddlerHostage_05,0,Джокер в прошлом. Двуликий сотрет его нахальную усмешку с лица города.,70,w,BANK:16D55BFB
+Speech_COURT_B1_RiddlerHostage_06,0,"Это место катится в ад. Где же Двуликий, когда он так нужен?",60,w,BANK:1E9452E7
 Speech_COURT_B1_Riddler_inform_thugs_01,0,Я все никак не пойму. Зачем этот чувак здесь?,45,w,INT:C99A2A9A:3
 Speech_COURT_B1_Riddler_inform_thugs_02,0,"Я же говорил - Двуликий хочет, чтобы мы за ним приглядывали. Чтобы он Бэтмену не достался.",90,w,INT:C99A2A9A:1
 Speech_COURT_B1_Riddler_inform_thugs_03,0,Ты говорил с Двуликим? Где он?,30,w,INT:C99A2A9A:4
@@ -2356,8 +2356,8 @@ Speech_DLC_DLCComb_2_INTRO_cast_Robin_03,0,"Робин? А Бэтмен знае
 Speech_DLC_DLCComb_2_INTRO_pre_cast_01,0,"Давайте посмотрим, кто нас будет развлекать этим вечером.",57,w,INT:6BFBBB2B:2
 Speech_DLC_DLCComb_2_INTRO_pre_cast_02,0,Кто сегодня будет драться?,26,w,INT:6BFBBB2B:8
 Speech_DLC_DLCComb_2_INTRO_pre_cast_03,0,"Посмотрим, кто сегодня отправится домой в инвалидном кресле?",60,w,INT:6BFBBB2B:5
-Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,"Кажется, я двигаюсь к самой холодной точке.",43,w,
-Speech_FORENSICS_Cold_Correct__2,0,Лаборатория Фриза в той стороне.,32,w,
+Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,"Кажется, я двигаюсь к самой холодной точке.",43,w,BANK:07520AF7
+Speech_FORENSICS_Cold_Correct__2,0,Лаборатория Фриза в той стороне.,32,w,BANK:08C5E154
 Speech_FORENSICS_Cold_Done,0,"Бывшее здание полиции Готэма? Видимо, Фриз использует лаборатории криминалистов. Мне нужно туда попасть.",104,w,INT:E662EA8D:0
 Speech_GAME_OVER_Black_Mask_ALL_01,0,"Что? Думал, сумеешь одолеть меня? Меня?!",40,w,
 Speech_GAME_OVER_Black_Mask_ALL_02,0,"Никто выживет, бросив вызов Черной Маске.",41,w,
@@ -2388,7 +2388,7 @@ Speech_GAME_OVER_Joker_DEAD_12,0,"Умирай спокойно, Бэтс. Я с
 Speech_GAME_OVER_MadHatter_BATMAN_03,0,"Когда проснешься, будешь моим.",30,w,
 Speech_GAME_OVER_MadHatter_BATMAN_04,0,"Ты опоздал, Бэтмен. Опоздал, опоздал, опоздал.",46,w,
 Speech_GAME_OVER_Mr_Freeze_Dead,0,"Смерть беспощадна, Бэтмен.",26,w,
-Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,Я заморожу твою кровь!,22,w,
+Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,Я заморожу твою кровь!,22,w,BANK:1AC4F6B4
 Speech_GAME_OVER_Penguin_Dead,0,"Что, отдохнуть прилег, да? Наслаждайся - ведь это последний раз.",64,w,
 Speech_GAME_OVER_Penguin_Dead_2,0,"Кто-нибудь, срежьте маску с его рожи. И не церемоньтесь!",56,w,
 Speech_GAME_OVER_Penguin_Dead_3,0,"Кому нужен костюм Бэтмена - слегка поношенный? Кровь отстирается, обещаю!",73,w,
@@ -2569,7 +2569,7 @@ Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_03,0,"Мы на�
 Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_03,1,"Мы окопались в Айсберг Лаунж. Заглядывай, мы тебе все покажем.",62,w,INT:4E277933:0
 Speech_MAP_Challenge_Map_AUGMENTED_Challenge_Map_01,0,Тренировка дополненной реальности активна,41,w,INT:5D6AD495
 Speech_MAP_Challenge_Reward_Map_AUGMENTED_Challenge_Reward_Map_01,0,"Усилитель крюка доставлен, его можно подобрать",46,w,INT:B7F9857B
-Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,"Единственный способ найти Дэдшота - проверить каждую из точек, указанных в его личном деле.",91,w,
+Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,"Единственный способ найти Дэдшота - проверить каждую из точек, указанных в его личном деле.",91,w,BANK:2FD9AB10
 Speech_MAP_Final_map_SIDE_AZRAEL_Final_map_01,0,"Четыре символа образуют главную печать, которую вполне можно наложить на карту Аркхэм Сити.",91,w,INT:9BC151A6
 Speech_MAP_Find_marker_SIDE_AZRAEL_Find_marker_01,0,Символы отмечают точку на карте Аркхэм Сити.,44,w,INT:5251D013
 Speech_MAP_Freeze_Nora_Map_SIDE_NORA_Freeze_Nora_Map_01,0,"Я проследил за Норой до этого района. Бэтмен, прошу, найди ее.",62,w,INT:7DB470F8
@@ -2740,8 +2740,8 @@ Speech_MUSEUM_B2_CH3_Host1_Help_01_2,0,Пожалуйста... помогите.
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_A1,0,"Бэтмен, где ты был? Ты нашел всех моих людей?",45,w,INT:2E788E7A:2
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_C3,0,"Что там в том зале? Говорят, что оттуда Пингвин руководит своими операциям.",75,w,INT:2E788E7A:1
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Saw_rescue,0,"Я видел, как ты освободил остальных изо льда. Отличная работа.",62,w,INT:2E788E7A:0
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,"С-спасибо, Бэтмен. А... а другие ж-живы?",40,w,
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,П-п-пингвин... очень... опасен. Будь... ос-осторожен.,53,w,
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,"С-спасибо, Бэтмен. А... а другие ж-живы?",40,w,BANK:289F462D
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,П-п-пингвин... очень... опасен. Будь... ос-осторожен.,53,w,BANK:1918669C
 Speech_MUSEUM_B2_CH3_Host2_Help_01,0,Сюда... скорее!,15,w,INT:BCDB60B9:0
 Speech_MUSEUM_B2_CH3_Host2_Help_01_2,0,Я... я... я здесь! Сюда!,24,w,INT:BCDB60B9:1
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_A1,0,"Я видел тебя там, Бэтмен. Наверняка теперь все приспешники Кобблпота лежат без сознания.",88,w,INT:2FFC36A3:1
@@ -2749,8 +2749,8 @@ Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_C3,0,"Один из бандито
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_ICEBERG,0,"Пингвин отвел всех нас в Айсберг Лаунж чтобы попытаться вытащить из нас информацию. Если кого и не хватает, то наверняка они там.",129,w,INT:2FFC36A3:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_01,0,Так... холодно. Откуда у П-п-п-ингвина такое оружие?,52,w,INT:ADD4BD05:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_02,0,Украл у Мистера Фриза. Я его верну.,35,w,INT:ADD4BD05:1
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,"С-спасибо, Бэтмен.",18,w,
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,У... удалось тебе найти остальных?,34,w,
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,"С-спасибо, Бэтмен.",18,w,BANK:0643FC58
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,У... удалось тебе найти остальных?,34,w,BANK:11C79BB7
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_01,0,Подождите здесь.,16,w,INT:FF9F62E9:3
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_02,0,"Так т-точно, сэр.",17,w,INT:FF9F62E9:1
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_03,0,Т-там еще... н-наши.,20,w,INT:FF9F62E9:0
@@ -2761,8 +2761,8 @@ Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_A1,0,"Ты вытащил нас �
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_C3,0,"Кобблпот собирается воевать с Джокером. Он и раньше творил, что хотел, но теперь грядет серьезная бойня.",104,w,INT:0C5FC3DC:0
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_ICEBERG,0,"Люди Пингвина оттащили меня в Айсберг Лаунж, который вон там. Потом он допрашивал меня.",87,w,INT:0C5FC3DC:2
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_ICEBERG,1,"Я старался молчать, но он все же... все же сумел заставить меня говорить.",73,w,INT:0C5FC3DC:2
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,Нас было больше. Остальные живы?,32,w,
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,Ты уже нашел остальных? Их отвели куда-то в соседнее помещение.,63,w,
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,Нас было больше. Остальные живы?,32,w,BANK:1B63327C
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,Ты уже нашел остальных? Их отвели куда-то в соседнее помещение.,63,w,BANK:31A48C0B
 Speech_MUSEUM_B2_CH3_Penguin_Shark_01,0,"Прости, Бэтмен. Кажется, я забыл рассказать о моем маленьком друге.",67,w,INT:242E6407:2
 Speech_MUSEUM_B2_CH3_Penguin_Shark_02,0,"Это Малыш. Кто бы мог подумать, что большая рыбина окажется такой полезной? Уж точно не я!",90,w,INT:242E6407:1
 Speech_MUSEUM_B2_CH3_Penguin_Shark_03,0,Он у меня как мусоровоз. Что ни брось внутрь - исчезает навсегда. И никаких проблем.,84,w,INT:242E6407:0
@@ -3070,505 +3070,505 @@ Speech_OUTCAST_2_Run_BM_Run_4,0,"Бегите, бегите! Бэтмен наш
 Speech_OUTCAST_2_See_BM_See,0,Это Бэтмен!,11,w,INT:06810A3C:1
 Speech_OUTCAST_2_See_BM_See_2,0,Это он!,7,w,INT:06810A3C:0
 Speech_OUTCAST_2_See_BM_See_3,0,Берегитесь!,11,w,INT:06810A3C:2
-Speech_PDLC_ADDITIONAL_01,0,"Что? Думал, будет так просто? Подумай еще раз, неудачник! Ты ведь не этого ждал?!",81,w,
-Speech_PDLC_ADDITIONAL_03,0,"Уничтожьте его, мои роботы.",27,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,Нужно отключить бомбу перед уходом.,35,w,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,"Код у него. Нельзя его вырубать, пока он мне его не выдаст.",59,w,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,"У этого бандита код. Придется оставить его в живых, пока он не скажет мне того, что я хочу знать.",97,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,Робин справится с полицией. Мне надо заняться бомбами.,54,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,"Нужно спасти полицейского. Его убьют, если я уйду.",50,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,"Нельзя уходить, пока я не спас полицейских.",43,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,"Я пришел сюда в поисках пропавших полицейских. Нельзя уходить, пока они в опасности.",84,w,
+Speech_PDLC_ADDITIONAL_01,0,"Что? Думал, будет так просто? Подумай еще раз, неудачник! Ты ведь не этого ждал?!",81,w,BANK:3190EBED
+Speech_PDLC_ADDITIONAL_03,0,"Уничтожьте его, мои роботы.",27,w,BANK:1190C311
+Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,Нужно отключить бомбу перед уходом.,35,w,BANK:13AB3015
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,"Код у него. Нельзя его вырубать, пока он мне его не выдаст.",59,w,BANK:3018B3E2
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,"У этого бандита код. Придется оставить его в живых, пока он не скажет мне того, что я хочу знать.",97,w,BANK:3D69CEC5
+Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,Робин справится с полицией. Мне надо заняться бомбами.,54,w,BANK:36326B94
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,"Нужно спасти полицейского. Его убьют, если я уйду.",50,w,BANK:2F8CC5F0
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,"Нельзя уходить, пока я не спас полицейских.",43,w,BANK:330C7EB3
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,"Я пришел сюда в поисках пропавших полицейских. Нельзя уходить, пока они в опасности.",84,w,BANK:015E03FC
 Speech_PDLC_CINEMATIC_INTRO_09,0,Ты бросил меня на смерть. Ты бросил меня на смерть.  Ты бросил--,64,w,
-Speech_PDLC_DEATH_01,0,"О, нет. Вы все умерли. Кто теперь спасет Бэтмена?",49,w,
-Speech_PDLC_DEATH_02,0,"Не повезло, Тупица.",19,w,
-Speech_PDLC_DEATH_03,0,Ты заплатишь за смерть мистера Джокера.,39,w,
-Speech_PDLC_DEATH_04,0,"Хорошо. Надеюсь, тебе больно.",29,w,
-Speech_PDLC_HARLEY_HEADS_01,0,Оставь меня в покое! Слышишь? Оставь меня!,42,w,
-Speech_PDLC_HARLEY_HEADS_02,0,"Что? Я же велела вам не лезть ко мне. Врач велел мне побыть одной. Он сказал, что это поможет мне забыть...",107,w,
-Speech_PDLC_HARLEY_HEADS_02,1,мистера... Джокера,18,w,
-Speech_PDLC_HARLEY_HEADS_03,0,"Вы что, просто тупые? Я же велела не беспокоить.",48,w,
-Speech_PDLC_HARLEY_HEADS_04,0,"Эй, тугодум! Да, ты! Оставь меня в покое. Я работаю над планом.",63,w,
-Speech_PDLC_HARLEY_HEADS_04,1,"Он должен быть лучше всех на свете, а мне этого не добиться, если меня будут отвлекать.",87,w,
-Speech_PDLC_HARLEY_HEADS_05,0,"Надеюсь, тебе понравилось жать на кнопку, тугодум. Теперь ты в моем списке.",75,w,
-Speech_PDLC_HARLEY_HEADS_05,1,"Это длинный список тех, кто рассердил меня и мистера Джокера. А... А теперь его нет... И вы за это заплатите!",109,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_01,0,"Похоже, ты собой доволен, Мышонок.",34,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_02,0,А вот не надо! Это еще не конец. Тебе меня не остановить! Я не позволю.,71,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_03,0,У меня для тебя сюрприз. Мой Джокер гордился бы мной. Я сейчас здесь с ним. Хватит силенок нас найти?,101,w,
-Speech_PDLC_INTERROGATION_Harley01_01,0,Код! Быстро.,12,w,
-Speech_PDLC_INTERROGATION_Harley01_02,0,"Пожалуйста, не бейте. Вот он.",29,w,
-Speech_PDLC_INTERROGATION_Harley01_03,0,Спокойной ночи.,15,w,
-Speech_PDLC_INTERROGATION_Harley02_01,0,Код. Дай его мне или больно будет.,34,w,
-Speech_PDLC_INTERROGATION_Harley02_02,0,"Вот он. Пожалуйста, не надо неприятностей.",42,w,
-Speech_PDLC_INTERROGATION_Harley02_03,0,Поздно.,7,w,
-Speech_PDLC_INTERROGATION_Harley03_01,0,Дай - мне - код.,16,w,
-Speech_PDLC_INTERROGATION_Harley03_02,0,"Конечно, не проблема. Видишь, я сделал, как ты хотел.",53,w,
-Speech_PDLC_INTERROGATION_Harley_Security_01,0,"Скажи, как попасть за ту дверь и не трать мое время на ложь. Я ведь узнаю.",74,w,
-Speech_PDLC_INTERROGATION_Harley_Security_02,0,"О, Боже. Харли дала кодовые карты тем, кому доверяет.",53,w,
-Speech_PDLC_INTERROGATION_Harley_Security_02,1,"Чтобы попасть внутрь надо 3 кода. Пожалуйста, я скажу, где они, только не бейте!",80,w,
-Speech_PDLC_INTERROGATION_Harley_Security_03,0,Постараюсь.,11,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,Что же мне с тобой делать?,26,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,"Что бы сделал мистер Джокер? Порезал бы на кусочки и отправил бы в приют, запеченным в пирог? Смешно?",101,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,1,"Что скажешь, свинтус?",21,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,Пошла ты!,9,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,Вряд ли стоит со мной так разговаривать.,40,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,1,"У меня так называемый посттравматический стресс, вызванный смертью любимого.",76,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,2,"Врач говорит, это может вызвать неконтролируемый приступ вины или беспричинной и произвольной жестокости. Ему же хуже.",118,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,Сумасшедшая! Твой парень получил по заслугам.,45,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,"Что? Ты пытаешься меня разозлить? Да я тебя убью за это. Я вырежу тебе язык за моего Джокера. Ах, мистер Джокер.",112,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,1,Почему ты меня покинул? Почему? Что я такого сделала?,53,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,Пожалуйста. Вы все погибните при полицейском штурме.,52,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,Правда? Вот - уж - вряд - ли.,29,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,Сумасшедшая!,12,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,Нет. У меня траур. Ты бы запомнил.,34,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,"Заткнитесь, идиоты, я пытаюсь думать!",37,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,Больно?,7,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,"Закрой пасть. Тебе повезло, что ты мне еще понадобишься.",56,w,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,Это еще что за лох?,19,w,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,Это Робин. Убить его!,21,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,"Добрый вечер, Готэм. Это Вики Вэйл с репортажем из Аркхэм Сити.",63,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,Противостояние Харли Куинн с полицией длится второй день.,57,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,1,Я попросила комиссара Гордона прокомментировать заявления о пропаже самого Бэтмена.,83,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,"Ситуация напряженная. Как видите, полиция делает все возможное для охраны зоны.",79,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,"Комиссар, вы можете прокомментировать заявления о том, что Бэтмен в Аркхэм Сити?",80,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,"Насколько мне известно, мисс Вэйл, Бэтмен в мою юрисдикцию не входит.",69,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,"Правда? Хотите сказать, что не давали неофициальных санкций на его действия? А что с телом Джокера?",99,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,1,"Вы можете сказать, где оно?",27,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,Разговор окончен. Уберите репортеров с глаз моих долой.,55,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,"Ходят слухи, что это некий ответный удар после смерти Джокера две недели назад. Аркхэм Сити снова в осадном положении.",118,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,"Если Бэтмен все же там, надеюсь, он в безопасности.",51,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,1,"По собственному опыту знаю, Аркхэм Сити - не то место, где хочется оказаться заточенным. Это Вики Вэйл. Следим дальше.",118,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,"Барб, я нашел пропавших полицейских. Они у Куинн.",49,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,Никаких следов Брюса?,21,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,"Никак нет. Я продолжу поиски. Харли говорит полицейским, что у нее есть на них планы. Пока они целы.",100,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,Будь осторожен.,15,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,"Это хорошо кончится, обещаю.",28,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,"Думаешь? Он сам не свой с тех пор... Он даже не говорит ни о Талии, но о Джокере.",81,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,"Мы ему поможем, когда найдем. Больше мы ничего не можем сделать.",64,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,На помощь!,10,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,"Сюда, идиоты!",13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,Снимите с меня этого идиота!,28,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,"Слушайте сюда, тугодумы!",24,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,"Я хочу, чтобы комната охранялась. То есть, мне надо, чтобы она охранялась. И мне все равно, как вы этого добьетесь.",115,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,1,"Мистеру Джокеру бы не понравилось, если б вы меня подвели.",58,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,"Он бы очень расстроился. Наверно, он бы вас всех поубивал.",58,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,1,"Или ноги переломал, или глаза заклеил, или взрывчаткой бы накормил. Кого я обманываю?",85,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,2,"Он бы поступил гораздо лучше. Он ведь был Джокером. Он всегда знал, что делать. А я здесь одна. С вами, идиотами.",113,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,3,"Так что, не подведите меня!",27,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,"Отпусти меня, Тупица!",21,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,Голова кружится!,16,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,"Найдите его, найдите его, найдите его!",38,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,Продолжайте поиски. Он здесь.,29,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,"Если вы меня подведете, я очень расстроюсь.",43,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,Не дайте ему уйти. Найдите его!,31,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,Это дружок Бэтса. Убейте его!,29,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,"Эй, Робин! Ищешь мистера Мышонка? Что ж, ты опоздал!",52,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,Мы делаем это ради мистера Джокера. Не подведите его.,53,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,"Если кто-то придет на мою секретную базу, убейте их.",52,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,"Не волнуйтесь, это входит в мой план.",37,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,"Не расслабляйтесь, мальчики. Увидите странное поведение - сносите бошки. Ясно?",78,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,Это напоминает мне о лечебнице Аркхэм. Мы были там... вместе... с мистером Джокером.,84,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,"Сюда, мальчики. Эти неудачники меня подвели!",44,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,На помощь! НЕМЕДЛЕННО!,22,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,"Доставьте мне новых идиотов, эти слишком сонные!",48,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,Робин! Это Робин!,17,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,"Там Робин! Там, там, там!",25,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,Что вы делаете? Он здесь.,25,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,"Смотрите, он там!",17,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,"Стоять, Ошибка природы! Я должна тебя убить!",44,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,Куда это ты собрался?,21,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,"Спасибо. Бэтмен пытался меня спасти, но его поймали. Я не знаю, где он.",71,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,"Она сошла с ума. Вы бы слышали, что она говорила.",49,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,"Надеюсь, вы им как следует наподдали.",37,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,"Я слышал, как Куинн говорила о смерти Бэтмена. Это ведь неправда?",65,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,"Спасибо. Значит, вы - Робин. Думал, вы ниже.",44,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,"Бэтмена нашли? Надеюсь, он цел.",31,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,Все еще никаких новостей из Аркхэм Сити.,40,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,1,"Поступили обрывочные сведения, что Робина видели входящим туда несколько часов назад.",85,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,2,"Сейчас мы этого не можем подтвердить, но если это так, то что это значит для Бэтмена?",85,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,"Значит ли это, что он в беде в Аркхэм Сити? Или Робин действует в одиночку?",75,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,"Возможно, вы помните, он присутствовал в Больнице Готэма и других городских",75,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,1,"больницах в тот последний роковой день, когда на экраны вышла правда о плане Хьюго Стрейнджа, в данном случае,",110,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,2,прямо на глазах репортера.,26,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,"Как нам теперь известно, зараженная кровь Джокера поступила в больницы и была перелита пациентам, таким образом,",112,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,1,заразив их.,11,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,"Насколько нам известно, Бэтмен принес лекарство, и похоже, все жертвы плана Джокера выздоравливают.",99,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,"Когда я встретила Бэтмена в Аркхэм Сити, было видно, что он тоже страдает. Его Джокер заразил? Выздоровел ли он?",112,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,1,"Тогда он отказался отвечать на мои вопросы, но если я снова его увижу, то непременно это выясню.",96,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,Вы слушаете шоу Вики Вэйл. Продолжение последует по мере разворачивания событий в Аркхэм Сити.,94,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,Давай! Подними!,15,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,"Ни за что. Эта штука опасна. Ты видел, что она делает.",54,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,Это просто пояс.,16,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,"Нет, это пояс Бэтмена.",22,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,"И что? Все равно, это просто пояс. Что? Ты боишься удара током?",63,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,Не надо. Он над тобой прикалывается.,36,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,Это не так.,11,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,Я так и знал!,13,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,"Последний, кто пытался поднять этот пояс, пропустил через себя 50 000 вольт.",76,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,Пошел ты! Сам поднимай!,23,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,Ни за что. Это опасно.,22,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,"Можно считать, Бэтмен уже мертв.",32,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,"Когда он умрет, надеюсь, Харли расслабится.",43,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,Харли все хуже и хуже.,22,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,"Как думаешь, сколько он стоит?",30,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,"Когда Бэтмен умрет, я заберу его себе. Безумный Шляпник или продавец игрушек дадут за него хорошую цену.",104,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,"Просто не верится, что Бэтмен позволил нам снять с него пояс.",61,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,А что он здесь делает?,22,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,"Мы сняли его с Бэтса, когда его поймали.",40,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,Где-то должен быть подвох.,26,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,"Надо отдать ему должное, Бэтмен - умный тип. Всегда какой-нибудь трюк припрятан.",80,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,Больше нет. Он попался Куинн и теперь умрет. Все просто. Ему конец. Джокер умер. Бэтмен скоро умрет. Это новый мир.,115,w,
-Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,"Я здесь связан, Бэтмен.",23,w,
-Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,"Пожалуйста, вытащи меня отсюда.",31,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,"Не реви, свинья. Ты ведь еще жив.",33,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,"Не пойми меня неправильно, я не могу гарантировать, что ты останешься жив. Посмотри вокруг.",91,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,1,"Если тебя убью не я, то один из моих друзей. Ну же, посмотри. Видишь снайперские винтовки? Какая мерзость.",106,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,"Слышал, из них можно целиться и отстрелить части тела, одну за другой.",70,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,"Да ладно. Это не может тебя так удивлять. Ведь смотри, я же злодей, да? А ты - герой. Мы просто не ладим.",105,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,1,Так уж устроено. Мы ничего не можем поделать.,45,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,"Так что, что бы я ни делал, в конце концов, если ты будешь связан, я убью тебя, если буду в силах это сделать.",110,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,1,"Ну, я могу сначала тебя помучить, ухо отрезать или оба. Но я тебя убью.",71,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,Не смей мне тут отключаться. Веселье только начинается.,55,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,"Не реви, свинья. Я только начал.",32,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,"Чем дольше проживешь, тем дольше будет болеть.",46,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,"Ты когда-нибудь думал, что этим кончится?",41,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,"У тебя жена есть? Девушка? Поискать их, когда закончу с тобой?",62,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,"Тим, что происходит? Вы его нашли?",34,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,Вроде.,6,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,Что это значит?,15,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,"Не волнуйся. Кажется, я близко. Я дам тебе знать.",49,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,Давай быстрее! Ну же!,21,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,"Надо убедиться, что все правильно.",34,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,Харли преувеличивает. Бэтмен пришел сюда раньше и теперь он наш.,64,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,"Да, а если другой герой придет его спасать?",43,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,"Что? Типа того пацана, что с ним работает? Не боюсь я пацанов.",62,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,А как же Кошка? Она иногда с ним работает.,42,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,Ее я тоже не боюсь.,19,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,А я боюсь. Поэтому я поступлю правильно.,40,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,Давай. Всю ночь ждать не буду.,30,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,Руководство тебе не нужно?,26,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,"Если б я знал, что это будет так долго, захватил бы что-то почитать.",68,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,Заткнись. Один из нас здесь работает.,37,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,Тебе надо быть в другом месте?,30,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,Хочешь сам этим заняться?,25,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,"Давай, высунь голову, чтоб я мог ее снести!",43,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,"Я не знаю, кто ты, но ближе тебе не подойти!",44,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,В чем дело? Боишься меня?,25,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,Какого черта? Эй?!,18,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,Что-то спускает курок?,22,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,Что слышно?,11,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,"Ничего. Не парься. Если кто-то пойдет сюда, я заставлю их об этом пожалеть.",75,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,Только не промахнись. Я потеряла связь с остальными и мне это не нравится.,74,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,"Это не проблема. Когда убью этого лоха, все будет хорошо. Потом можно тебя навестить?",85,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,Что?,4,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,Ничего.,7,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,"Ты что, пытался меня пригласить?",32,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,"Э-э, нет. Я... То есть, я просто проявил заботу. Пытался помочь.",64,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,"Я - вдова. Думал, ты можешь сравниться с моим Джокером? Он... Он был пределом девичьих мечтаний...",98,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,1,"Я так по нему скучаю, а ты... Ты думал, что можешь ступить на его территорию?",77,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,"Нет, пожалуйста... Ты не понимаешь.",35,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,"О, я понимаю.",13,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,"Нет, правда.",12,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,"Делай, что я хочу, и, может быть, я тебя прощу. Подведешь меня и пожалеешь об этом. О, мистер Джокер.",101,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,1,Как ты управлялся с этими идиотами?,35,w,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,Эй? Ты там? Что происходит?,27,w,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,"Да ради всего... Что с вами такое, народ? Эй! Кто бы ты ни был, я знаю, что ты здесь. Слышишь?",94,w,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,1,"Я знаю, что ты там, уже слишком поздно.",39,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,"Расслабься. Мы в безопасности. Никто не знает, что мы здесь. Это ведь секретная база.",85,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,А как же Бэтмен? Или тот его пацан?,35,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,"Они залегли на дно с тех пор, как убили Джокера.",48,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,"Да ладно. Бэтмен Джокера не убивал. Его убила та дрянь, что он вколол себе в лечебнице. Ты же видел, на что он был похож.",121,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,Я слышал не так.,16,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,"Значит, тебе послышалось.",25,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,"Ну, я слышал от Харли, а ей лучше знать. Она была там.",54,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,Не было ее. Я был с ней у кино. Бэтмен только вынес Джокера.,60,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,Правда?,7,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,Я только Глиноликого не понимаю. Как Джокер провернул такой трюк на Бэтсе?,74,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,"Похоже, иногда не понятно, что происходит под самым носом.",58,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,Мне пришла мысль. А если Бэтмен вынес Глиноликого?,50,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,"Теперь ты просто сам себя путаешь. Ничего глупее в жизни не слышал. Ты что, думаешь здесь телевидение?",102,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,"Но не два же Джокера. Думай, что хочешь. Я считаю, что здесь происходит что-то неизвестное нам. Я чувствую.",107,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,Пять минут с Бэтсом. Больше мне не надо. Расплата за Джокера.,61,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,Он ведь просто наверху. Что тебя держит?,40,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,"Ничего, кажется.",16,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,"Так давай. Иди в ту комнату, поднимись наверх и проучи Бэтмена. Мы посмотрим.",77,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,Я помогу тебе подняться.,24,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,"Нет, это не к спеху. У Харли есть план. Я же не хочу встать на ее пути.",71,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,Трудно быть таким трусишкой?,28,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,Я не трус. Я просто выполняю приказ.,36,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,"Да, точно.",10,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,Вы только посмотрите!,21,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,Малютка Робин вернулся поиграть.,32,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,"Готов к тому, что мы надерем тебе зад, птенчик?",47,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,Мы не прочь.,12,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,"Нам будет весело. Подрежем тебе крылышки, а потом и горлышко.",61,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,Иди сюда играть!,16,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,"Не пугайся, слишком больно бить не будем!",41,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,"Сдрейфил, Робин?",16,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,"Слышишь меня, Птенчик?",22,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,"И как ты себя чувствуешь? Он вообще знает, что умрет? Надеюсь. Хочу, чтобы он знал, каково пришлось Джокеру.",108,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,"Поэтому я посмотрю на это из своей тайной комнаты. Тебе нас не найти. Ты даже не знаешь, что здесь есть верфь. Или как!?",120,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,"Э-э, Харли... Кажется, э-э, ты ему сказала...",45,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,"Не слушай, что я говорю. Я... Я пошутила. Да, вот именно. Пока.",63,w,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,Устройство бомбы какое-то знакомое.,35,w,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,Нужно отключить и изучить ее.,29,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,"Я так и знал! Бомбы сделаны из взрывчатки, украденной на прошлой недели с полицейского склада.",94,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,Харли Куинн не изменила частоту детонации.,42,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,"Я настрою сканер, чтобы найти другие объекты, настроенные на эту частоту.",73,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,"Вот и все! Только ты, я и единственное, что может остановить взлет всего этого на воздух.",89,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,Как будто я не догадалась!,26,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,"Придется придумать что-нибудь еще, тугодум!",43,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,"Что? Думал, я настолько тупая?",30,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,Сдавайся уже. Тебе ни за что не взять меня!,43,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,"Сдавайся немедленно, неудачник!",31,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,"Мистер Джокер бы на это не попался, и я не попадусь!",52,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,"Вот и все, Мышонок. Только ты, я и бомба!",41,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,"В чем дело? Думал, придешь и остановишь меня?! Что ж, мы с взрывчаткой не согласны!",83,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,"Отлично! Ты здесь умрешь, а я навсегда останусь с мистером Джокером!",68,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,Давай же! Попробуй меня остановить! Слабо?,42,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,"Чего ты ждешь? Боишься посмотреть мне в глаза и извиниться?! Что ж, это тебе не поможет. Все закончится здесь, Бэтс!",116,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,За это ты будешь гореть в аду!,30,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,"Мистер Джокер посмеялся бы над тобой! Посмотрим, как ты умрешь!",63,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,Не нравится мне это.,20,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,"Да, но у нас нет выбора. Харли чокнулась, когда умер Джокер.",60,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,Она и до того была чокнутой.,28,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,"Ну, да. Теперь еще хуже. Она просто жаждет мести. Ты же ее слышал.",66,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,"Хотя бы Бэтс у нее. Когда он умрет, может, она успокоится?",58,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,"Сомневаюсь. Она совсем того. Откуда нам знать, не убьет ли она всех нас по своему плану мести.",94,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,1,Не первый раз такое пытаются провернуть.,40,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,"Хорошая мысль. Нужно подготовить план. Придумать, как убраться отсюда, если все пройдет плохо.",94,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,"Плохо? Джокер мертв, Харли спятила, а мы застряли в этой дыре. Куда уж хуже?",76,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,Хуже может быть всегда.,23,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,"Смотрите, кто пришел.",21,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,Помощничек Бэтмена пришел спасти положение. Как дела? Скучаешь по нему?,71,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,Что будешь делать? Трусишь или как?,35,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,Харли ничего не говорила?,25,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,"Неа. Наверно, все еще рыдает.",29,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,"Пора ей уже забыть босса, а то уже превращается в обузу.",56,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,И что? Метишь на ее место?,26,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,А вдруг?,8,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,Я б на это посмотрел.,21,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,"Думаешь, я не справлюсь?",24,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,"А что ты можешь? Фриз - чокнутый ученый с морозной пушкой, у Двуликого эта его обожженная тема... А у тебя что?",111,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,Придумаю что-нибудь.,20,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,"Ага, точно. У тебя нет ничего лучше убийства всей семьи на день Благодарения оттого, что мамаша сожгла индейку,",111,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,1,а ты обещал ей новую.,21,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,Человек-индюк? Мне нравится.,28,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,Ты сам закроешь свой рот или мне тебе помочь?,45,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,"Как дела, Человек-индюк?",24,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,Кулды-кулды.,12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,Просто заткнись. Я сказал.,26,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,Расслабься. Мы просто шутим.,28,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,"Еще раз кто-то из вас назовет меня Человеком-индюком, и сразу схлопочет кулаком в рожу.",87,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,Нам пора подыскивать другую работу.,35,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,"Не думал, что буду прятаться в каком-то темном и мокром тоннеле.",64,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,Что-то нашел?,13,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,Неа. Тут полно мусора. Как везде в этом месте.,46,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,Ищите дальше. Что-то здесь должно быть. Нам нужны деньги. Только так можно выбраться из этого сумасшедшего города.,114,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,"Сдается мне, что когда начинаешь искать решение в каких-то ящиках, это значит, что возможности исчерпаны. Нам хана.",115,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,"Не сдавайтесь. Мы что-нибудь найдем. Может, оружие на продажу или тайник какого-нибудь суперзлодея. Разве так не бывает?",120,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,"Только не с нами. Мы здесь умрем. Если чокнутая Харли не приставит нам пистолет к голове, то какой-нибудь еще урод.",115,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,Это один код. Нужно еще два.,28,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,Еще один код и я смогу взломать систему безопасности Харли Куинн.,65,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,Вот и все коды. Следующая остановка - Харли Куинн.,50,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,Без кодов мне полицейских не спасти.,36,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,Без кодов это бесполезно. Сначала надо их раздобыть.,52,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,И как ты догадался? Ее амбалы напали на моих ребят из засады и потащили в сторону Сталелитейного завода.,104,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,1,Нам не подобраться близко.,26,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,Я этим займусь.,15,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,Точно? Она ведь тебя обвиняет. А вдруг это ловушка?,51,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,"Отходите, чтобы больше никто не пострадал. С остальным разберусь я.",67,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,Ты ужасно выглядишь.,20,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,"Я знаю, ты винишь себя. Не надо. Ты не виноват.",47,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,"Когда разберемся с этим делом, надо будет обсудить другую проблему. Помнишь?",76,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,"Держите это место на прицеле. Не хочу, чтобы сумасшедшая оттуда выбралась. Ясно?",80,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,Харли Куинн?,12,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,Это рация полицейского.,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,"Тут могут быть свидетельства того, куда его забрали. Нужно установить место преступления.",89,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,Это кровь полицейского.,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,"Надо пройти по ней и посмотреть, куда его забрали.",50,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,"Бандиты Куинн говорили о пропавших полицейских. Если они здесь были, тут могли остаться улики, по которым можно пройти.",119,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,"Всем подразделениям, это Гордон. На данный момент зона Аркхэм Сити перекрыта.",77,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,1,"В зоне до сих пор есть пропавшие полицейские, мы делаем все возможное, чтобы их найти.",86,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,"Всем офицерам полиции немедленно отступить. Сейчас же. Без героизма, понятно? Я слишком много людей здесь потерял.",114,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,Отряды спецназа перекрыли периметр и все выходы к морю. Я больше никого не отдам этой женщине.,94,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,"Извините, комиссар?",19,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,"Сейчас не время, мисс Вэйл. Ты! Уберите... эту журналистку. Сейчас же.",70,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,"А Бэтмен в Аркхэм Сити? Эй! Убери от меня руки, приятель. В чем секрет, комиссар?! Что вы пытаетесь скрыть?",107,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,"Отряд 26, доложить.",19,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,"Отряд 71 докладывает об ограблении на бульваре Уэйн. Повторяю, ограбление на бульваре Уэйн.",91,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,"Всем отрядам, доложить о местонахождении.",41,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,В мэрии подозрение на драку.,28,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,Стадо теперь блокирует дорогу возле Больницы Готема.,52,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,"Вас понял, отряд 963. Подтвердите свой адрес.",45,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,"Диспетчер, сопровождаю объект на участке. Высылайте подкрепление.",65,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,"Огнестрел. Ранен офицер, ранен офицер! Нужно подкрепление!",58,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,Возможные внутренние беспорядки на моем участке. Преследую подозреваемого по 5-й и главной.,91,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,"Подозреваемый ранен. Повторяю, подозреваемый ранен.",51,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,Где мое подкрепление?,21,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,"Диспетчер, тут кот на дереве застрял. Хозяин устроил сцену. Жду указаний.",73,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,"Диспетчер, на перекрестке Миллера крупная авария. Прошу выслать аварийные группы как можно быстрее.",99,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,1,Возле Миллера заблокирована дорога.,35,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,"Да что мы вообще здесь делаем? Охраняем чертов выключатель. Я думал, это секретное место. Да кто вообще сюда пойдет?",116,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,Бэтмен?,7,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,"Ага, точно. А разве эту штуку не невозможно взломать?",53,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,1,"А еще, я слышал,что после смерти Джокера, его почти не видно. Похоже, он чувствует себя виноватым.",98,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,"Думаешь, Джокера убил он?",25,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,Неа. Стиль не его.,18,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,Все меняется. Они же друзьями не были.,38,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,"Верно. Но это не объясняет, почему мы застряли здесь, охраняя выключатель для Куинн.",84,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,"Я вот считаю, что мы это делаем затем, чтобы она нам головы не прострелила. Или еще хуже.",89,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,Хорошая причина.,16,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,Куда делись полицейские?,24,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,Харли велела их переместить.,28,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,Куда?,5,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,Сам знаешь куда.,16,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,"Ах, на секретную...",19,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,"Заткнись, идиот.",16,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,Что?,4,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,О ней ведь никто не должен знать. Подумай сам.,46,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,1,"Что если кто-то подслушивает через микрофон или вообще сам Бэтмен слушает? Хочешь сам сказать Харли, что напортачил?",116,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,"Думаешь, Бэтмен здесь?",22,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,Может быть. Кто знает?,22,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,"Не я. Я слышал, он переметнулся на темную сторону после смерти Джокера.",71,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,"То есть, убив его.",18,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,Наверняка знать нельзя. Бэтмен ведь не убийца.,46,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,Я был там. Бэтмен вышел из кинотеатра с боссом на руках.,56,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,"И выглядел виноватым, как по мне.",33,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,Харли просто сломалась. С тех пор сама не своя.,47,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,"Я все равно не думаю, что его убил Бэтмен.",42,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,"Неважно, что думаешь ты. Харли захватила полицейских, сейчас она невменяема.",76,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,1,"Я рад, что ей есть на ком это выместить. Понимаешь, о чем я?",60,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,Вы в безопасности.,18,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,Как же я рад вас видеть.,24,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,Что случилось? Где остальные?,29,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,"Мы попали в засаду. Нас вытащили со сталелитейного завода и побили. Эти ублюдки утащили остальных, а меня сюда бросили.",119,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,Я их найду. Ждите здесь. Спрячьтесь.,36,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,Вы в порядке? Не хотите говорить? Ничего. Я здесь подожду.,58,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,"Спасибо. Я уж думал, они меня убьют.",36,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,Вы спасли мне жизнь.,20,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,Там один из полицейских.,24,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,Теперь-то вы пожалели.,22,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,"Давай, Бэтмен! Надери им задницы!",33,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,Он вас ранил?,13,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,"Что теперь скажете? Ах, что случилось? Вам больно?",50,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,"Давай, опусти меня!",19,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,Чего ты ждешь! Опусти меня!,27,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,На помощь!,10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,Помогите!,9,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,"Кто-нибудь, помогите!",21,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,Пожалуйста!,11,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,"Это Вики Вэйл с репортажем из забракованной зоны Аркхэм Сити, которая снова в хаосе,",84,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,1,"по прошествии нескольких недель после судьбоносных событий, потрясших весь Готэм.",81,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,"Несколько минут назад я видела, как сам Бэтмен разговаривал с комиссаром полиции Гордоном. Что же они обсуждали?",112,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,"До нас дошли сведения, что несколько офицеров полиции в зданиях Аркхэма. Очевидно, в этом замешана Харли Куинн.",111,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,"Куинн переместили из Аркхэм Сити в ту ночь, когда умер ее парень Джокер.",72,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,1,"По заключениям психиатров, она находилась, цитирую врача: ""в состоянии потери рассудка"".",88,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,Три дня назад Куинн сбежала из изолятора временного содержания.,63,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,1,"Судя по всему, сейчас она находится прямо за моей спиной. Вернемся в студию.",76,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,Пожалуйста. В этом нет необходимости.,37,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,"Конечно, нет. Но это нас не остановит. Ты представляешь, как трудно быть приспешником?",86,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,1,Слушать приказы сумасшедшего и выполнять их беспрекословно?,59,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,"Ага. Думаешь, мне нравится, когда на меня орет эта чокнутая?",60,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,"Точно. Это трудно. Но не так трудно, как сидеть на заднице и есть пончики. Вот это действительно трудно.",104,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,Поэтому нам нравится расслабиться за игрой.,43,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,"Сначала мы думали сыграть в ""прикрепи трупу хвост"", но потом появилась другая идея.",83,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,Пришло время пиньяты!,21,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,Только не это! Помогите!,24,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,"Я хочу видеть, что у тебя внутри, и если это не конфеты, я буду жутко разочарован.",82,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,У Бэтмена кончается время. Нужно быстро его оттуда вытаскивать.,63,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,"Там, где заперт Бэтмен, кончается воздух. Мне надо торопиться.",62,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,Стекло не бьется. Нужно найти другой способ его спасти.,55,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,Стекло слишком толстое. Надо найти иной способ освободить Бэтмена.,66,w,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,Дверь заперта. Нужно найти другую дорогу.,41,w,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,Здесь мне не пройти. Дверь заварили.,36,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,"Бэтмен должен быть поблизости, надо продолжать поиски.",54,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,"Бэтмену нужна помощь, если он еще жив. Наверно, Харли забрала его приспособления.",81,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,"Защитная система не позволила бандитам воспользоваться его поясом. Надеюсь, он рядом. Надо его найти.",101,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,Надо найти Бэтмена.,19,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,Где он? Бэтмен должен быть где-то здесь.,40,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,"Ну же, Брюс, где же ты?",23,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,"Проклятье. Он заключен там. Похоже, он в медитативном состоянии. У меня мало времени, у него воздух кончается.",110,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,"Поступай так, как поступил бы Бэтмен. Не уходи без поиска улик.",63,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,"Надо найти Харли Куинн, или Бэтмен там задохнется.",50,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,"Харли воздвигла что-то вроде памятника Джокеру, и он не дает мне попасть к Бэтмену.",83,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,"Похоже, это панель управления статуей. Бэтмен там умрет, если я ключ не найду. Наверно, надо найти Харли Куинн и спросить ее.",125,w,
-Speech_PDLC_SEQ_BM_HQ_END_01,0,Дай сюда!,9,w,
-Speech_PDLC_SEQ_BM_HQ_END_02,0,"Возьми, тугодум. Ничем... тебе... не поможет.",45,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,Ты в безопасности.,18,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,"Вряд ли, Мышонок.",17,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,Пришло время мертвых копов!,27,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,Больно? Какая жалость!,22,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,"Давайте, мальчики.",18,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,Что он делает?,14,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,"Быстрее, идиоты.",16,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,"Давай, не зли Харли.",20,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,Я его нашел.,12,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,Слава Богу. Он цел?,19,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,Куинн его заточила.,19,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,Мы достанем его оттуда.,23,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,"Глядя на это место, я понимаю, что ей хуже, чем мы думали. Обыщу тут все и попробую придумать, как его спасти.",110,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,Отцепись от меня!,17,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,Ключ!,5,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,"Тебе его не найти, тугодум!",27,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,Правда?,7,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,Нет! Он мой! Отпусти меня!,26,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,Как скажешь.,12,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,Что так долго?,14,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,"Никогда не слышал про ""спасибо""?",32,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,Что случилось с полицейскими?,29,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,"Наверно, нет.",13,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,"Не волнуйся о них, Мышонок. Они скоро умрут. Ах да, ты тоже!",60,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,Спасай полицейских. Я разберусь с бомбами.,42,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,"Попробуйте, неудачники.",23,w,
-Speech_PDLC_THUG1_Random_COLD_01,0,Все еще здесь. Все еще зад отмораживаю.,39,w,
-Speech_PDLC_THUG1_Random_COLD_02,0,Разве нельзя уже закончить и убраться к черту из Аркхэм Сити? Я тут замерзаю.,77,w,
-Speech_PDLC_THUG1_Random_COLD_03,0,"Как должна упасть температура, чтобы нам выдали пальто?",55,w,
-Speech_PDLC_THUG1_Random_COPS_01,0,"Так или иначе, этим копам не жить.",34,w,
-Speech_PDLC_THUG1_Random_COPS_02,0,"Никогда копов не любил. Надеюсь, Харли им наподдаст.",52,w,
-Speech_PDLC_THUG1_Random_COPS_03,0,Почему мне нельзя прикончить одну из этих свиней?,49,w,
-Speech_PDLC_THUG1_Random_STUFF_01,0,Бэтмен не осмелился здесь показаться.,37,w,
-Speech_PDLC_THUG1_Random_STUFF_02,0,"Мне все равно, что говорят. Я знаю, что Бэтмен убил Джокера. Я просто знаю.",75,w,
-Speech_PDLC_THUG1_Random_STUFF_03,0,"Ну же, Харли. Кончай свиней и уходим отсюда.",44,w,
-Speech_PDLC_THUG1_Random_STUFF_04,0,"Интересно, Харли будет с кем-то встречаться?",44,w,
-Speech_PDLC_THUG1_Random_STUFF_05,0,"Вот увижу Бэтмена, Робина или еще кого-то хорошего, пущу пулю между глаз.",73,w,
-Speech_PDLC_THUG1_Random_STUFF_06,0,Мне не терпится убраться отсюда раз и навсегда.,47,w,
-Speech_PDLC_THUG2_Random_COLD_01,0,"Здесь холодно, как в аду.",25,w,
-Speech_PDLC_THUG2_Random_COLD_02,0,"От Харли бы кусок отвалился, если б она нам теплые вещи выдала?",63,w,
-Speech_PDLC_THUG2_Random_COLD_03,0,Мне надоело отмораживать зад ради этой женщины.,47,w,
-Speech_PDLC_THUG2_Random_COPS_01,0,Почему нельзя просто порешить копов и убраться отсюда?,54,w,
-Speech_PDLC_THUG2_Random_COPS_02,0,Этим тупым копам вообще не надо было нам попадаться. Сами виноваты.,67,w,
-Speech_PDLC_THUG2_Random_COPS_03,0,"Гордон ведь не такой дурак, чтобы послать на смерть еще больше копов.",69,w,
-Speech_PDLC_THUG2_Random_STUFF_01,0,У меня плохое предчувствие.,27,w,
-Speech_PDLC_THUG2_Random_STUFF_02,0,Харли все еще безумствует. Ни за что не буду ее злить.,54,w,
-Speech_PDLC_THUG2_Random_STUFF_03,0,"По-моему, Харли должна была пойти к врачу, а не маяться этой идиотской местью.",78,w,
-Speech_PDLC_THUG2_Random_STUFF_04,0,"Эй, кажется я нашел кусочек Стрейнджа. Это его ухо? Неа, просто кусок тухлого мяса.",83,w,
-Speech_PDLC_THUG2_Random_STUFF_05,0,Я убираюсь отсюда при первой возможности.,41,w,
-Speech_PDLC_THUG2_Random_STUFF_06,0,"До сих пор не верится, что Джокер мертв. Нечестно это.",54,w,
-Speech_PDLC_THUG3_Random_COLD_01,0,Этой чокнутой никогда в голову не приходило сделать костюмы потеплее?,69,w,
-Speech_PDLC_THUG3_Random_COLD_02,0,Так холодно.,12,w,
-Speech_PDLC_THUG3_Random_COLD_03,0,Почему здесь всегда так адски холодно?,38,w,
-Speech_PDLC_THUG3_Random_COPS_01,0,Эти копы - просто приманка для Бэтмена.,39,w,
-Speech_PDLC_THUG3_Random_COPS_02,0,"Харли, наверно, уже убила тех копов.",36,w,
-Speech_PDLC_THUG3_Random_COPS_03,0,"Если коп настолько туп, чтобы пойти в Аркхэм Сити, он заслужил все эти пытки.",77,w,
-Speech_PDLC_THUG3_Random_STUFF_01,0,Харли совсем тронулась после смерти Джокера.,44,w,
-Speech_PDLC_THUG3_Random_STUFF_02,0,"Не верится, что Вики Вэйл все еще ведет репортажи отсюда.",57,w,
-Speech_PDLC_THUG3_Random_STUFF_03,0,"Интересно, тут есть другие злодеи? Или всех перевели?",53,w,
-Speech_PDLC_THUG3_Random_STUFF_04,0,"Ненавижу это место. Чем быстрее выберусь, тем лучше.",52,w,
-Speech_PDLC_THUG3_Random_STUFF_05,0,Джокер не мог умереть. Я просто в это не верю.,46,w,
-Speech_PDLC_THUG3_Random_STUFF_06,0,Джокер непростой сукин сын. Он не умер. Это был Глиноликий или какой-то манекен. Должен был быть.,97,w,
-Speech_PDLC_THUG5_Random_COLD_01,0,Собачий холод.,14,w,
-Speech_PDLC_THUG5_Random_COLD_02,0,"Если еще тут посижу, точно себе что-нибудь отморожу, или того хуже.",67,w,
-Speech_PDLC_THUG5_Random_COLD_03,0,"Уже лето? Нет, опять этот проклятый снег.",41,w,
-Speech_PDLC_THUG5_Random_COPS_01,0,Почему мне ни разу не удалось убить копа?,41,w,
-Speech_PDLC_THUG5_Random_COPS_02,0,"Странно, что Харли так долго оставляет копов в живых.",53,w,
-Speech_PDLC_THUG5_Random_COPS_03,0,Харли просто спятила. У копов нет ни шанса.,43,w,
-Speech_PDLC_THUG5_Random_STUFF_01,0,Что я здесь делаю?,18,w,
-Speech_PDLC_THUG5_Random_STUFF_02,0,Аркхэм Сити. Все такая же дыра.,31,w,
-Speech_PDLC_THUG5_Random_STUFF_03,0,"Здесь полно плохих воспоминаний. Напоминает мне о том, как Бэтмен вынес тело Джокера.",85,w,
-Speech_PDLC_THUG5_Random_STUFF_04,0,Харли всерьез взялась за Бэтса.,31,w,
-Speech_PDLC_THUG5_Random_STUFF_05,0,"Интересно, что случилось с Фризом?",34,w,
-Speech_PDLC_THUG5_Random_STUFF_06,0,"Кто бы мог подумать, что Брюс Уэйн уйдет отсюда живым?",54,w,
+Speech_PDLC_DEATH_01,0,"О, нет. Вы все умерли. Кто теперь спасет Бэтмена?",49,w,BANK:3450D742
+Speech_PDLC_DEATH_02,0,"Не повезло, Тупица.",19,w,BANK:1D813D10
+Speech_PDLC_DEATH_03,0,Ты заплатишь за смерть мистера Джокера.,39,w,BANK:358BD18D
+Speech_PDLC_DEATH_04,0,"Хорошо. Надеюсь, тебе больно.",29,w,BANK:3FC89D7F
+Speech_PDLC_HARLEY_HEADS_01,0,Оставь меня в покое! Слышишь? Оставь меня!,42,w,BANK:06DD46DC
+Speech_PDLC_HARLEY_HEADS_02,0,"Что? Я же велела вам не лезть ко мне. Врач велел мне побыть одной. Он сказал, что это поможет мне забыть...",107,w,BANK:1561699A
+Speech_PDLC_HARLEY_HEADS_02,1,мистера... Джокера,18,w,BANK:1561699A
+Speech_PDLC_HARLEY_HEADS_03,0,"Вы что, просто тупые? Я же велела не беспокоить.",48,w,BANK:3A79E081
+Speech_PDLC_HARLEY_HEADS_04,0,"Эй, тугодум! Да, ты! Оставь меня в покое. Я работаю над планом.",63,w,BANK:220BE18A
+Speech_PDLC_HARLEY_HEADS_04,1,"Он должен быть лучше всех на свете, а мне этого не добиться, если меня будут отвлекать.",87,w,BANK:220BE18A
+Speech_PDLC_HARLEY_HEADS_05,0,"Надеюсь, тебе понравилось жать на кнопку, тугодум. Теперь ты в моем списке.",75,w,BANK:11B1EAA2
+Speech_PDLC_HARLEY_HEADS_05,1,"Это длинный список тех, кто рассердил меня и мистера Джокера. А... А теперь его нет... И вы за это заплатите!",109,w,BANK:11B1EAA2
+Speech_PDLC_HQ_PA_bombsdeactivated_01,0,"Похоже, ты собой доволен, Мышонок.",34,w,BANK:28DF6670
+Speech_PDLC_HQ_PA_bombsdeactivated_02,0,А вот не надо! Это еще не конец. Тебе меня не остановить! Я не позволю.,71,w,BANK:2019671A
+Speech_PDLC_HQ_PA_bombsdeactivated_03,0,У меня для тебя сюрприз. Мой Джокер гордился бы мной. Я сейчас здесь с ним. Хватит силенок нас найти?,101,w,BANK:29CC4567
+Speech_PDLC_INTERROGATION_Harley01_01,0,Код! Быстро.,12,w,BANK:3A19CD9A
+Speech_PDLC_INTERROGATION_Harley01_02,0,"Пожалуйста, не бейте. Вот он.",29,w,BANK:0E16764A
+Speech_PDLC_INTERROGATION_Harley01_03,0,Спокойной ночи.,15,w,BANK:34D2DDDE
+Speech_PDLC_INTERROGATION_Harley02_01,0,Код. Дай его мне или больно будет.,34,w,BANK:3FC2900F
+Speech_PDLC_INTERROGATION_Harley02_02,0,"Вот он. Пожалуйста, не надо неприятностей.",42,w,BANK:3BBD0720
+Speech_PDLC_INTERROGATION_Harley02_03,0,Поздно.,7,w,BANK:0A97788B
+Speech_PDLC_INTERROGATION_Harley03_01,0,Дай - мне - код.,16,w,BANK:09A03AC8
+Speech_PDLC_INTERROGATION_Harley03_02,0,"Конечно, не проблема. Видишь, я сделал, как ты хотел.",53,w,BANK:31E0BDD8
+Speech_PDLC_INTERROGATION_Harley_Security_01,0,"Скажи, как попасть за ту дверь и не трать мое время на ложь. Я ведь узнаю.",74,w,BANK:28EC6B7E
+Speech_PDLC_INTERROGATION_Harley_Security_02,0,"О, Боже. Харли дала кодовые карты тем, кому доверяет.",53,w,BANK:0E3CA115
+Speech_PDLC_INTERROGATION_Harley_Security_02,1,"Чтобы попасть внутрь надо 3 кода. Пожалуйста, я скажу, где они, только не бейте!",80,w,BANK:0E3CA115
+Speech_PDLC_INTERROGATION_Harley_Security_03,0,Постараюсь.,11,w,BANK:1661C510
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,Что же мне с тобой делать?,26,w,BANK:0CFB0A18
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,"Что бы сделал мистер Джокер? Порезал бы на кусочки и отправил бы в приют, запеченным в пирог? Смешно?",101,w,BANK:11A42958
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,1,"Что скажешь, свинтус?",21,w,BANK:11A42958
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,Пошла ты!,9,w,BANK:1B413E9D
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,Вряд ли стоит со мной так разговаривать.,40,w,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,1,"У меня так называемый посттравматический стресс, вызванный смертью любимого.",76,w,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,2,"Врач говорит, это может вызвать неконтролируемый приступ вины или беспричинной и произвольной жестокости. Ему же хуже.",118,w,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,Сумасшедшая! Твой парень получил по заслугам.,45,w,BANK:21835574
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,"Что? Ты пытаешься меня разозлить? Да я тебя убью за это. Я вырежу тебе язык за моего Джокера. Ах, мистер Джокер.",112,w,BANK:21CF58C7
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,1,Почему ты меня покинул? Почему? Что я такого сделала?,53,w,BANK:21CF58C7
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,Пожалуйста. Вы все погибните при полицейском штурме.,52,w,BANK:36260CF0
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,Правда? Вот - уж - вряд - ли.,29,w,BANK:25AB0F91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,Сумасшедшая!,12,w,BANK:223C4C91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,Нет. У меня траур. Ты бы запомнил.,34,w,BANK:2E74A68C
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,"Заткнитесь, идиоты, я пытаюсь думать!",37,w,BANK:2147C250
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,Больно?,7,w,BANK:33E8504A
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,"Закрой пасть. Тебе повезло, что ты мне еще понадобишься.",56,w,BANK:3285C44E
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,Это еще что за лох?,19,w,BANK:3F07FBC6
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,Это Робин. Убить его!,21,w,BANK:08834764
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,"Добрый вечер, Готэм. Это Вики Вэйл с репортажем из Аркхэм Сити.",63,w,BANK:1CE2DF4F
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,Противостояние Харли Куинн с полицией длится второй день.,57,w,BANK:35F25615
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,1,Я попросила комиссара Гордона прокомментировать заявления о пропаже самого Бэтмена.,83,w,BANK:35F25615
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,"Ситуация напряженная. Как видите, полиция делает все возможное для охраны зоны.",79,w,BANK:3FB17E30
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,"Комиссар, вы можете прокомментировать заявления о том, что Бэтмен в Аркхэм Сити?",80,w,BANK:187AE3DB
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,"Насколько мне известно, мисс Вэйл, Бэтмен в мою юрисдикцию не входит.",69,w,BANK:1AB41BB1
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,"Правда? Хотите сказать, что не давали неофициальных санкций на его действия? А что с телом Джокера?",99,w,BANK:0109095C
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,1,"Вы можете сказать, где оно?",27,w,BANK:0109095C
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,Разговор окончен. Уберите репортеров с глаз моих долой.,55,w,BANK:3FA55924
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,"Ходят слухи, что это некий ответный удар после смерти Джокера две недели назад. Аркхэм Сити снова в осадном положении.",118,w,BANK:0CB43903
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,"Если Бэтмен все же там, надеюсь, он в безопасности.",51,w,BANK:08F5B15B
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,1,"По собственному опыту знаю, Аркхэм Сити - не то место, где хочется оказаться заточенным. Это Вики Вэйл. Следим дальше.",118,w,BANK:08F5B15B
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,"Барб, я нашел пропавших полицейских. Они у Куинн.",49,w,BANK:1061F1F6
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,Никаких следов Брюса?,21,w,BANK:0BF04A0D
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,"Никак нет. Я продолжу поиски. Харли говорит полицейским, что у нее есть на них планы. Пока они целы.",100,w,BANK:09CF74A5
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,Будь осторожен.,15,w,BANK:1D67E080
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,"Это хорошо кончится, обещаю.",28,w,BANK:3D8D3377
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,"Думаешь? Он сам не свой с тех пор... Он даже не говорит ни о Талии, но о Джокере.",81,w,BANK:3016C7C9
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,"Мы ему поможем, когда найдем. Больше мы ничего не можем сделать.",64,w,BANK:3E151B39
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,На помощь!,10,w,BANK:2C3FB341
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,"Сюда, идиоты!",13,w,BANK:351917F3
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,Снимите с меня этого идиота!,28,w,BANK:0FF333A0
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,"Слушайте сюда, тугодумы!",24,w,BANK:1FEE3B62
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,"Я хочу, чтобы комната охранялась. То есть, мне надо, чтобы она охранялась. И мне все равно, как вы этого добьетесь.",115,w,BANK:31D2C17C
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,1,"Мистеру Джокеру бы не понравилось, если б вы меня подвели.",58,w,BANK:31D2C17C
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,"Он бы очень расстроился. Наверно, он бы вас всех поубивал.",58,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,1,"Или ноги переломал, или глаза заклеил, или взрывчаткой бы накормил. Кого я обманываю?",85,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,2,"Он бы поступил гораздо лучше. Он ведь был Джокером. Он всегда знал, что делать. А я здесь одна. С вами, идиотами.",113,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,3,"Так что, не подведите меня!",27,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,"Отпусти меня, Тупица!",21,w,BANK:3A864242
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,Голова кружится!,16,w,BANK:1551B920
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,"Найдите его, найдите его, найдите его!",38,w,BANK:2FBA9A46
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,Продолжайте поиски. Он здесь.,29,w,BANK:1119EF00
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,"Если вы меня подведете, я очень расстроюсь.",43,w,BANK:2D3F8AC0
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,Не дайте ему уйти. Найдите его!,31,w,BANK:3DC647C5
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,Это дружок Бэтса. Убейте его!,29,w,BANK:22949B2D
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,"Эй, Робин! Ищешь мистера Мышонка? Что ж, ты опоздал!",52,w,BANK:2842A8B6
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,Мы делаем это ради мистера Джокера. Не подведите его.,53,w,BANK:31258CF4
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,"Если кто-то придет на мою секретную базу, убейте их.",52,w,BANK:0BE4C3A1
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,"Не волнуйтесь, это входит в мой план.",37,w,BANK:1E4AF980
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,"Не расслабляйтесь, мальчики. Увидите странное поведение - сносите бошки. Ясно?",78,w,BANK:341AB2E7
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,Это напоминает мне о лечебнице Аркхэм. Мы были там... вместе... с мистером Джокером.,84,w,BANK:0F46A18D
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,"Сюда, мальчики. Эти неудачники меня подвели!",44,w,BANK:2F936E8E
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,На помощь! НЕМЕДЛЕННО!,22,w,BANK:05165A14
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,"Доставьте мне новых идиотов, эти слишком сонные!",48,w,BANK:3E0B2BB7
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,Робин! Это Робин!,17,w,BANK:1B33DD62
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,"Там Робин! Там, там, там!",25,w,BANK:32ED5D21
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,Что вы делаете? Он здесь.,25,w,BANK:02D72AAD
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,"Смотрите, он там!",17,w,BANK:1459E194
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,"Стоять, Ошибка природы! Я должна тебя убить!",44,w,BANK:0A018F03
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,Куда это ты собрался?,21,w,BANK:2E677029
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,"Спасибо. Бэтмен пытался меня спасти, но его поймали. Я не знаю, где он.",71,w,BANK:04C6B8C5
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,"Она сошла с ума. Вы бы слышали, что она говорила.",49,w,BANK:1347A349
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,"Надеюсь, вы им как следует наподдали.",37,w,BANK:213BBE7E
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,"Я слышал, как Куинн говорила о смерти Бэтмена. Это ведь неправда?",65,w,BANK:14FEDDC6
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,"Спасибо. Значит, вы - Робин. Думал, вы ниже.",44,w,BANK:3308A26F
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,"Бэтмена нашли? Надеюсь, он цел.",31,w,BANK:2EFA1F36
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,Все еще никаких новостей из Аркхэм Сити.,40,w,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,1,"Поступили обрывочные сведения, что Робина видели входящим туда несколько часов назад.",85,w,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,2,"Сейчас мы этого не можем подтвердить, но если это так, то что это значит для Бэтмена?",85,w,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,"Значит ли это, что он в беде в Аркхэм Сити? Или Робин действует в одиночку?",75,w,BANK:225DF543
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,"Возможно, вы помните, он присутствовал в Больнице Готэма и других городских",75,w,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,1,"больницах в тот последний роковой день, когда на экраны вышла правда о плане Хьюго Стрейнджа, в данном случае,",110,w,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,2,прямо на глазах репортера.,26,w,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,"Как нам теперь известно, зараженная кровь Джокера поступила в больницы и была перелита пациентам, таким образом,",112,w,BANK:3EAD995B
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,1,заразив их.,11,w,BANK:3EAD995B
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,"Насколько нам известно, Бэтмен принес лекарство, и похоже, все жертвы плана Джокера выздоравливают.",99,w,BANK:0C1693A9
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,"Когда я встретила Бэтмена в Аркхэм Сити, было видно, что он тоже страдает. Его Джокер заразил? Выздоровел ли он?",112,w,BANK:12A345BC
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,1,"Тогда он отказался отвечать на мои вопросы, но если я снова его увижу, то непременно это выясню.",96,w,BANK:12A345BC
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,Вы слушаете шоу Вики Вэйл. Продолжение последует по мере разворачивания событий в Аркхэм Сити.,94,w,BANK:04ADD246
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,Давай! Подними!,15,w,BANK:32A46419
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,"Ни за что. Эта штука опасна. Ты видел, что она делает.",54,w,BANK:0545FB8B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,Это просто пояс.,16,w,BANK:1E8DD783
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,"Нет, это пояс Бэтмена.",22,w,BANK:303B3C45
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,"И что? Все равно, это просто пояс. Что? Ты боишься удара током?",63,w,BANK:1EBD8D0B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,Не надо. Он над тобой прикалывается.,36,w,BANK:39BEBE5F
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,Это не так.,11,w,BANK:1EFB40C5
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,Я так и знал!,13,w,BANK:05EE231D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,"Последний, кто пытался поднять этот пояс, пропустил через себя 50 000 вольт.",76,w,BANK:2736E88B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,Пошел ты! Сам поднимай!,23,w,BANK:277DFCE1
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,Ни за что. Это опасно.,22,w,BANK:25AE3C7D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,"Можно считать, Бэтмен уже мертв.",32,w,BANK:03F75FB3
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,"Когда он умрет, надеюсь, Харли расслабится.",43,w,BANK:233145C9
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,Харли все хуже и хуже.,22,w,BANK:29422415
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,"Как думаешь, сколько он стоит?",30,w,BANK:0266ACC7
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,"Когда Бэтмен умрет, я заберу его себе. Безумный Шляпник или продавец игрушек дадут за него хорошую цену.",104,w,BANK:2DB04D10
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,"Просто не верится, что Бэтмен позволил нам снять с него пояс.",61,w,BANK:018A0A64
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,А что он здесь делает?,22,w,BANK:3DEC525E
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,"Мы сняли его с Бэтса, когда его поймали.",40,w,BANK:20F53EA6
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,Где-то должен быть подвох.,26,w,BANK:0E23016A
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,"Надо отдать ему должное, Бэтмен - умный тип. Всегда какой-нибудь трюк припрятан.",80,w,BANK:32A4FD49
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,Больше нет. Он попался Куинн и теперь умрет. Все просто. Ему конец. Джокер умер. Бэтмен скоро умрет. Это новый мир.,115,w,BANK:35D2952F
+Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,"Я здесь связан, Бэтмен.",23,w,BANK:1B70C703
+Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,"Пожалуйста, вытащи меня отсюда.",31,w,BANK:301E2D42
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,"Не реви, свинья. Ты ведь еще жив.",33,w,BANK:203204F5
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,"Не пойми меня неправильно, я не могу гарантировать, что ты останешься жив. Посмотри вокруг.",91,w,BANK:12A36774
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,1,"Если тебя убью не я, то один из моих друзей. Ну же, посмотри. Видишь снайперские винтовки? Какая мерзость.",106,w,BANK:12A36774
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,"Слышал, из них можно целиться и отстрелить части тела, одну за другой.",70,w,BANK:2AFCCDC9
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,"Да ладно. Это не может тебя так удивлять. Ведь смотри, я же злодей, да? А ты - герой. Мы просто не ладим.",105,w,BANK:132DD942
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,1,Так уж устроено. Мы ничего не можем поделать.,45,w,BANK:132DD942
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,"Так что, что бы я ни делал, в конце концов, если ты будешь связан, я убью тебя, если буду в силах это сделать.",110,w,BANK:04738DF0
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,1,"Ну, я могу сначала тебя помучить, ухо отрезать или оба. Но я тебя убью.",71,w,BANK:04738DF0
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,Не смей мне тут отключаться. Веселье только начинается.,55,w,BANK:201D532B
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,"Не реви, свинья. Я только начал.",32,w,BANK:02591874
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,"Чем дольше проживешь, тем дольше будет болеть.",46,w,BANK:1D8D4F15
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,"Ты когда-нибудь думал, что этим кончится?",41,w,BANK:187047BD
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,"У тебя жена есть? Девушка? Поискать их, когда закончу с тобой?",62,w,BANK:029EF078
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,"Тим, что происходит? Вы его нашли?",34,w,BANK:116FD778
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,Вроде.,6,w,BANK:327CCB29
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,Что это значит?,15,w,BANK:36A33220
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,"Не волнуйся. Кажется, я близко. Я дам тебе знать.",49,w,BANK:245DE1B4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,Давай быстрее! Ну же!,21,w,BANK:3933C9E4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,"Надо убедиться, что все правильно.",34,w,BANK:106E1E43
+Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,Харли преувеличивает. Бэтмен пришел сюда раньше и теперь он наш.,64,w,BANK:098FB73B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,"Да, а если другой герой придет его спасать?",43,w,BANK:2A6FABBF
+Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,"Что? Типа того пацана, что с ним работает? Не боюсь я пацанов.",62,w,BANK:2D2B800F
+Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,А как же Кошка? Она иногда с ним работает.,42,w,BANK:07E7C44B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,Ее я тоже не боюсь.,19,w,BANK:37249877
+Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,А я боюсь. Поэтому я поступлю правильно.,40,w,BANK:20B51C82
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,Давай. Всю ночь ждать не буду.,30,w,BANK:1A4E4CC5
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,Руководство тебе не нужно?,26,w,BANK:245B96C3
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,"Если б я знал, что это будет так долго, захватил бы что-то почитать.",68,w,BANK:1BD9757D
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,Заткнись. Один из нас здесь работает.,37,w,BANK:2EE3C8AC
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,Тебе надо быть в другом месте?,30,w,BANK:2DA70B5C
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,Хочешь сам этим заняться?,25,w,BANK:2D402AE8
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,"Давай, высунь голову, чтоб я мог ее снести!",43,w,BANK:0731C200
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,"Я не знаю, кто ты, но ближе тебе не подойти!",44,w,BANK:0DDB5AD7
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,В чем дело? Боишься меня?,25,w,BANK:06F0B298
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,Какого черта? Эй?!,18,w,BANK:0F8088F1
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,Что-то спускает курок?,22,w,BANK:2E48F4EF
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,Что слышно?,11,w,BANK:24A67548
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,"Ничего. Не парься. Если кто-то пойдет сюда, я заставлю их об этом пожалеть.",75,w,BANK:1389B709
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,Только не промахнись. Я потеряла связь с остальными и мне это не нравится.,74,w,BANK:18816E7B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,"Это не проблема. Когда убью этого лоха, все будет хорошо. Потом можно тебя навестить?",85,w,BANK:288E4AA6
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,Что?,4,w,BANK:0E85105F
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,Ничего.,7,w,BANK:32CF4602
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,"Ты что, пытался меня пригласить?",32,w,BANK:1CA4597E
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,"Э-э, нет. Я... То есть, я просто проявил заботу. Пытался помочь.",64,w,BANK:33D21B6B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,"Я - вдова. Думал, ты можешь сравниться с моим Джокером? Он... Он был пределом девичьих мечтаний...",98,w,BANK:16A67030
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,1,"Я так по нему скучаю, а ты... Ты думал, что можешь ступить на его территорию?",77,w,BANK:16A67030
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,"Нет, пожалуйста... Ты не понимаешь.",35,w,BANK:282B96B9
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,"О, я понимаю.",13,w,BANK:0013DE9D
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,"Нет, правда.",12,w,BANK:2BDEDCF0
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,"Делай, что я хочу, и, может быть, я тебя прощу. Подведешь меня и пожалеешь об этом. О, мистер Джокер.",101,w,BANK:35F8D82F
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,1,Как ты управлялся с этими идиотами?,35,w,BANK:35F8D82F
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,Эй? Ты там? Что происходит?,27,w,BANK:15E047ED
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,"Да ради всего... Что с вами такое, народ? Эй! Кто бы ты ни был, я знаю, что ты здесь. Слышишь?",94,w,BANK:0779F072
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,1,"Я знаю, что ты там, уже слишком поздно.",39,w,BANK:0779F072
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,"Расслабься. Мы в безопасности. Никто не знает, что мы здесь. Это ведь секретная база.",85,w,BANK:2CA3B048
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,А как же Бэтмен? Или тот его пацан?,35,w,BANK:244ADD26
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,"Они залегли на дно с тех пор, как убили Джокера.",48,w,BANK:30C402E5
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,"Да ладно. Бэтмен Джокера не убивал. Его убила та дрянь, что он вколол себе в лечебнице. Ты же видел, на что он был похож.",121,w,BANK:0F89A05E
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,Я слышал не так.,16,w,BANK:113BD59F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,"Значит, тебе послышалось.",25,w,BANK:27DDF0D2
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,"Ну, я слышал от Харли, а ей лучше знать. Она была там.",54,w,BANK:2A827716
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,Не было ее. Я был с ней у кино. Бэтмен только вынес Джокера.,60,w,BANK:0C7D0E9F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,Правда?,7,w,BANK:077704C6
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,Я только Глиноликого не понимаю. Как Джокер провернул такой трюк на Бэтсе?,74,w,BANK:1C90277D
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,"Похоже, иногда не понятно, что происходит под самым носом.",58,w,BANK:07F8CFD3
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,Мне пришла мысль. А если Бэтмен вынес Глиноликого?,50,w,BANK:272FD635
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,"Теперь ты просто сам себя путаешь. Ничего глупее в жизни не слышал. Ты что, думаешь здесь телевидение?",102,w,BANK:1AB5D65F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,"Но не два же Джокера. Думай, что хочешь. Я считаю, что здесь происходит что-то неизвестное нам. Я чувствую.",107,w,BANK:30BBA589
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,Пять минут с Бэтсом. Больше мне не надо. Расплата за Джокера.,61,w,BANK:3C542043
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,Он ведь просто наверху. Что тебя держит?,40,w,BANK:086A2F9A
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,"Ничего, кажется.",16,w,BANK:02DEBBF6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,"Так давай. Иди в ту комнату, поднимись наверх и проучи Бэтмена. Мы посмотрим.",77,w,BANK:3B4702C4
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,Я помогу тебе подняться.,24,w,BANK:1BDD71A3
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,"Нет, это не к спеху. У Харли есть план. Я же не хочу встать на ее пути.",71,w,BANK:3BD90900
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,Трудно быть таким трусишкой?,28,w,BANK:275BC33E
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,Я не трус. Я просто выполняю приказ.,36,w,BANK:0291D8A7
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,"Да, точно.",10,w,BANK:105977F6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,Вы только посмотрите!,21,w,BANK:03E20E01
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,Малютка Робин вернулся поиграть.,32,w,BANK:0AFD6284
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,"Готов к тому, что мы надерем тебе зад, птенчик?",47,w,BANK:2C539F28
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,Мы не прочь.,12,w,BANK:0B671AAB
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,"Нам будет весело. Подрежем тебе крылышки, а потом и горлышко.",61,w,BANK:10ACA5DF
+Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,Иди сюда играть!,16,w,BANK:3ED8A2B7
+Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,"Не пугайся, слишком больно бить не будем!",41,w,BANK:3F470C36
+Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,"Сдрейфил, Робин?",16,w,BANK:333337E9
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,"Слышишь меня, Птенчик?",22,w,BANK:08C2A3F7
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,"И как ты себя чувствуешь? Он вообще знает, что умрет? Надеюсь. Хочу, чтобы он знал, каково пришлось Джокеру.",108,w,BANK:11E8437F
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,"Поэтому я посмотрю на это из своей тайной комнаты. Тебе нас не найти. Ты даже не знаешь, что здесь есть верфь. Или как!?",120,w,BANK:0F0BC75E
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,"Э-э, Харли... Кажется, э-э, ты ему сказала...",45,w,BANK:3850C328
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,"Не слушай, что я говорю. Я... Я пошутила. Да, вот именно. Пока.",63,w,BANK:26EBAAA2
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,Устройство бомбы какое-то знакомое.,35,w,BANK:0EA9328E
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,Нужно отключить и изучить ее.,29,w,BANK:2C4AF387
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,"Я так и знал! Бомбы сделаны из взрывчатки, украденной на прошлой недели с полицейского склада.",94,w,BANK:07EDC74D
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,Харли Куинн не изменила частоту детонации.,42,w,BANK:3AFD9507
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,"Я настрою сканер, чтобы найти другие объекты, настроенные на эту частоту.",73,w,BANK:1E6555A3
+Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,"Вот и все! Только ты, я и единственное, что может остановить взлет всего этого на воздух.",89,w,BANK:0B43D29C
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,Как будто я не догадалась!,26,w,BANK:1D731F6F
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,"Придется придумать что-нибудь еще, тугодум!",43,w,BANK:1868CAE7
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,"Что? Думал, я настолько тупая?",30,w,BANK:0570E739
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,Сдавайся уже. Тебе ни за что не взять меня!,43,w,BANK:15C9B80E
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,"Сдавайся немедленно, неудачник!",31,w,BANK:178FA39D
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,"Мистер Джокер бы на это не попался, и я не попадусь!",52,w,BANK:274112D9
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,"Вот и все, Мышонок. Только ты, я и бомба!",41,w,BANK:2EB18498
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,"В чем дело? Думал, придешь и остановишь меня?! Что ж, мы с взрывчаткой не согласны!",83,w,BANK:034E38CD
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,"Отлично! Ты здесь умрешь, а я навсегда останусь с мистером Джокером!",68,w,BANK:283988EF
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,Давай же! Попробуй меня остановить! Слабо?,42,w,BANK:2692C101
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,"Чего ты ждешь? Боишься посмотреть мне в глаза и извиниться?! Что ж, это тебе не поможет. Все закончится здесь, Бэтс!",116,w,BANK:1F7FAD24
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,За это ты будешь гореть в аду!,30,w,BANK:0DEB9D8E
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,"Мистер Джокер посмеялся бы над тобой! Посмотрим, как ты умрешь!",63,w,BANK:1BF10851
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,Не нравится мне это.,20,w,BANK:2B64B6B3
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,"Да, но у нас нет выбора. Харли чокнулась, когда умер Джокер.",60,w,BANK:34619058
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,Она и до того была чокнутой.,28,w,BANK:1594217F
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,"Ну, да. Теперь еще хуже. Она просто жаждет мести. Ты же ее слышал.",66,w,BANK:02C8F108
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,"Хотя бы Бэтс у нее. Когда он умрет, может, она успокоится?",58,w,BANK:3F91626C
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,"Сомневаюсь. Она совсем того. Откуда нам знать, не убьет ли она всех нас по своему плану мести.",94,w,BANK:12E18873
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,1,Не первый раз такое пытаются провернуть.,40,w,BANK:12E18873
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,"Хорошая мысль. Нужно подготовить план. Придумать, как убраться отсюда, если все пройдет плохо.",94,w,BANK:34DAF8DC
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,"Плохо? Джокер мертв, Харли спятила, а мы застряли в этой дыре. Куда уж хуже?",76,w,BANK:21CBE1E9
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,Хуже может быть всегда.,23,w,BANK:19EC5E78
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,"Смотрите, кто пришел.",21,w,BANK:3622FFAB
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,Помощничек Бэтмена пришел спасти положение. Как дела? Скучаешь по нему?,71,w,BANK:03CC6F5B
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,Что будешь делать? Трусишь или как?,35,w,BANK:2B10FA3B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,Харли ничего не говорила?,25,w,BANK:1633E425
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,"Неа. Наверно, все еще рыдает.",29,w,BANK:38903603
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,"Пора ей уже забыть босса, а то уже превращается в обузу.",56,w,BANK:2BC42969
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,И что? Метишь на ее место?,26,w,BANK:1D43095B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,А вдруг?,8,w,BANK:05225C1B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,Я б на это посмотрел.,21,w,BANK:39E29523
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,"Думаешь, я не справлюсь?",24,w,BANK:2B720FFE
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,"А что ты можешь? Фриз - чокнутый ученый с морозной пушкой, у Двуликого эта его обожженная тема... А у тебя что?",111,w,BANK:25D180E2
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,Придумаю что-нибудь.,20,w,BANK:0FA9EBE3
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,"Ага, точно. У тебя нет ничего лучше убийства всей семьи на день Благодарения оттого, что мамаша сожгла индейку,",111,w,BANK:0204CB9F
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,1,а ты обещал ей новую.,21,w,BANK:0204CB9F
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,Человек-индюк? Мне нравится.,28,w,BANK:2ABB1370
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,Ты сам закроешь свой рот или мне тебе помочь?,45,w,BANK:05FA7FAF
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,"Как дела, Человек-индюк?",24,w,BANK:0354757B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,Кулды-кулды.,12,w,BANK:000C3555
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,Просто заткнись. Я сказал.,26,w,BANK:38425C65
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,Расслабься. Мы просто шутим.,28,w,BANK:29B3BE09
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,"Еще раз кто-то из вас назовет меня Человеком-индюком, и сразу схлопочет кулаком в рожу.",87,w,BANK:161D8CE4
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,Нам пора подыскивать другую работу.,35,w,BANK:3585AD2D
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,"Не думал, что буду прятаться в каком-то темном и мокром тоннеле.",64,w,BANK:3C210095
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,Что-то нашел?,13,w,BANK:31544F1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,Неа. Тут полно мусора. Как везде в этом месте.,46,w,BANK:0FF8BD1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,Ищите дальше. Что-то здесь должно быть. Нам нужны деньги. Только так можно выбраться из этого сумасшедшего города.,114,w,BANK:337901E5
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,"Сдается мне, что когда начинаешь искать решение в каких-то ящиках, это значит, что возможности исчерпаны. Нам хана.",115,w,BANK:0E850536
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,"Не сдавайтесь. Мы что-нибудь найдем. Может, оружие на продажу или тайник какого-нибудь суперзлодея. Разве так не бывает?",120,w,BANK:243C9890
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,"Только не с нами. Мы здесь умрем. Если чокнутая Харли не приставит нам пистолет к голове, то какой-нибудь еще урод.",115,w,BANK:1E30EADA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,Это один код. Нужно еще два.,28,w,BANK:357C74BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,Еще один код и я смогу взломать систему безопасности Харли Куинн.,65,w,BANK:24BC3ED3
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,Вот и все коды. Следующая остановка - Харли Куинн.,50,w,BANK:2B60E418
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,Без кодов мне полицейских не спасти.,36,w,BANK:130B8C46
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,Без кодов это бесполезно. Сначала надо их раздобыть.,52,w,BANK:344B8E73
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,И как ты догадался? Ее амбалы напали на моих ребят из засады и потащили в сторону Сталелитейного завода.,104,w,BANK:09D8492E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,1,Нам не подобраться близко.,26,w,BANK:09D8492E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,Я этим займусь.,15,w,BANK:3720884B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,Точно? Она ведь тебя обвиняет. А вдруг это ловушка?,51,w,BANK:1C70EFDA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,"Отходите, чтобы больше никто не пострадал. С остальным разберусь я.",67,w,BANK:33EFEF4C
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,Ты ужасно выглядишь.,20,w,BANK:0D3A6B4B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,"Я знаю, ты винишь себя. Не надо. Ты не виноват.",47,w,BANK:3AD4DFD5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,"Когда разберемся с этим делом, надо будет обсудить другую проблему. Помнишь?",76,w,BANK:12F3545E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,"Держите это место на прицеле. Не хочу, чтобы сумасшедшая оттуда выбралась. Ясно?",80,w,BANK:31CDC381
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,Харли Куинн?,12,w,BANK:19AB962A
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,Это рация полицейского.,23,w,BANK:2A3BD305
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,"Тут могут быть свидетельства того, куда его забрали. Нужно установить место преступления.",89,w,BANK:25C90B24
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,Это кровь полицейского.,23,w,BANK:2BCD0921
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,"Надо пройти по ней и посмотреть, куда его забрали.",50,w,BANK:2A30C0A5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,"Бандиты Куинн говорили о пропавших полицейских. Если они здесь были, тут могли остаться улики, по которым можно пройти.",119,w,BANK:3B348FE2
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,"Всем подразделениям, это Гордон. На данный момент зона Аркхэм Сити перекрыта.",77,w,BANK:0E1DDF55
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,1,"В зоне до сих пор есть пропавшие полицейские, мы делаем все возможное, чтобы их найти.",86,w,BANK:0E1DDF55
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,"Всем офицерам полиции немедленно отступить. Сейчас же. Без героизма, понятно? Я слишком много людей здесь потерял.",114,w,BANK:39DF5F3E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,Отряды спецназа перекрыли периметр и все выходы к морю. Я больше никого не отдам этой женщине.,94,w,BANK:2C162DCE
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,"Извините, комиссар?",19,w,BANK:2E8C88BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,"Сейчас не время, мисс Вэйл. Ты! Уберите... эту журналистку. Сейчас же.",70,w,BANK:272CDDD6
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,"А Бэтмен в Аркхэм Сити? Эй! Убери от меня руки, приятель. В чем секрет, комиссар?! Что вы пытаетесь скрыть?",107,w,BANK:2B1B18BD
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,"Отряд 26, доложить.",19,w,BANK:14B2F384
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,"Отряд 71 докладывает об ограблении на бульваре Уэйн. Повторяю, ограбление на бульваре Уэйн.",91,w,BANK:350E080E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,"Всем отрядам, доложить о местонахождении.",41,w,BANK:22A548A8
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,В мэрии подозрение на драку.,28,w,BANK:0C5093CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,Стадо теперь блокирует дорогу возле Больницы Готема.,52,w,BANK:24E1EC7A
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,"Вас понял, отряд 963. Подтвердите свой адрес.",45,w,BANK:0409DB0B
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,"Диспетчер, сопровождаю объект на участке. Высылайте подкрепление.",65,w,BANK:3D4F5DEB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,"Огнестрел. Ранен офицер, ранен офицер! Нужно подкрепление!",58,w,BANK:2770E379
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,Возможные внутренние беспорядки на моем участке. Преследую подозреваемого по 5-й и главной.,91,w,BANK:28F36511
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,"Подозреваемый ранен. Повторяю, подозреваемый ранен.",51,w,BANK:21475985
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,Где мое подкрепление?,21,w,BANK:3BAC42EA
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,"Диспетчер, тут кот на дереве застрял. Хозяин устроил сцену. Жду указаний.",73,w,BANK:29F29D09
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,"Диспетчер, на перекрестке Миллера крупная авария. Прошу выслать аварийные группы как можно быстрее.",99,w,BANK:1E77C364
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,1,Возле Миллера заблокирована дорога.,35,w,BANK:1E77C364
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,"Да что мы вообще здесь делаем? Охраняем чертов выключатель. Я думал, это секретное место. Да кто вообще сюда пойдет?",116,w,BANK:165A3656
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,Бэтмен?,7,w,BANK:2F8FF7CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,"Ага, точно. А разве эту штуку не невозможно взломать?",53,w,BANK:2B3F810E
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,1,"А еще, я слышал,что после смерти Джокера, его почти не видно. Похоже, он чувствует себя виноватым.",98,w,BANK:2B3F810E
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,"Думаешь, Джокера убил он?",25,w,BANK:030C5B3D
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,Неа. Стиль не его.,18,w,BANK:21C9ACFE
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,Все меняется. Они же друзьями не были.,38,w,BANK:2E87BF22
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,"Верно. Но это не объясняет, почему мы застряли здесь, охраняя выключатель для Куинн.",84,w,BANK:37F9C2F2
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,"Я вот считаю, что мы это делаем затем, чтобы она нам головы не прострелила. Или еще хуже.",89,w,BANK:0D71FC57
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,Хорошая причина.,16,w,BANK:3C5FD40E
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,Куда делись полицейские?,24,w,BANK:1212B290
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,Харли велела их переместить.,28,w,BANK:22BAA75A
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,Куда?,5,w,BANK:277D87DE
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,Сам знаешь куда.,16,w,BANK:0E97E355
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,"Ах, на секретную...",19,w,BANK:27E5B980
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,"Заткнись, идиот.",16,w,BANK:377050A2
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,Что?,4,w,BANK:151C26FA
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,О ней ведь никто не должен знать. Подумай сам.,46,w,BANK:3C20D42F
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,1,"Что если кто-то подслушивает через микрофон или вообще сам Бэтмен слушает? Хочешь сам сказать Харли, что напортачил?",116,w,BANK:3C20D42F
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,"Думаешь, Бэтмен здесь?",22,w,BANK:2854B805
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,Может быть. Кто знает?,22,w,BANK:1E682185
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,"Не я. Я слышал, он переметнулся на темную сторону после смерти Джокера.",71,w,BANK:02DEAF0D
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,"То есть, убив его.",18,w,BANK:0691EB22
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,Наверняка знать нельзя. Бэтмен ведь не убийца.,46,w,BANK:3914C499
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,Я был там. Бэтмен вышел из кинотеатра с боссом на руках.,56,w,BANK:2491FF26
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,"И выглядел виноватым, как по мне.",33,w,BANK:35083189
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,Харли просто сломалась. С тех пор сама не своя.,47,w,BANK:34DB0EF8
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,"Я все равно не думаю, что его убил Бэтмен.",42,w,BANK:09C374C6
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,"Неважно, что думаешь ты. Харли захватила полицейских, сейчас она невменяема.",76,w,BANK:37B49E20
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,1,"Я рад, что ей есть на ком это выместить. Понимаешь, о чем я?",60,w,BANK:37B49E20
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,Вы в безопасности.,18,w,BANK:12B43753
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,Как же я рад вас видеть.,24,w,BANK:26AFADEC
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,Что случилось? Где остальные?,29,w,BANK:1534C01D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,"Мы попали в засаду. Нас вытащили со сталелитейного завода и побили. Эти ублюдки утащили остальных, а меня сюда бросили.",119,w,BANK:37369E06
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,Я их найду. Ждите здесь. Спрячьтесь.,36,w,BANK:07B2E7F0
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,Вы в порядке? Не хотите говорить? Ничего. Я здесь подожду.,58,w,BANK:028C027B
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,"Спасибо. Я уж думал, они меня убьют.",36,w,BANK:0482A72D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,Вы спасли мне жизнь.,20,w,BANK:07FE75A9
+Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,Там один из полицейских.,24,w,BANK:39F3C3CB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,Теперь-то вы пожалели.,22,w,BANK:173F1F2D
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,"Давай, Бэтмен! Надери им задницы!",33,w,BANK:137A8FFB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,Он вас ранил?,13,w,BANK:1B1EEDA5
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,"Что теперь скажете? Ах, что случилось? Вам больно?",50,w,BANK:026A5C43
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,"Давай, опусти меня!",19,w,BANK:337F5B1F
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,Чего ты ждешь! Опусти меня!,27,w,BANK:2D9F147D
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,На помощь!,10,w,BANK:38A649DD
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,Помогите!,9,w,BANK:1187B834
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,"Кто-нибудь, помогите!",21,w,BANK:1C6E80D0
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,Пожалуйста!,11,w,BANK:1C2A38AD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,"Это Вики Вэйл с репортажем из забракованной зоны Аркхэм Сити, которая снова в хаосе,",84,w,BANK:15874FFA
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,1,"по прошествии нескольких недель после судьбоносных событий, потрясших весь Готэм.",81,w,BANK:15874FFA
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,"Несколько минут назад я видела, как сам Бэтмен разговаривал с комиссаром полиции Гордоном. Что же они обсуждали?",112,w,BANK:17965418
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,"До нас дошли сведения, что несколько офицеров полиции в зданиях Аркхэма. Очевидно, в этом замешана Харли Куинн.",111,w,BANK:3D36FDBD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,"Куинн переместили из Аркхэм Сити в ту ночь, когда умер ее парень Джокер.",72,w,BANK:08081B7B
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,1,"По заключениям психиатров, она находилась, цитирую врача: ""в состоянии потери рассудка"".",88,w,BANK:08081B7B
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,Три дня назад Куинн сбежала из изолятора временного содержания.,63,w,BANK:314BBE90
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,1,"Судя по всему, сейчас она находится прямо за моей спиной. Вернемся в студию.",76,w,BANK:314BBE90
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,Пожалуйста. В этом нет необходимости.,37,w,BANK:2F90ECCB
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,"Конечно, нет. Но это нас не остановит. Ты представляешь, как трудно быть приспешником?",86,w,BANK:05CA77CC
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,1,Слушать приказы сумасшедшего и выполнять их беспрекословно?,59,w,BANK:05CA77CC
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,"Ага. Думаешь, мне нравится, когда на меня орет эта чокнутая?",60,w,BANK:3725902B
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,"Точно. Это трудно. Но не так трудно, как сидеть на заднице и есть пончики. Вот это действительно трудно.",104,w,BANK:0B450535
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,Поэтому нам нравится расслабиться за игрой.,43,w,BANK:2834A733
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,"Сначала мы думали сыграть в ""прикрепи трупу хвост"", но потом появилась другая идея.",83,w,BANK:361BAA7F
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,Пришло время пиньяты!,21,w,BANK:24E79A6A
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,Только не это! Помогите!,24,w,BANK:3750B565
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,"Я хочу видеть, что у тебя внутри, и если это не конфеты, я буду жутко разочарован.",82,w,BANK:1629885F
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,У Бэтмена кончается время. Нужно быстро его оттуда вытаскивать.,63,w,BANK:0C5667F3
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,"Там, где заперт Бэтмен, кончается воздух. Мне надо торопиться.",62,w,BANK:031CFB12
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,Стекло не бьется. Нужно найти другой способ его спасти.,55,w,BANK:3014EA0A
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,Стекло слишком толстое. Надо найти иной способ освободить Бэтмена.,66,w,BANK:069E7236
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,Дверь заперта. Нужно найти другую дорогу.,41,w,BANK:30AA31F8
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,Здесь мне не пройти. Дверь заварили.,36,w,BANK:295EF354
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,"Бэтмен должен быть поблизости, надо продолжать поиски.",54,w,BANK:1017353B
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,"Бэтмену нужна помощь, если он еще жив. Наверно, Харли забрала его приспособления.",81,w,BANK:2533D6BD
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,"Защитная система не позволила бандитам воспользоваться его поясом. Надеюсь, он рядом. Надо его найти.",101,w,BANK:266ED4C5
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,Надо найти Бэтмена.,19,w,BANK:3C6E7E7D
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,Где он? Бэтмен должен быть где-то здесь.,40,w,BANK:32AF05EE
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,"Ну же, Брюс, где же ты?",23,w,BANK:0E82616B
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,"Проклятье. Он заключен там. Похоже, он в медитативном состоянии. У меня мало времени, у него воздух кончается.",110,w,BANK:12CAF644
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,"Поступай так, как поступил бы Бэтмен. Не уходи без поиска улик.",63,w,BANK:1D337C46
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,"Надо найти Харли Куинн, или Бэтмен там задохнется.",50,w,BANK:2865CB40
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,"Харли воздвигла что-то вроде памятника Джокеру, и он не дает мне попасть к Бэтмену.",83,w,BANK:3E5DC667
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,"Похоже, это панель управления статуей. Бэтмен там умрет, если я ключ не найду. Наверно, надо найти Харли Куинн и спросить ее.",125,w,BANK:30B589E8
+Speech_PDLC_SEQ_BM_HQ_END_01,0,Дай сюда!,9,w,BANK:0A314C7F
+Speech_PDLC_SEQ_BM_HQ_END_02,0,"Возьми, тугодум. Ничем... тебе... не поможет.",45,w,BANK:2FAD761F
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,Ты в безопасности.,18,w,BANK:01B03902
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,"Вряд ли, Мышонок.",17,w,BANK:20A278AF
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,Пришло время мертвых копов!,27,w,BANK:08406F3D
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,Больно? Какая жалость!,22,w,BANK:34F2EA76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,"Давайте, мальчики.",18,w,BANK:06E890F9
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,Что он делает?,14,w,BANK:33A05E76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,"Быстрее, идиоты.",16,w,BANK:10C7185B
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,"Давай, не зли Харли.",20,w,BANK:30FECD61
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,Я его нашел.,12,w,BANK:1BCD3404
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,Слава Богу. Он цел?,19,w,BANK:1DA9F40B
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,Куинн его заточила.,19,w,BANK:176AAA50
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,Мы достанем его оттуда.,23,w,BANK:1D1AEC68
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,"Глядя на это место, я понимаю, что ей хуже, чем мы думали. Обыщу тут все и попробую придумать, как его спасти.",110,w,BANK:0252C9E2
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,Отцепись от меня!,17,w,BANK:158889B1
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,Ключ!,5,w,BANK:2DC3929E
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,"Тебе его не найти, тугодум!",27,w,BANK:184BA914
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,Правда?,7,w,BANK:15B780DA
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,Нет! Он мой! Отпусти меня!,26,w,BANK:35A2F643
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,Как скажешь.,12,w,BANK:2AB8913B
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,Что так долго?,14,w,BANK:17355C0D
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,"Никогда не слышал про ""спасибо""?",32,w,BANK:19415E84
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,Что случилось с полицейскими?,29,w,BANK:02A75DC0
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,"Наверно, нет.",13,w,BANK:15BDA29C
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,"Не волнуйся о них, Мышонок. Они скоро умрут. Ах да, ты тоже!",60,w,BANK:355264BC
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,Спасай полицейских. Я разберусь с бомбами.,42,w,BANK:1B19F083
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,"Попробуйте, неудачники.",23,w,BANK:3D0FD282
+Speech_PDLC_THUG1_Random_COLD_01,0,Все еще здесь. Все еще зад отмораживаю.,39,w,BANK:0074BE4E
+Speech_PDLC_THUG1_Random_COLD_02,0,Разве нельзя уже закончить и убраться к черту из Аркхэм Сити? Я тут замерзаю.,77,w,BANK:2FDC3CD5
+Speech_PDLC_THUG1_Random_COLD_03,0,"Как должна упасть температура, чтобы нам выдали пальто?",55,w,BANK:0934BECD
+Speech_PDLC_THUG1_Random_COPS_01,0,"Так или иначе, этим копам не жить.",34,w,BANK:304ACA74
+Speech_PDLC_THUG1_Random_COPS_02,0,"Никогда копов не любил. Надеюсь, Харли им наподдаст.",52,w,BANK:3E3CE867
+Speech_PDLC_THUG1_Random_COPS_03,0,Почему мне нельзя прикончить одну из этих свиней?,49,w,BANK:10DF5D97
+Speech_PDLC_THUG1_Random_STUFF_01,0,Бэтмен не осмелился здесь показаться.,37,w,BANK:351AA3B4
+Speech_PDLC_THUG1_Random_STUFF_02,0,"Мне все равно, что говорят. Я знаю, что Бэтмен убил Джокера. Я просто знаю.",75,w,BANK:12E784F4
+Speech_PDLC_THUG1_Random_STUFF_03,0,"Ну же, Харли. Кончай свиней и уходим отсюда.",44,w,BANK:29ACCF53
+Speech_PDLC_THUG1_Random_STUFF_04,0,"Интересно, Харли будет с кем-то встречаться?",44,w,BANK:09D63499
+Speech_PDLC_THUG1_Random_STUFF_05,0,"Вот увижу Бэтмена, Робина или еще кого-то хорошего, пущу пулю между глаз.",73,w,BANK:1DA14AC2
+Speech_PDLC_THUG1_Random_STUFF_06,0,Мне не терпится убраться отсюда раз и навсегда.,47,w,BANK:053A90E8
+Speech_PDLC_THUG2_Random_COLD_01,0,"Здесь холодно, как в аду.",25,w,BANK:00E177A6
+Speech_PDLC_THUG2_Random_COLD_02,0,"От Харли бы кусок отвалился, если б она нам теплые вещи выдала?",63,w,BANK:14763E79
+Speech_PDLC_THUG2_Random_COLD_03,0,Мне надоело отмораживать зад ради этой женщины.,47,w,BANK:33C99941
+Speech_PDLC_THUG2_Random_COPS_01,0,Почему нельзя просто порешить копов и убраться отсюда?,54,w,BANK:2FA96EF8
+Speech_PDLC_THUG2_Random_COPS_02,0,Этим тупым копам вообще не надо было нам попадаться. Сами виноваты.,67,w,BANK:3878830B
+Speech_PDLC_THUG2_Random_COPS_03,0,"Гордон ведь не такой дурак, чтобы послать на смерть еще больше копов.",69,w,BANK:29CE9004
+Speech_PDLC_THUG2_Random_STUFF_01,0,У меня плохое предчувствие.,27,w,BANK:243705C8
+Speech_PDLC_THUG2_Random_STUFF_02,0,Харли все еще безумствует. Ни за что не буду ее злить.,54,w,BANK:1EEA5D99
+Speech_PDLC_THUG2_Random_STUFF_03,0,"По-моему, Харли должна была пойти к врачу, а не маяться этой идиотской местью.",78,w,BANK:113D4C7A
+Speech_PDLC_THUG2_Random_STUFF_04,0,"Эй, кажется я нашел кусочек Стрейнджа. Это его ухо? Неа, просто кусок тухлого мяса.",83,w,BANK:1E7ABF81
+Speech_PDLC_THUG2_Random_STUFF_05,0,Я убираюсь отсюда при первой возможности.,41,w,BANK:2CB893CA
+Speech_PDLC_THUG2_Random_STUFF_06,0,"До сих пор не верится, что Джокер мертв. Нечестно это.",54,w,BANK:0046BBE0
+Speech_PDLC_THUG3_Random_COLD_01,0,Этой чокнутой никогда в голову не приходило сделать костюмы потеплее?,69,w,BANK:0834351B
+Speech_PDLC_THUG3_Random_COLD_02,0,Так холодно.,12,w,BANK:3D1AD060
+Speech_PDLC_THUG3_Random_COLD_03,0,Почему здесь всегда так адски холодно?,38,w,BANK:1AC769D7
+Speech_PDLC_THUG3_Random_COPS_01,0,Эти копы - просто приманка для Бэтмена.,39,w,BANK:184CF027
+Speech_PDLC_THUG3_Random_COPS_02,0,"Харли, наверно, уже убила тех копов.",36,w,BANK:38D5F652
+Speech_PDLC_THUG3_Random_COPS_03,0,"Если коп настолько туп, чтобы пойти в Аркхэм Сити, он заслужил все эти пытки.",77,w,BANK:0526CD6F
+Speech_PDLC_THUG3_Random_STUFF_01,0,Харли совсем тронулась после смерти Джокера.,44,w,BANK:3DE298D1
+Speech_PDLC_THUG3_Random_STUFF_02,0,"Не верится, что Вики Вэйл все еще ведет репортажи отсюда.",57,w,BANK:02BB68D6
+Speech_PDLC_THUG3_Random_STUFF_03,0,"Интересно, тут есть другие злодеи? Или всех перевели?",53,w,BANK:18B9E447
+Speech_PDLC_THUG3_Random_STUFF_04,0,"Ненавижу это место. Чем быстрее выберусь, тем лучше.",52,w,BANK:330D0CC4
+Speech_PDLC_THUG3_Random_STUFF_05,0,Джокер не мог умереть. Я просто в это не верю.,46,w,BANK:2605E85A
+Speech_PDLC_THUG3_Random_STUFF_06,0,Джокер непростой сукин сын. Он не умер. Это был Глиноликий или какой-то манекен. Должен был быть.,97,w,BANK:3D0B88C8
+Speech_PDLC_THUG5_Random_COLD_01,0,Собачий холод.,14,w,BANK:2B04D935
+Speech_PDLC_THUG5_Random_COLD_02,0,"Если еще тут посижу, точно себе что-нибудь отморожу, или того хуже.",67,w,BANK:1043B020
+Speech_PDLC_THUG5_Random_COLD_03,0,"Уже лето? Нет, опять этот проклятый снег.",41,w,BANK:3EB8455B
+Speech_PDLC_THUG5_Random_COPS_01,0,Почему мне ни разу не удалось убить копа?,41,w,BANK:3873EA3A
+Speech_PDLC_THUG5_Random_COPS_02,0,"Странно, что Харли так долго оставляет копов в живых.",53,w,BANK:30295381
+Speech_PDLC_THUG5_Random_COPS_03,0,Харли просто спятила. У копов нет ни шанса.,43,w,BANK:3E2CB171
+Speech_PDLC_THUG5_Random_STUFF_01,0,Что я здесь делаю?,18,w,BANK:058C4EA4
+Speech_PDLC_THUG5_Random_STUFF_02,0,Аркхэм Сити. Все такая же дыра.,31,w,BANK:12F4C754
+Speech_PDLC_THUG5_Random_STUFF_03,0,"Здесь полно плохих воспоминаний. Напоминает мне о том, как Бэтмен вынес тело Джокера.",85,w,BANK:13DB6C8E
+Speech_PDLC_THUG5_Random_STUFF_04,0,Харли всерьез взялась за Бэтса.,31,w,BANK:205D3966
+Speech_PDLC_THUG5_Random_STUFF_05,0,"Интересно, что случилось с Фризом?",34,w,BANK:029FE9A0
+Speech_PDLC_THUG5_Random_STUFF_06,0,"Кто бы мог подумать, что Брюс Уэйн уйдет отсюда живым?",54,w,BANK:0DB44F68
 Speech_PRED_COPTER_BATMAN_Killed_01,0,"Цель поражена. Повторяю, Бэтмен выбыл.",38,w,INT:690D7005:0
 Speech_PRED_COPTER_BATMAN_Killed_02,0,Цель поражена. Бэтмен мертв.,28,w,INT:690D7005:2
 Speech_PRED_COPTER_BATMAN_Killed_03,0,Бэтмен убит. Цель мертва.,25,w,INT:690D7005:4
@@ -3715,9 +3715,9 @@ Speech_PRED_J_Automated_Nervous_CH7_steelext_03,0,"Мне нужно еще не
 Speech_PRED_J_Automated_Nervous_CH7_steelext_03,1,"Только Харли пропустите, когда она придет.",42,w,INT:A63A84B3:22
 Speech_PRED_J_Automated_Nervous_CH7_steelext_04,0,"Ему мимо всех вас не проскользнуть. Некоторые из вас - да что там, почти все - могут разжиться синяками разной степени тяжести, но я уверен,",140,w,INT:A63A84B3:23
 Speech_PRED_J_Automated_Nervous_CH7_steelext_04,1,"что хотя бы кто-то протянет достаточно долго, чтобы засадить пулю Бэтсу в голову.",81,w,INT:A63A84B3:23
-Speech_PRED_J_Automated_Nervous_GCPD_01,0,"Я очень надеюсь, что вы меня не подведете, мальчики. А если подведете, то я не буду сердиться. Я-то уже буду мертв, а вот Харли...",130,w,
-Speech_PRED_J_Automated_Nervous_GCPD_01,1,"очень, очень расстроится. Точно говорю - вам это не понравится.",63,w,
-Speech_PRED_J_Automated_Nervous_GCPD_02,0,Лучше бы Бэтмену не попадать в полицию перед Харли.,51,w,
+Speech_PRED_J_Automated_Nervous_GCPD_01,0,"Я очень надеюсь, что вы меня не подведете, мальчики. А если подведете, то я не буду сердиться. Я-то уже буду мертв, а вот Харли...",130,w,BANK:083376BF
+Speech_PRED_J_Automated_Nervous_GCPD_01,1,"очень, очень расстроится. Точно говорю - вам это не понравится.",63,w,BANK:083376BF
+Speech_PRED_J_Automated_Nervous_GCPD_02,0,Лучше бы Бэтмену не попадать в полицию перед Харли.,51,w,BANK:21C79A7C
 Speech_PRED_J_Automated_Nervous_GCPD_03,0,"Очень хочу увидеть, кого из вас, неудачников, Бэтмен уделает первым. Ну-ка, эни, бени, раба!",92,w,INT:A63A84B3:24
 Speech_PRED_J_Automated_Nervous_Male,0,Он вас выставляет идиотами! А это моя работа!,45,w,INT:A63A84B3:28
 Speech_PRED_J_Automated_Nervous_Nervous_train_01,0,"Найдите его. Моя жизнь от этого зависит. А значит, и ваши!",58,w,INT:A63A84B3:13
@@ -3824,7 +3824,7 @@ Speech_PRED_PENG_Automated_Nervous_5,0,Я очень и очень расстр�
 Speech_PRED_PENG_Automated_Nervous_6,0,"Остановите его! Сейчас от вас меньше толку, чем от девчонок!",60,w,INT:A4A15205:3
 Speech_PRED_PENG_Automated_NumDownFive,0,"Пятерым крышка. Это нехорошо выглядит, мальчики.",48,w,INT:A4A15205:8
 Speech_PRED_PENG_Automated_NumDownFour,0,Четверым конец. Четверым? Кому-то смешно?,41,w,INT:A4A15205:30
-Speech_PRED_PENG_Automated_NumDownOne,0,"Минус один! Это очень плохо, слышите! Но я все равно уверен, что остальные постараются меня порадовать.",103,w,
+Speech_PRED_PENG_Automated_NumDownOne,0,"Минус один! Это очень плохо, слышите! Но я все равно уверен, что остальные постараются меня порадовать.",103,w,BANK:0B71DB72
 Speech_PRED_PENG_Automated_NumDownThree,0,"Я требую, чтобы его нашли! Он отключил уже троих из вас!",56,w,INT:A4A15205:40
 Speech_PRED_PENG_Automated_NumDownThree_2,0,"Трое готовы! Если он не доберется до остальных, то лучше бегите, потому что тогда с вами разберусь я! Раз и навсегда!",117,w,INT:A4A15205:2
 Speech_PRED_PENG_Automated_NumDownTwo,0,"Не такого я от вас ожидал. У меня пропало уже двое наемников, а Бэтмен до сих пор не пойман.",92,w,INT:A4A15205:39
@@ -3957,7 +3957,7 @@ Speech_PRED_STRANGE_See_Batman_02,0,Он вот там! Там Бэтмен!,23,
 Speech_PRED_STRANGE_See_Batman_03,0,Вы ослепли? Вот же Бэтмен!,26,w,INT:B3CC4EAE:4
 Speech_PRED_STRANGE_See_Batman_04,0,Вот же Бэтмен!,14,w,INT:B3CC4EAE:0
 Speech_PRED_STRANGE_See_Batman_05,0,Бэтмен в комнате!,17,w,INT:B3CC4EAE:2
-Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,"Вы не победили. Вы вообще не можете победить меня. Я, Хьюго Стрейндж - ваш преемник. Я спас Готэм.",98,w,
+Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,"Вы не победили. Вы вообще не можете победить меня. Я, Хьюго Стрейндж - ваш преемник. Я спас Готэм.",98,w,BANK:1C3F8264
 Speech_PRED_STRANGE_Strange_to_Tyger_01,0,"Сегодня знаменательный день. Протокол 10 действует, и Бэтмен скоро будет мертв.",79,w,INT:D3C582B5:5
 Speech_PRED_STRANGE_Strange_to_Tyger_02,0,Не недооценивайте Бэтмена. Он попытается проникнуть сюда. Он попробует вас одолеть. Не дайте ему это сделать.,109,w,INT:D3C582B5:7
 Speech_PRED_STRANGE_Strange_to_Tyger_03,0,Мы видим зарю новой эры для Готэма.,35,w,INT:D3C582B5:1
@@ -4341,9 +4341,9 @@ Speech_PRED_THUG1_FULL_Terrified_T179,0,"О, черт, заложник проп
 Speech_PRED_THUG1_FULL_Terrified_T180,0,"Куда могли деться два заложника? О, босс меня за это убьет.",59,w,INT:C125723E:43
 Speech_PRED_THUG1_FULL_Terrified_T181,0,Троих не хватает? Босс меня убьет.,34,w,INT:C125723E:42
 Speech_PRED_THUG1_FULL_Terrified_T182_01,0,"Не подходи, а то сучке конец!",29,w,INT:C125723E:80
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,"Оружие, черт, заклинило.",24,w,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,Да что с этой чертовой пушкой?,30,w,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,"Давай, что с тобой? Работай, черт тебя побери.",46,w,
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,"Оружие, черт, заклинило.",24,w,BANK:3843B96D
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,Да что с этой чертовой пушкой?,30,w,BANK:0977CFED
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,"Давай, что с тобой? Работай, черт тебя побери.",46,w,BANK:3856B639
 Speech_PRED_THUG1_Generic_G001,0,...,3,a,INT:60609B3D:15
 Speech_PRED_THUG1_Generic_G002,0,Отвали!,7,w,INT:60609B3D:11
 Speech_PRED_THUG1_Generic_G002_01,0,На помощь! Кто-нибудь!,22,w,INT:60609B3D:5
@@ -4366,7 +4366,7 @@ Speech_PRED_THUG1_Generic_G011_01,0,Нужно найти ее! Ищите да�
 Speech_PRED_THUG1_Generic_G012,0,Не стреляй! Не стреляй!,23,w,INT:60609B3D:2
 Speech_PRED_THUG1_Generic_G012_01,0,Мы ничего не сделали! Не стреляй!,33,w,INT:60609B3D:7
 Speech_PRED_THUG1_Generic_G012_02,0,Пожалуйста! Не стреляй в нас!,29,w,INT:60609B3D:8
-Speech_PRED_THUG1_Nervous_Confident_C001_01,0,Что?,4,w,
+Speech_PRED_THUG1_Nervous_Confident_C001_01,0,Что?,4,w,BANK:399F192C
 Speech_PRED_THUG1_Nervous_N001,0,Не нравится мне это.,20,w,INT:FE9963E8:78
 Speech_PRED_THUG1_Nervous_N001_01,0,"Что здесь происходит? Я думал, у нас все под контролем.",55,w,INT:FE9963E8:73
 Speech_PRED_THUG1_Nervous_N001_02,0,Какого черта здесь происходит?,30,w,INT:FE9963E8:59
@@ -4900,9 +4900,9 @@ Speech_PRED_THUG8_FULL_Terrified_T179_01,0,Черт. Мы потеряли за�
 Speech_PRED_THUG8_FULL_Terrified_T180,0,Куда пропали два заложника?,27,w,INT:59BD7319:69
 Speech_PRED_THUG8_FULL_Terrified_T181,0,"Было ведь три заложника, да? А теперь - ни одного.",50,w,INT:59BD7319:0
 Speech_PRED_THUG8_FULL_Terrified_T182_01,0,"Не подходи, или я проделаю дыру в ее голове!",44,w,INT:76550AEB
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,Чертова пушка. Да в чем дело?,29,w,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,Да что с этой чертовой пушкой?,30,w,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,"Давай, работай, черт побери! Работай!",37,w,
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,Чертова пушка. Да в чем дело?,29,w,BANK:00E000F3
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,Да что с этой чертовой пушкой?,30,w,BANK:2CC2015B
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,"Давай, работай, черт побери! Работай!",37,w,BANK:2349EB0A
 Speech_PRED_THUG8_Generic_G001,0,...,3,a,INT:6886C1E8:10
 Speech_PRED_THUG8_Generic_G002,0,Отвали!,7,w,INT:6886C1E8:3
 Speech_PRED_THUG8_Generic_G002_01,0,На помощь! Кто-нибудь!,22,w,INT:6886C1E8:13
@@ -4923,7 +4923,7 @@ Speech_PRED_THUG8_Generic_G010_01,0,Мы должны найти его. НЕМ�
 Speech_PRED_THUG8_Generic_G011,0,Найти ее СЕЙЧАС ЖЕ!,19,w,INT:6886C1E8:6
 Speech_PRED_THUG8_Generic_G011_01,0,Нужно найти ее! Ищите дальше!,29,w,INT:6886C1E8:17
 Speech_PRED_THUG8_Generic_G012,0,Не стреляй! Не стреляй!,23,w,INT:6886C1E8:9
-Speech_PRED_THUG8_Nervous_Confident_C001_01,0,Что?,4,w,
+Speech_PRED_THUG8_Nervous_Confident_C001_01,0,Что?,4,w,BANK:18047197
 Speech_PRED_THUG8_Nervous_N001,0,Не нравится мне это.,20,w,INT:1BE7C29D:61
 Speech_PRED_THUG8_Nervous_N001_01,0,"Что здесь происходит? Я думал, у нас все под контролем.",55,w,INT:1BE7C29D:76
 Speech_PRED_THUG8_Nervous_N001_02,0,Какого черта здесь происходит?,30,w,INT:1BE7C29D:132
@@ -5102,8 +5102,8 @@ Speech_PRED_TYGER1_Nervous_N012_01,0,Прорыв!,7,w,INT:1072F84F:57
 Speech_PRED_TYGER1_Nervous_N016_01,0,А?,2,w,INT:1072F84F:39
 Speech_PRED_TYGER1_Nervous_N017_01,0,Ты сдохнешь!,12,w,INT:1072F84F:77
 Speech_PRED_TYGER1_Nervous_N018_01,0,Цель движется над нами!,23,w,INT:1072F84F:10
-Speech_PRED_TYGER1_Nervous_N020_01,0,Цель исчезла.,13,w,
-Speech_PRED_TYGER1_Nervous_N020_02,0,Визуальный контакт потерян.,27,w,
+Speech_PRED_TYGER1_Nervous_N020_01,0,Цель исчезла.,13,w,BANK:0D7355F1
+Speech_PRED_TYGER1_Nervous_N020_02,0,Визуальный контакт потерян.,27,w,BANK:2D5B41C9
 Speech_PRED_TYGER1_Nervous_N022_01,0,Перезаряжаю.,12,w,INT:1072F84F:0
 Speech_PRED_TYGER1_Nervous_N023_01,0,"Цель здесь, надо мной.",22,w,INT:1072F84F:19
 Speech_PRED_TYGER1_Nervous_N025_01,0,Контакт. Вперед.,16,w,INT:1072F84F:78
@@ -5248,8 +5248,8 @@ Speech_PRED_TYGER2_Nervous_N012_01,0,Прорыв!,7,w,INT:6B4A49B4:8
 Speech_PRED_TYGER2_Nervous_N016_01,0,А?,2,w,INT:6B4A49B4:29
 Speech_PRED_TYGER2_Nervous_N017_01,0,Ты сдохнешь!,12,w,INT:6B4A49B4:33
 Speech_PRED_TYGER2_Nervous_N018_01,0,Цель движется над нами!,23,w,INT:6B4A49B4:64
-Speech_PRED_TYGER2_Nervous_N020_01,0,Цель исчезла.,13,w,
-Speech_PRED_TYGER2_Nervous_N020_02,0,Визуальный контакт потерян.,27,w,
+Speech_PRED_TYGER2_Nervous_N020_01,0,Цель исчезла.,13,w,BANK:013E8A3B
+Speech_PRED_TYGER2_Nervous_N020_02,0,Визуальный контакт потерян.,27,w,BANK:2E76A8FA
 Speech_PRED_TYGER2_Nervous_N022_01,0,Перезаряжаю.,12,w,INT:6B4A49B4:9
 Speech_PRED_TYGER2_Nervous_N023_01,0,"Цель здесь, надо мной.",22,w,INT:6B4A49B4:111
 Speech_PRED_TYGER2_Nervous_N025_01,0,Контакт. Вперед.,16,w,INT:6B4A49B4:11
@@ -5640,7 +5640,7 @@ Speech_RIDDLER_R2_Hostage_scream_at_BM_02,0,"Он безумен, Бэтмен! 
 Speech_RIDDLER_R2_Hostage_screams_01,0,Вытащи меня отсюда!,19,w,INT:714AE534:2
 Speech_RIDDLER_R2_Hostage_screams_02,0,Помогите!,9,w,INT:714AE534:0
 Speech_RIDDLER_R2_Hostage_screams_03,0,На помощь!,10,w,INT:714AE534:1
-Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,"Выбирай же, Бэтмен.",19,w,
+Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,"Выбирай же, Бэтмен.",19,w,BANK:0249E644
 Speech_RIDDLER_R2_Post_hostage_save_idles_01,0,"Запомни код. 8-6-0, 1-2-0.",26,w,INT:85347B3C:2
 Speech_RIDDLER_R2_Post_hostage_save_idles_02,0,"Я помню Нигму еще со времен лечебницы. Он всегда считал себя лучше остальных. Надеюсь, ты собираешься надрать ему задницу.",122,w,INT:85347B3C:0
 Speech_RIDDLER_R2_Post_hostage_save_idles_03,0,"Спасибо, что помог мне.",23,w,INT:85347B3C:1
@@ -5822,10 +5822,10 @@ Speech_RIDDLER_R_Cheat_Cheat,0,"Это мухлевание! Однако, я н
 Speech_RIDDLER_R_Cheat_Cheat_2,0,"Вижу, ты решил прибегнуть к обману чтобы решить мою загадку. Хотя, расстраиваться не стоит - такой исход был",108,w,
 Speech_RIDDLER_R_Cheat_Cheat_2,1,более чем предсказуем.,22,w,
 Speech_RIDDLER_R_Cheat_Cheat_3,0,"Обманщики долго не живут, Темный Рыцарь. Вспомни об этом, когда я тебя сделаю.",78,w,
-Speech_RIDDLER_R_Cheat_Cheat__2,0,"Вижу, ты решил прибегнуть к обману чтобы решить мою загадку. Хотя, расстраиваться не стоит - такой исход был более чем предсказуем.",131,w,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,"Ты действительно думал, что мне надоело, Бэтмен? Так и есть. Я знаю все твои потенциальные ходы задолго до того,",112,w,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,1,как они зародятся в результате твоих примитивных синаптических реакций.,71,w,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,"Ты действительно думал, что сможешь разгадать мою головоломку?",62,w,
+Speech_RIDDLER_R_Cheat_Cheat__2,0,"Вижу, ты решил прибегнуть к обману чтобы решить мою загадку. Хотя, расстраиваться не стоит - такой исход был более чем предсказуем.",131,w,BANK:1E3D3796
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,"Ты действительно думал, что мне надоело, Бэтмен? Так и есть. Я знаю все твои потенциальные ходы задолго до того,",112,w,BANK:2B16D548
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,1,как они зародятся в результате твоих примитивных синаптических реакций.,71,w,BANK:2B16D548
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,"Ты действительно думал, что сможешь разгадать мою головоломку?",62,w,BANK:359D6351
 Speech_RIDDLER_R_Count_down2_01,0,Три...,6,w,INT:B7EA52E2:2
 Speech_RIDDLER_R_Count_down2_02,0,Два...,6,w,INT:B7EA52E2:3
 Speech_RIDDLER_R_Count_down2_03,0,Один...,7,w,INT:B7EA52E2:1
@@ -5902,7 +5902,7 @@ Speech_RIDDLES_CAMEO_DONOTUSE_59,0,Где еще найти такой вид н
 Speech_RIDDLES_CAMEO_DONOTUSE_60,0,"Преступность - глобальная проблема. Тебе с ней не справиться, Бэтмен.",69,w,INT:B52CC069:18
 Speech_RIDDLES_CAMEO_DONOTUSE_61,0,Много об этом читал! Вот такое поколение подрастает!,52,w,INT:B52CC069:5
 Speech_RIDDLES_CAMEO_DONOTUSE_62,0,"Опасен ли еще Зсасз? Звоните, узнавайте!",40,w,INT:B52CC069:27
-Speech_RIDDLES_CAMEO_DONOTUSE_63,0,Ответ на этот вопрос можно получить лишь взглянув на него с необычной точки зрения. Но сможешь ли ты туда забраться?,116,w,
+Speech_RIDDLES_CAMEO_DONOTUSE_63,0,Ответ на этот вопрос можно получить лишь взглянув на него с необычной точки зрения. Но сможешь ли ты туда забраться?,116,w,BANK:0A808E53
 Speech_SEQUENCE_CAT_GOTO_IVY_01,0,Алло! Плющ? Ты здесь?,21,w,
 Speech_SEQUENCE_CAT_GOTO_IVY_02,0,Ты не должна была приходить!,28,w,INT:2AD031D1:2
 Speech_SEQUENCE_CAT_GOTO_IVY_04,0,"Ой, да ладно! Ты же не будешь всю жизнь на меня дуться, а?",58,w,INT:2AD031D1:9
@@ -5931,7 +5931,7 @@ Speech_SEQUENCE_CATsaveBAT_03,0,"Подумала, что тебе пригод�
 Speech_SEQUENCE_CATsaveBAT_04,0,"Ты права. Кажется, я ноготь сломал.",35,w,INT:4CFEAD20:5
 Speech_SEQUENCE_CATsaveBAT_05alt,0,"Ты продолжай быть серьезным, а язвить буду я.",45,w,INT:4CFEAD20:1
 Speech_SEQUENCE_CATsaveBAT_06,0,"Ну, теперь мы знаем, что такое Протокол 10. Если ты собираешься его остановить, то лучше поторопиться.",102,w,INT:4CFEAD20:3
-Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,Это всего лишь я.,17,w,
+Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,Это всего лишь я.,17,w,BANK:156F8775
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_01,0,"Попробуешь меня обойти, Харви? Не думаю, что у тебя получится.",62,w,INT:780C3DCC:1
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_04,0,"Убери свои грязные лапы, живо.",30,w,INT:780C3DCC:2
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_05,0,Тебе стоит его послушаться.,27,w,INT:780C3DCC:0
@@ -9218,12 +9218,12 @@ Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_02,0,Пошел ты!,9,w,IN
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_03,0,"Джокер скоро будет трупом - посмотрим, кто тогда посмеется!",59,w,INT:8846369D:8
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_04,0,Рот закрой!,11,w,INT:8846369D:7
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_05,0,А то заштопаем!,15,w,INT:8846369D:5
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,"Давайте так: отведем этих болванов на сталелитейный, опустим в чан с расплавленным металлом и вернем Пингвину, как статуи в коллекцию.",134,w,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,"Давайте так: отведем этих болванов на сталелитейный, опустим в чан с расплавленным металлом и вернем Пингвину, как статуи в коллекцию.",134,w,BANK:3EAB35A2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_07,0,Хороший план. Вы слышали? Будете произведениями искусства.,58,w,INT:8846369D:0
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_08,0,"Прошу вас. Мы сделаем, что вы хотите.",37,w,INT:8846369D:2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_09,0,Только не я.,12,w,INT:8846369D:6
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_10,0,О чем ты говоришь? Они же нас убьют.,36,w,INT:8846369D:9
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,Еще как.,8,w,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,Еще как.,8,w,BANK:208936A9
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_12,0,Я тогда сделаю. Ну его на хрен.,31,w,INT:8846369D:4
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_01,0,"Что будем делать теперь? Смотри, они все выбирают, на чью сторону встать. Мы опоздать можем.",92,w,INT:14324CC5:3
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_02,0,"Как думаешь, кто победит? Джокер?",33,w,INT:14324CC5:0

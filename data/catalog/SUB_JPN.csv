@@ -51,7 +51,7 @@ Speech_Bully_C_conv_01,0,外で何をやったかなんてどうでもいい\n�
 Speech_Bully_C_conv_02,0,後生だから　それだけはやめてくれ!,17,w,INT:51FFFB21:3
 Speech_Bully_C_conv_03,0,泣き虫がいるようだな\nどうした　泣き虫ちゃん?\nママが恋しいのか?　いいぞ　ママもいたぶってやる,50,w,INT:51FFFB21:0
 Speech_Bully_C_conv_04,0,やめてくれ...お願いだ!,13,w,INT:51FFFB21:1
-Speech_Bully_C_conv_05,0,面白くなってきたぞ\nどれだけ涙を流せるか試してみよう,27,w,
+Speech_Bully_C_conv_05,0,面白くなってきたぞ\nどれだけ涙を流せるか試してみよう,27,w,BANK:2FE73572
 Speech_Bully_D_conv_01,0,どれだけ耐えられるかな　お嬢ちゃん?,18,w,INT:1AB4A188:4
 Speech_Bully_D_conv_02,0,頼む...　助けてくれ!,12,w,INT:1AB4A188:2
 Speech_Bully_D_conv_03,0,誰も来てくれないぞ　お嬢ちゃん\n俺の言う通りにするか　ここで殺されるかだ\n殺されるほうを選ぶならじっくりやってやる\n俺にも守るべき評判ってもんがあるからな,80,w,INT:1AB4A188:1
@@ -219,7 +219,7 @@ Speech_CHAR_BATMAN_No_entry_chimney_4,0,なぜそう思う?,7,w,INT:35DB4B71:0
 Speech_CHAR_BATMAN_No_entry_chimney_5,0,ツイてるわね　他には熱交換器を抜けて\n建物の南側に行くルートしかないわ,36,w,INT:35DB4B71:1
 Speech_CHAR_BATMAN_No_entry_chimney_6,0,マップに記録するわ,9,w,INT:35DB4B71:4
 Speech_CHAR_BATMAN_Platform_grenade_01,0,もうグレネードは使えない\n足元の氷が崩れる危険がある,27,w,INT:90AE4DEF
-Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,それを使えば人質が危険な目に遭う,16,w,
+Speech_CHAR_BATMAN_Raft_Gadget_Hostage_02,0,それを使えば人質が危険な目に遭う,16,w,BANK:182D1BA4
 Speech_CHAR_BATMAN_Riddle_01,0,ここを出る前に謎を解かなくては,15,w,INT:C4D54B5F
 Speech_CHAR_BATMAN_Rubble_01,0,炉が不安定になったせいで\nトンネルが崩れそうだ,24,w,INT:C41B0D9F
 Speech_CHAR_BATMAN_Safe_later_01,0,今はそんな時間はない　氷を割るには時間がかかりすぎる,26,w,INT:56E62E79:0
@@ -493,10 +493,10 @@ Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_7_COLD_Cold_7,0,また
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_8_COLD_Cold_8,0,俺たちをここに放り込んだ時に\nなぜ温まるものをくれなかった?,31,w,INT:E3382B19
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_9_COLD_Cold_9,0,おい　ストレンジ!\nコートをくれたらどうだ!\nこっちは寒くて死にそうだぜ!,39,w,INT:E3382B18
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_COLD_Cold,0,クソ　寒いぜ,6,w,INT:0D89934C
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,リドラーが戻ってきたと聞いたが\n本当だったようだ,25,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,アサイラムで見た覚えがある\nリドラーがバットマンのために残したんだ,34,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,リドラーは一体何を考えてんだ?\nアーカム・シティ中にクエスチョンマークを残すより\n他にすることはないのか?,55,w,
-Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,リドラーが戻ってきたのか\nアーカム・シティのあちこちで\nこのおかしなクエスチョンマークを見たぜ,49,w,
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03,0,リドラーが戻ってきたと聞いたが\n本当だったようだ,25,w,BANK:25303577
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11,0,アサイラムで見た覚えがある\nリドラーがバットマンのために残したんだ,34,w,BANK:17D7BFFE
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13,0,リドラーは一体何を考えてんだ?\nアーカム・シティ中にクエスチョンマークを残すより\n他にすることはないのか?,55,w,BANK:13B513D8
+Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14,0,リドラーが戻ってきたのか\nアーカム・シティのあちこちで\nこのおかしなクエスチョンマークを見たぜ,49,w,BANK:26F7424F
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_2_CH2_J_01_2,0,ジョーカーは病気じゃねえ　嘘ついて楽しんでんだ,23,w,INT:86347376
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_3_CH2_J_01_3,0,どうやら“最後の笑い”って感じだな,17,w,INT:86347377
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_4_CH2_J_01_4,0,アーカム・シティのキングはジョーカーだ\nそれをみんなに知らしめればいい,36,w,INT:86347370
@@ -763,10 +763,10 @@ Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_7_COLD_Cold_7,0,また
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_8_COLD_Cold_8,0,俺たちをここに放り込んだ時に\nなぜ温まるものをくれなかった?,31,w,INT:0F8AA465
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_9_COLD_Cold_9,0,おい　ストレンジ!　コートをくれたらどうだ!\nこっちは寒くて死にそうだぜ!,38,w,INT:0F8AA464
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_COLD_Cold,0,クソ　寒いぜ,6,w,INT:CD2831B0
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,ここに緑のクエスチョンマークを残したのは\n誰だ?,25,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,リドラーがこれを残したのか?\n奴の仕業のようだ,24,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,なぜリドラーはアーカム・シティ中に\nこのマークを残すんだ?,30,w,
-Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,このリドラーのマーク\n何かの役に立つのかな,22,w,
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02,0,ここに緑のクエスチョンマークを残したのは\n誰だ?,25,w,BANK:39F7F238
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05,0,リドラーがこれを残したのか?\n奴の仕業のようだ,24,w,BANK:256119F8
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07,0,なぜリドラーはアーカム・シティ中に\nこのマークを残すんだ?,30,w,BANK:2E3B6B66
+Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12,0,このリドラーのマーク\n何かの役に立つのかな,22,w,BANK:31D2DA3D
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_01_TEMP_01,0,アイビーが来てたそうだな\nあいつは美人だが　絶対に\n近寄りたくないね,36,w,INT:9E0E58D3
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_02_TEMP_02,0,妙ちきりんな植物には絶対に近づかないぞ\nアイビーは美人かもしれんが　危険な女だ,40,w,INT:9E0E58D0
 Speech_CHAR_GENTHUG03_ALL_Bucket_CHAR_GENTHUG03_TEMP_03_TEMP_03,0,ベインがアーカム・シティにいると聞いたぞ,20,w,INT:9E0E58D1
@@ -1406,19 +1406,19 @@ Speech_CHAR_JL1_CH2_to_thugs_02,0,押さえててくれれば俺がやる!,14,w,
 Speech_CHAR_JL1_CH2_to_thugs_03,0,床に押さえつけろ!,9,w,INT:D3D93DA6:4
 Speech_CHAR_JL1_CH2_to_thugs_04,0,何やってる?　押さえてろ!,13,w,INT:D3D93DA6:0
 Speech_CHAR_JL1_CH2_to_thugs_05,0,奴の相手をしててくれ　こっちは俺が片付ける!,22,w,INT:D3D93DA6:3
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,殺しちまえ　兄弟!,9,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,奴を勝たせるな!,8,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,ちっぽけなコウモリなど敵ではない!,17,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,叩け!,3,w,
-Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,頭を引きちぎれ!,8,w,
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_01,0,殺しちまえ　兄弟!,9,w,BANK:1C69EFFF
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_02,0,奴を勝たせるな!,8,w,BANK:07A388FA
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_03,0,ちっぽけなコウモリなど敵ではない!,17,w,BANK:3FBD7B70
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_04,0,叩け!,3,w,BANK:194E1BD2
+Speech_CHAR_JL1_CH2_to_thugs_SIDE_NORA_HandS_taunts_Hammer_05,0,頭を引きちぎれ!,8,w,BANK:0BA18FF5
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_02,0,兄弟を倒したそうだな\n昔からあいつは俺より弱かった!,27,w,INT:2375D8B5:0
 Speech_CHAR_JL2_CH3_museum_idles_IDLES_03,0,お前のマスクを引きちぎって\nペンギンにくれてやる!,26,w,INT:2375D8B5:1
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,脚を折れ!,5,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,目玉をえぐり出せ!,9,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,骨を折れ!,5,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,がっかりさせるな!,9,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,血を流させろ!,7,w,
-Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,バットを殺せ!,7,w,
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_01,0,脚を折れ!,5,w,BANK:21FE8D7D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_02,0,目玉をえぐり出せ!,9,w,BANK:1D991221
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_03,0,骨を折れ!,5,w,BANK:0E260C9D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_04,0,がっかりさせるな!,9,w,BANK:0DD61A80
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_05,0,血を流させろ!,7,w,BANK:162B843D
+Speech_CHAR_JL2_CH3_to_thugs_SIDE_NORA_HandS_taunts_Sickle_06,0,バットを殺せ!,7,w,BANK:05FD9E98
 Speech_CHAR_JL2_IDLES_01,0,お前は強そうに見えて強くない\n片手で倒してやる,24,w,INT:19629873:3
 Speech_CHAR_JL2_IDLES_06,0,死んだらどうだ?,8,w,INT:19629873:0
 Speech_CHAR_JL2_IDLES_07,0,ぶっ殺してやる!,8,w,INT:19629873:1
@@ -1428,8 +1428,8 @@ Speech_CHAR_JOKER_APPROACH_STEEL_PA_03,0,我がジョーカー社ではキレ者
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_04,0,我が社で働く者に求めるのはコワモテの態度と\nイケイケのルックス以外には忠誠心と従順さだけだ\nここにいる限り俺は常にお前らの後ろにいる　時には\n後ろの防弾仕様の塹壕に隠れてることになるが心配するな\nいつでも俺を守らせてやる,114,w,INT:1BAF8DCD:2
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,0,採用された者には身体検査が義務づけられている\n全身くまなくだ　でかいロシアの傭兵に体中の穴を\n探られるのはいい気がしないだろうが　安心しろ　大事な\nところはいじらない　気に入るかもしれないぞ\n俺は楽しかった,107,w,INT:1BAF8DCD:0
 Speech_CHAR_JOKER_AnswerMachine_One_A_01,0,着信は1件　3時間前です,12,w,INT:C57972AB
-Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,ようこそ　囚人諸君\nこれはより良い世界への第一歩だ\nお楽しみと遊びがいっぱいの世界　何より最高なことに\n俺様の言うことだけ聞いてりゃいい世界だ　,75,w,
-Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,何をやってるんだバット?\n俺たちは一緒に働く友達だと思ってたのに,33,w,INT:20CDB23A:0
+Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,ようこそ　囚人諸君\nこれはより良い世界への第一歩だ\nお楽しみと遊びがいっぱいの世界　何より最高なことに\n俺様の言うことだけ聞いてりゃいい世界だ　,75,w,BANK:3EF85836
+Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,何をやってるんだバット?\n俺たちは一緒に働く友達だと思ってたのに,33,w,BANK:0DA87E61
 Speech_CHAR_JOKER_CH5_working_with_freeze_02,0,今ここに横たわり　命にしがみついている\n俺には　お前が俺を裏切って　歩く冷蔵庫と\n手を組みつつあるのが見える,56,w,INT:20CDB23A:2
 Speech_CHAR_JOKER_CH5_working_with_freeze_03,0,ゲームには2人参加できる　そのトンガリ頭を\n撃ち落とされずに警察署にいる裏切り者の雪だるまの\nところに戻ってみろ　さあ　やってみろ,67,w,INT:20CDB23A:1
 Speech_CHAR_JOKER_CH6_SteelMill_noentry_01,0,バットマン　俺だ\nお前がヴェイル嬢を助けてる間に\n製鋼所のセキュリティを強化させてもらったよ,48,w,INT:6FC47FDE:0
@@ -1443,9 +1443,9 @@ Speech_CHAR_JOKER_Come_to_theatre_05,0,今日は盛大に初日を祝うんだ�
 Speech_CHAR_JOKER_Come_to_theatre_06,0,どこなんだ　バットマン?\n俺のポケットの中にはプレミアチケットがあるぞ\nほらここだ　ガムテープとペンチの間にある,58,w,INT:F6D0E24F:0
 Speech_CHAR_JOKER_Come_to_theatre_08,0,何をグズグズしてるんだ　バットマン?\nおっと待った　分かったぞ\nこのうるさい女を黙らせてほしいんだな?\nこの女　俺のことをあがめたてまつって何やらかんやら\nしゃべり続けてる　約束するよ　黙らせる\nだが一つ借りができるぜ?,115,w,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Leaving_to_Movie_01,0,また会おう!　バイバーイ!!!,15,w,
-Speech_CHAR_JOKER_Prank_Killing_01,0,やあ　バット　考えてたんだがお前の今の状態で\nアーカム・シティを戦い抜くのはかなり難しそうだ\nお前が死にかけてることは今更思い出させなくて\nいいよな?　解決策は単純だ　アホどもと戦おうとするな\n別の手を試してみろ　殺せ　,114,w,INT:3F57927C:2
-Speech_CHAR_JOKER_Prank_Killing_02,0,やあ　バット　黙ってないで何か言えよ\n恥ずかしがることはない　不殺生の方針を\n変えなきゃならん　考えてみろ　敵を生かそうと\n手を尽くすより殺すほうがずっと簡単だ,83,w,INT:3F57927C:1
-Speech_CHAR_JOKER_Prank_Killing_03,0,そろそろ誰かを殺しちまえよ\n殺せ殺せ殺せ殺せ!　お前の目を見れば分かる\n怒りと不満　抑圧された性的衝動　おっと待った\nそれは俺を見ている時だけか?,76,w,INT:3F57927C:0
+Speech_CHAR_JOKER_Prank_Killing_01,0,やあ　バット　考えてたんだがお前の今の状態で\nアーカム・シティを戦い抜くのはかなり難しそうだ\nお前が死にかけてることは今更思い出させなくて\nいいよな?　解決策は単純だ　アホどもと戦おうとするな\n別の手を試してみろ　殺せ　,114,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_02,0,やあ　バット　黙ってないで何か言えよ\n恥ずかしがることはない　不殺生の方針を\n変えなきゃならん　考えてみろ　敵を生かそうと\n手を尽くすより殺すほうがずっと簡単だ,83,w,BANK:0DA87E61
+Speech_CHAR_JOKER_Prank_Killing_03,0,そろそろ誰かを殺しちまえよ\n殺せ殺せ殺せ殺せ!　お前の目を見れば分かる\n怒りと不満　抑圧された性的衝動　おっと待った\nそれは俺を見ている時だけか?,76,w,BANK:0DA87E61
 Speech_CHAR_RAS_Demon_trials_01,0,ようこそ　探偵　我こそは偉大なるラーズ・アル・グール\nそこにあるのは第1のデーモン・トライアルだ,49,w,INT:208541FB:3
 Speech_CHAR_RAS_Demon_trials_02,0,その杯から飲みたまえ\n簡単なことだ,18,w,INT:208541FB:7
 Speech_CHAR_RAS_Demon_trials_03,0,よろしい\nデーモンの血が血管を駆け巡り\n健康を回復させ意志を曲げる,35,w,INT:208541FB:2
@@ -1920,9 +1920,9 @@ Speech_CH_ZERO_PENG_TRASHTALK2_03,0,逃げも隠れもできないぞ\n何千も
 Speech_CH_ZERO_PENG_fightcomments_02,0,奴を逃がすな!,7,w,INT:862BABCE:1
 Speech_CH_ZERO_PENG_fightcomments_03,0,この借りは返すぞ　ウェイン!,14,w,INT:862BABCE:0
 Speech_CH_ZERO_PENG_fightcomments_04,0,これが済んだら\n私が直々にお前の両手の骨を1本ずつ折ってやる!,32,w,INT:862BABCE:2
-Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,やってやれ!　こいつ私の腕を折りやがった!,21,w,
+Speech_CH_ZERO_PENG_hands_PENG_fightcomments_01,0,やってやれ!　こいつ私の腕を折りやがった!,21,w,BANK:235C3AB2
 Speech_CINEMATIC_CH1_CATWOMAN_SAVED_01,0,異議あり!,5,w,INT:7572263F:12
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,出てこいみんな　入団式だぞ!,14,w,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,出てこいみんな　入団式だぞ!,14,w,BANK:25F1B5ED
 Speech_CINEMATIC_CH4_MEET_TALIA_24,0,それでは始めましょう,10,w,INT:B8C699A7:0
 Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_08,0,セコンドは出ろ!,8,w,INT:7B4F0FA6:0
 Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_33,0,クヨクヨするな　バット\n最終幕は始まったばかり\nこれから盛り上がるぞ!,37,w,
@@ -1947,73 +1947,73 @@ Speech_CINEMATIC_SPECIAL_NEW_INTRO_28,0,標的を確保,5,w,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_29,0,もし私に権限があるなら　君はもう死んでいるが\n彼が生かしておけと言うからな,38,w,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_30,0,礼を言うべきだな\nブルース・ウェインを捕まえるのは\nバットマンよりはるかに簡単だ\n君を確保した今プロトコル10を始められる,64,w,INT:A7DCFDF1:8
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_31,0,これは私の名を後世にとどろかせ\n君の失敗の記念碑となる　もし阻止するなら\nすべての人々が君の正体を知ることになるぞ,59,w,INT:A7DCFDF1:23
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,バットマンだ!　来たぞ!,12,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,気をつけろ!　バットマンだ!,14,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,気をつけろ!　バットだ!,12,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,気をつけろ!　バットマンが来たぞ!,17,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,誰がキャットウーマンを入れた?,15,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,キャットだ!,6,w,
-Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,あの女　ここで何やってる?,13,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,バットマンの野郎だ!,10,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,バットが来た!,7,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,バットマンだ!　バットマンだぞ!,16,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,キャットウーマンだ!　来たぞ!,15,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,キャットウーマンが何やってる?,15,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,あの女何やってる?,9,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,バットマンだ!,7,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,バットの野郎　ここで何してる!,15,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,バットだ!,5,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,気をつけろ!　キャットだ!,13,w,
-Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,キャットウーマンだぞ!,11,w,
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,バットマンだ!　来たぞ!,12,w,BANK:180A0B2F
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_05,0,気をつけろ!　バットマンだ!,14,w,BANK:2A48CADB
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_08,0,気をつけろ!　バットだ!,12,w,BANK:1341040C
+Speech_COMBAT_BARKS_1_ITS_SetA_BAT_11,0,気をつけろ!　バットマンが来たぞ!,17,w,BANK:1E93E5E9
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_01,0,キャットウーマンだ!,10,w,BANK:0773F93B
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_04,0,誰がキャットウーマンを入れた?,15,w,BANK:0F9ED982
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_07,0,キャットだ!,6,w,BANK:32C19BD6
+Speech_COMBAT_BARKS_1_ITS_SetA_CAT_10,0,あの女　ここで何やってる?,13,w,BANK:0AF108CA
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_03,0,バットマンの野郎だ!,10,w,BANK:2DC2D5E8
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_06,0,バットが来た!,7,w,BANK:2132CEE2
+Speech_COMBAT_BARKS_1_ITS_SetB_BAT_09,0,バットマンだ!　バットマンだぞ!,16,w,BANK:0276AFF2
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_02,0,キャットウーマンだ!　来たぞ!,15,w,BANK:19EB9108
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_05,0,キャットウーマンが何やってる?,15,w,BANK:3E549259
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_08,0,キャットウーマンだ!,10,w,BANK:112CC18B
+Speech_COMBAT_BARKS_1_ITS_SetB_CAT_11,0,あの女何やってる?,9,w,BANK:1932B3C5
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_04,0,バットマンだ!,7,w,BANK:35611822
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_07,0,バットの野郎　ここで何してる!,15,w,BANK:2B0F03A2
+Speech_COMBAT_BARKS_1_ITS_SetC_BAT_10,0,バットだ!,5,w,BANK:2D672B34
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_03,0,キャットウーマンだ!,10,w,BANK:02ED1282
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_06,0,気をつけろ!　キャットだ!,13,w,BANK:259F9915
+Speech_COMBAT_BARKS_1_ITS_SetC_CAT_09,0,キャットウーマンだぞ!,11,w,BANK:173835D9
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_01,0,銃が詰まりやがった,9,w,INT:A2BDE925:3
 Speech_COMBAT_BARKS_2_GUN_GUN_SetA_JAM_02,0,このくだらない銃はどうしたんだ?,16,w,INT:A2BDE925:15
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,バットマンだ!,7,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,バットの野郎　ここで何してる!,15,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,バットだ!,5,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,気をつけろ!　キャットだ!,13,w,
-Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,キャットウーマンだぞ!,11,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,バットマンだ!　来たぞ!,12,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,気をつけろ!　バットマンだ!,14,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,気をつけろ!　バットだ!,12,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,気をつけろ!　バットマンが来たぞ!,17,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,誰がキャットウーマンを入れた?,15,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,キャットだ!,6,w,
-Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,あの女　ここで何やってる?,13,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,バットマンの野郎だ!,10,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,バットが来た!,7,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,バットマンだ!　バットマンだぞ!,16,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,キャットウーマンだ!　来たぞ!,15,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,キャットウーマンが何やってる?,15,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,あの女何やってる?,9,w,
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_04,0,バットマンだ!,7,w,BANK:16AF4C04
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_07,0,バットの野郎　ここで何してる!,15,w,BANK:08C5C5E3
+Speech_COMBAT_BARKS_2_ITS_SetA_BAT_10,0,バットだ!,5,w,BANK:056DAEE6
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_03,0,キャットウーマンだ!,10,w,BANK:15676A46
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_06,0,気をつけろ!　キャットだ!,13,w,BANK:1F2E70F7
+Speech_COMBAT_BARKS_2_ITS_SetA_CAT_09,0,キャットウーマンだぞ!,11,w,BANK:0B681136
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_02,0,バットマンだ!　来たぞ!,12,w,BANK:3F5F75CD
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_05,0,気をつけろ!　バットマンだ!,14,w,BANK:027D36CC
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_08,0,気をつけろ!　バットだ!,12,w,BANK:3CD17C2E
+Speech_COMBAT_BARKS_2_ITS_SetB_BAT_11,0,気をつけろ!　バットマンが来たぞ!,17,w,BANK:1CFEA072
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_01,0,キャットウーマンだ!,10,w,BANK:3BF0F466
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_04,0,誰がキャットウーマンを入れた?,15,w,BANK:16CE69BD
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_07,0,キャットだ!,6,w,BANK:234B4605
+Speech_COMBAT_BARKS_2_ITS_SetB_CAT_10,0,あの女　ここで何やってる?,13,w,BANK:37A1F631
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_03,0,バットマンの野郎だ!,10,w,BANK:16E7C62C
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_06,0,バットが来た!,7,w,BANK:0DFD08F5
+Speech_COMBAT_BARKS_2_ITS_SetC_BAT_09,0,バットマンだ!　バットマンだぞ!,16,w,BANK:2601478F
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_02,0,キャットウーマンだ!　来たぞ!,15,w,BANK:0B6B01FC
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_05,0,キャットウーマンが何やってる?,15,w,BANK:3ACE1462
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_08,0,キャットウーマンだ!,10,w,BANK:1B7935BE
+Speech_COMBAT_BARKS_2_ITS_SetC_CAT_11,0,あの女何やってる?,9,w,BANK:1521BC19
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_01,0,クソッタレの銃め　一体どうした?,16,w,INT:8F64CA6A:4
 Speech_COMBAT_BARKS_3_GUN_GUN_SetA_JAM_02,0,このくだらない銃はどうしたんだ?,16,w,INT:8F64CA6A:14
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,バットマンの野郎だ!,10,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,バットが来た!,7,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,バットマンだ!　バットマンだぞ!,16,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,キャットウーマンだ!　来たぞ!,15,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,キャットウーマンが何やってる?,15,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,あの女何やってる?,9,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,バットマンだ!,7,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,バットの野郎　ここで何してる!,15,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,バットだ!,5,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,気をつけろ!　キャットだ!,13,w,
-Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,キャットウーマンだぞ!,11,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,バットマンだ!　来たぞ!,12,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,気をつけろ!　バットマンだ!,14,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,気をつけろ!　バットだ!,12,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,気をつけろ!　バットマンが来たぞ!,17,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,キャットウーマンだ!,10,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,誰がキャットウーマンを入れた?,15,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,キャットだ!,6,w,
-Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,あの女　ここで何やってる?,13,w,
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_03,0,バットマンの野郎だ!,10,w,BANK:36471E1A
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_06,0,バットが来た!,7,w,BANK:12462D19
+Speech_COMBAT_BARKS_3_ITS_SetA_BAT_09,0,バットマンだ!　バットマンだぞ!,16,w,BANK:019D1619
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_02,0,キャットウーマンだ!　来たぞ!,15,w,BANK:1868B0E0
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_05,0,キャットウーマンが何やってる?,15,w,BANK:270BD2DD
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_08,0,キャットウーマンだ!,10,w,BANK:3D53D1F8
+Speech_COMBAT_BARKS_3_ITS_SetA_CAT_11,0,あの女何やってる?,9,w,BANK:328CD9C8
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_04,0,バットマンだ!,7,w,BANK:0AFEEB8F
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_07,0,バットの野郎　ここで何してる!,15,w,BANK:001756C5
+Speech_COMBAT_BARKS_3_ITS_SetB_BAT_10,0,バットだ!,5,w,BANK:2773956E
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_03,0,キャットウーマンだ!,10,w,BANK:2A97A96A
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_06,0,気をつけろ!　キャットだ!,13,w,BANK:197BF42B
+Speech_COMBAT_BARKS_3_ITS_SetB_CAT_09,0,キャットウーマンだぞ!,11,w,BANK:3AD0A8C7
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_02,0,バットマンだ!　来たぞ!,12,w,BANK:11CFFA79
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_05,0,気をつけろ!　バットマンだ!,14,w,BANK:0DC8D6FC
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_08,0,気をつけろ!　バットだ!,12,w,BANK:1E0C4633
+Speech_COMBAT_BARKS_3_ITS_SetC_BAT_11,0,気をつけろ!　バットマンが来たぞ!,17,w,BANK:28E075FF
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_01,0,キャットウーマンだ!,10,w,BANK:267C80B4
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_04,0,誰がキャットウーマンを入れた?,15,w,BANK:006232BA
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_07,0,キャットだ!,6,w,BANK:08039256
+Speech_COMBAT_BARKS_3_ITS_SetC_CAT_10,0,あの女　ここで何やってる?,13,w,BANK:37CB6A06
 Speech_COMBAT_BARKS_BANE_Hit_batman_01,0,そこをどけ　バットマン!,12,w,INT:0F47E78D:0
 Speech_COMBAT_BARKS_BANE_Hit_batman_02,0,あのバカどもをやるつもりだった,15,w,INT:0F47E78D:2
 Speech_COMBAT_BARKS_BANE_Hit_batman_03,0,すまない　バットマン,10,w,INT:0F47E78D:1
@@ -2139,12 +2139,12 @@ Speech_COURT_B1_Ch1_TwoFace_Order_01_7,0,おい!　何をやってるんだ?　�
 Speech_COURT_B1_Ch1_TwoFace_Order_01_8,0,殺せ!,3,w,INT:7596C3EB:6
 Speech_COURT_B1_Ch1_TwoFace_Order_01_9,0,奴が逃げるぞ!　止めろ!,12,w,INT:7596C3EB:10
 Speech_COURT_B1_Ch2_Batman_spotted_01,0,我らが友人バットマンのご到着だ\n捕まえて真っ二つにしろ!,29,w,INT:EC7C04E1
-Speech_COURT_B1_RiddlerHostage_01,0,キャットウーマンはラッキーだった　次はやられる,23,w,
-Speech_COURT_B1_RiddlerHostage_02,0,トゥーフェイスは身を潜めてる\nジョーカーが殺られたら勢力拡大だ,32,w,
-Speech_COURT_B1_RiddlerHostage_03,0,このゴタゴタはどいつのせいだ?\n今すぐボスが必要だぜ,27,w,
-Speech_COURT_B1_RiddlerHostage_04,0,トゥーフェイスがこの町を支配する,16,w,
-Speech_COURT_B1_RiddlerHostage_05,0,ジョーカーは過去だ\nトゥーフェイスがあのにやけ顔を町から消す,31,w,
-Speech_COURT_B1_RiddlerHostage_06,0,ここはメチャクチャだ\nこんな時にトゥーフェイスはどこだ?,29,w,
+Speech_COURT_B1_RiddlerHostage_01,0,キャットウーマンはラッキーだった　次はやられる,23,w,BANK:19D3B908
+Speech_COURT_B1_RiddlerHostage_02,0,トゥーフェイスは身を潜めてる\nジョーカーが殺られたら勢力拡大だ,32,w,BANK:19270145
+Speech_COURT_B1_RiddlerHostage_03,0,このゴタゴタはどいつのせいだ?\n今すぐボスが必要だぜ,27,w,BANK:018CE086
+Speech_COURT_B1_RiddlerHostage_04,0,トゥーフェイスがこの町を支配する,16,w,BANK:2B89A830
+Speech_COURT_B1_RiddlerHostage_05,0,ジョーカーは過去だ\nトゥーフェイスがあのにやけ顔を町から消す,31,w,BANK:16D55BFB
+Speech_COURT_B1_RiddlerHostage_06,0,ここはメチャクチャだ\nこんな時にトゥーフェイスはどこだ?,29,w,BANK:1E9452E7
 Speech_COURT_B1_Riddler_inform_thugs_01,0,まだ分からん　なぜこいつがここに?,17,w,INT:C99A2A9A:3
 Speech_COURT_B1_Riddler_inform_thugs_02,0,言っただろう\nトゥーフェイスが面倒を見ろと言ったんだ\nバットマンに奪われないようにな,44,w,INT:C99A2A9A:1
 Speech_COURT_B1_Riddler_inform_thugs_03,0,トゥーフェイスと話したのか?　今どこに?,20,w,INT:C99A2A9A:4
@@ -2276,8 +2276,8 @@ Speech_DLC_DLCComb_2_INTRO_cast_Robin_03,0,ロビン?\nバットマンは君が�
 Speech_DLC_DLCComb_2_INTRO_pre_cast_01,0,今夜のエンターテインメントを提供するのは\n誰かな,25,w,INT:6BFBBB2B:2
 Speech_DLC_DLCComb_2_INTRO_pre_cast_02,0,今夜戦うのは誰かな?,10,w,INT:6BFBBB2B:8
 Speech_DLC_DLCComb_2_INTRO_pre_cast_03,0,今夜　車椅子で帰ることになるのは誰かな?,20,w,INT:6BFBBB2B:5
-Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,最も寒い地点に近づいてるとしか思えない,19,w,
-Speech_FORENSICS_Cold_Correct__2,0,フリーズのラボはこっちだろう,14,w,
+Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,最も寒い地点に近づいてるとしか思えない,19,w,BANK:07520AF7
+Speech_FORENSICS_Cold_Correct__2,0,フリーズのラボはこっちだろう,14,w,BANK:08C5E154
 Speech_FORENSICS_Cold_Done,0,古いゴッサム市警のビル?\nフリーズは古い検視室を使ってるに違いない\n中を見てこよう,43,w,INT:E662EA8D:0
 Speech_GAME_OVER_Black_Mask_ALL_01,0,何?\n俺を倒せると思ったのか?　この俺を?!,23,w,
 Speech_GAME_OVER_Black_Mask_ALL_02,0,ブラックマスクと戦って生き延びる者はいない,21,w,
@@ -2308,7 +2308,7 @@ Speech_GAME_OVER_Joker_DEAD_12,0,死んでもいいんだぜ　バット\n俺が
 Speech_GAME_OVER_MadHatter_BATMAN_03,0,目が覚めたら　お前は私のものだ,15,w,
 Speech_GAME_OVER_MadHatter_BATMAN_04,0,遅刻だぞ　バットマン　遅刻　遅刻　遅刻,19,w,
 Speech_GAME_OVER_Mr_Freeze_Dead,0,死は冷たいぞ　バットマン,12,w,
-Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,お前の血を凍らせてやる!,12,w,
+Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,お前の血を凍らせてやる!,12,w,BANK:1AC4F6B4
 Speech_GAME_OVER_Penguin_Dead,0,一休みしてるのか?　ゆっくり休め!\nそれが最後の休息だ!,29,w,
 Speech_GAME_OVER_Penguin_Dead_2,0,誰か奴のマスクをはぎとれ!\n手加減しなくていいぞ!,26,w,
 Speech_GAME_OVER_Penguin_Dead_3,0,使い古しのバットスーツが欲しい奴はいるか?\n血は洗えば落ちるぞ,32,w,
@@ -2477,7 +2477,7 @@ Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_02,0,ペンギ�
 Speech_MAP_CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_03,0,ペンギンの持ち物で君も興味がありそうな物を見つけた\nアイスバーグ・ラウンジに隠れてる　寄れたら見せるよ,52,w,INT:4E277933:0
 Speech_MAP_Challenge_Map_AUGMENTED_Challenge_Map_01,0,拡張現実トレーニング通信中,13,w,INT:5D6AD495
 Speech_MAP_Challenge_Reward_Map_AUGMENTED_Challenge_Reward_Map_01,0,グラップネル・ブースト・アップグレードを配備\n取得準備完了,30,w,INT:B7F9857B
-Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,デッドショットを見つけ出すには\n彼のプロファイルに適合する場所を\nすべてチェックするしかない,48,w,
+Speech_MAP_Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01,0,デッドショットを見つけ出すには\n彼のプロファイルに適合する場所を\nすべてチェックするしかない,48,w,BANK:2FD9AB10
 Speech_MAP_Final_map_SIDE_AZRAEL_Final_map_01,0,4つの記号が1つの印を形成しそれがちょうど\nアーカム・シティの地図に重なるように見える,44,w,INT:9BC151A6
 Speech_MAP_Find_marker_SIDE_AZRAEL_Find_marker_01,0,記号はアーカム・シティの地図上のある地点を指し示す,25,w,INT:5251D013
 Speech_MAP_Freeze_Nora_Map_SIDE_NORA_Freeze_Nora_Map_01,0,ノラはこの辺りにいるのは調べが\nついてる　彼女を捜し出してくれバットマン,37,w,INT:7DB470F8
@@ -2642,8 +2642,8 @@ Speech_MUSEUM_B2_CH3_Host1_Help_01_2,0,お願いだ...\n助けて...　くれ!,1
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_A1,0,バットマン　どこに行ってた?\n仲間は見つかったか?,26,w,INT:2E788E7A:2
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Been_to_C3,0,あっちの部屋には何がある?\n噂ではペンギンはあそこで仕切ってるらしい,35,w,INT:2E788E7A:1
 Speech_MUSEUM_B2_CH3_Host1_POST_rooms_Saw_rescue,0,氷の中から仲間を助けてるのを見た　ありがとう,22,w,INT:2E788E7A:0
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,あ...\nありがとう　バットマン\nみ...　みんなは...　無事か?,36,w,
-Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,ペ...　ペンギンは...　危険だ　気を...　つけろ,27,w,
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop,0,あ...\nありがとう　バットマン\nみ...　みんなは...　無事か?,36,w,BANK:289F462D
+Speech_MUSEUM_B2_CH3_Host1_post_rescue_loop_Loop_2,0,ペ...　ペンギンは...　危険だ　気を...　つけろ,27,w,BANK:1918669C
 Speech_MUSEUM_B2_CH3_Host2_Help_01,0,こ...　こっちだ!,10,w,INT:BCDB60B9:0
 Speech_MUSEUM_B2_CH3_Host2_Help_01_2,0,ここに...\nいるぞ!,12,w,INT:BCDB60B9:1
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_A1,0,さっきあそこにいたな　バットマン\nコブルポットの手下はみんな失神させた,36,w,INT:2FFC36A3:1
@@ -2651,8 +2651,8 @@ Speech_MUSEUM_B2_CH3_Host2_POST_rooms_Been_to_C3,0,コブルポットの手下�
 Speech_MUSEUM_B2_CH3_Host2_POST_rooms_ICEBERG,0,ペンギンは我々をアイスバーグ・ラウンジに連行し\n情報を吐かせようとした　まだ見つかっていない者は\nあそこにいるに違いない,62,w,INT:2FFC36A3:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_01,0,さ...　寒い　ぺぺ...　ペンギンは...\nどこで...　あの...銃を?,39,w,INT:ADD4BD05:0
 Speech_MUSEUM_B2_CH3_Host2_Resc_02,0,ミスター・フリーズから盗んだ　俺が取り戻す,21,w,INT:ADD4BD05:1
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,あ...　ありがとう　バットマン,16,w,
-Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,ほ...　他の仲間は...　見つかったか?,21,w,
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1,0,あ...　ありがとう　バットマン,16,w,BANK:0643FC58
+Speech_MUSEUM_B2_CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1,0,ほ...　他の仲間は...　見つかったか?,21,w,BANK:11C79BB7
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_01,0,しばらくここにいろ,9,w,INT:FF9F62E9:3
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_02,0,ああ...　分かった...,13,w,INT:FF9F62E9:1
 Speech_MUSEUM_B2_CH3_Host2and3_Resc_BM_03,0,ま...　まだ...　仲間が...,17,w,INT:FF9F62E9:0
@@ -2662,8 +2662,8 @@ Speech_MUSEUM_B2_CH3_Host3_Help_01_2,0,た...　助けて...　くれ!,15,w,INT:
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_A1,0,みんなを氷から助け出してくれたな\nバットマン　恩に着るぜ,29,w,INT:0C5FC3DC:1
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_Been_to_C3,0,コブルポットはジョーカーに戦争を仕掛ける　今でさえ\n大変なことになってるのに奴は大虐殺を起こす気だ,50,w,INT:0C5FC3DC:0
 Speech_MUSEUM_B2_CH3_Host3_POST_rooms_ICEBERG,0,ペンギンは手下に命じて俺をアイスバーグ・ラウンジに\n連行し質問に答えさせた　黙っていようと頑張ったが...\n無理矢理答えさせられた,67,w,INT:0C5FC3DC:2
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,ほ...　他にも...　仲間が...　無事か?,23,w,
-Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,他の仲間は?　彼らは隣の部屋に連れて行かれた,22,w,
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1,0,ほ...　他にも...　仲間が...　無事か?,23,w,BANK:1B63327C
+Speech_MUSEUM_B2_CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1,0,他の仲間は?　彼らは隣の部屋に連れて行かれた,22,w,BANK:31A48C0B
 Speech_MUSEUM_B2_CH3_Penguin_Shark_01,0,すまない　バットマン\n小さなお友達の紹介をしてなかったかな,30,w,INT:242E6407:2
 Speech_MUSEUM_B2_CH3_Penguin_Shark_02,0,タイニーだ　デカければいいってもんじゃない\n俺はそう思うね,30,w,INT:242E6407:1
 Speech_MUSEUM_B2_CH3_Penguin_Shark_03,0,彼は携帯用のゴミ運搬車みたいなもんだ　水槽に\n投げ込めば何でも...　あっという間に消えてしまう,49,w,INT:242E6407:0
@@ -2959,466 +2959,466 @@ Speech_OUTCAST_2_Run_BM_Run_4,0,逃げろ!　バットに見つかった!,15,w,I
 Speech_OUTCAST_2_See_BM_See,0,バットマンだ!,7,w,INT:06810A3C:1
 Speech_OUTCAST_2_See_BM_See_2,0,奴だ!,3,w,INT:06810A3C:0
 Speech_OUTCAST_2_See_BM_See_3,0,気をつけろ!,6,w,INT:06810A3C:2
-Speech_PDLC_ADDITIONAL_01,0,簡単にいくと思ったら大間違いよ\n負け犬は読みが甘いのよ\nこれは想定外だったんじゃない?,45,w,
-Speech_PDLC_ADDITIONAL_03,0,私のロボットども　あいつを倒すのよ,17,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,ここを去る前にあの爆弾を解除せねば,17,w,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,奴が暗号を持っている\n暗号を手に入れるまでは奴を倒すわけにいかない,34,w,
-Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,あの手下が暗号を持っている\n情報を得るために奴は最後まで生かしておく,35,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,警官はロビンに任せて俺は爆弾を追跡する,19,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,あの警官を助けねば　俺が去ったら奴の命はない,22,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,ここを去る前に警官を救出せねば,15,w,
-Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,行方不明の警官たちを捜しにきたからには\n連中を救わないとここを去れない,36,w,
+Speech_PDLC_ADDITIONAL_01,0,簡単にいくと思ったら大間違いよ\n負け犬は読みが甘いのよ\nこれは想定外だったんじゃない?,45,w,BANK:3190EBED
+Speech_PDLC_ADDITIONAL_03,0,私のロボットども　あいつを倒すのよ,17,w,BANK:1190C311
+Speech_PDLC_BATMAN_help_and_thoughts_Bomb_01,0,ここを去る前にあの爆弾を解除せねば,17,w,BANK:13AB3015
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_01,0,奴が暗号を持っている\n暗号を手に入れるまでは奴を倒すわけにいかない,34,w,BANK:3018B3E2
+Speech_PDLC_BATMAN_help_and_thoughts_KeyCardThug_Help_02,0,あの手下が暗号を持っている\n情報を得るために奴は最後まで生かしておく,35,w,BANK:3D69CEC5
+Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,警官はロビンに任せて俺は爆弾を追跡する,19,w,BANK:36326B94
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,あの警官を助けねば　俺が去ったら奴の命はない,22,w,BANK:2F8CC5F0
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,ここを去る前に警官を救出せねば,15,w,BANK:330C7EB3
+Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,行方不明の警官たちを捜しにきたからには\n連中を救わないとここを去れない,36,w,BANK:015E03FC
 Speech_PDLC_CINEMATIC_INTRO_09,0,俺を見殺しにした　俺を見殺しにした　俺を...,23,w,
-Speech_PDLC_DEATH_01,0,大変!　みんな死んじゃったわ\n誰がバットマンを救うの?,28,w,
-Speech_PDLC_DEATH_02,0,お気の毒ね　おバカさん,11,w,
-Speech_PDLC_DEATH_03,0,ミスターJを死なせたからには\nただじゃおかないよ,25,w,
-Speech_PDLC_DEATH_04,0,痛い目にあえばいいのさ,11,w,
-Speech_PDLC_HARLEY_HEADS_01,0,放っといてよ!　いいから構わないで!,18,w,
-Speech_PDLC_HARLEY_HEADS_02,0,何よ　あたしに構うなって言ったでしょ\n医者に独りの時間を持てって言われたのさ\n立ち直る助けになるって...ミスターJのことで...,67,w,
-Speech_PDLC_HARLEY_HEADS_03,0,どこまでバカなの?\n邪魔するなと言ったでしょ,23,w,
-Speech_PDLC_HARLEY_HEADS_04,0,そこのマヌケ!　あんたよ!　邪魔だってば\n世界一のプランをたてなきゃならないのに\nあんたがいると気が散って頭が働かないよ,62,w,
-Speech_PDLC_HARLEY_HEADS_05,0,ボタンを押して楽しかった?　これであんた\nもリスト入り　私とミスターJを怒らせた連中のリストよ\nミスターJはもういないから私1人で思い知らせてやるわ,76,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_01,0,さぞやご満足なんでしょうね　コウモリ頭,19,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_02,0,まだ終わっちゃいないよ\nあたしはあんたごときに止められやしない!,33,w,
-Speech_PDLC_HQ_PA_bombsdeactivated_03,0,サプライズよ\nジョーカーがあたしを誇りに思うわ\n今彼と一緒にいるの　捜し出す勇気はある?,46,w,
-Speech_PDLC_INTERROGATION_Harley01_01,0,暗号だ!　早くしろ!,10,w,
-Speech_PDLC_INTERROGATION_Harley01_02,0,頼む　暴力はやめてくれ!　これだ,16,w,
-Speech_PDLC_INTERROGATION_Harley01_03,0,おやすみ,4,w,
-Speech_PDLC_INTERROGATION_Harley02_01,0,暗号だ　白状しないと痛い目に遭うぞ,17,w,
-Speech_PDLC_INTERROGATION_Harley02_02,0,これだ　頼む　面倒はご免だ,13,w,
-Speech_PDLC_INTERROGATION_Harley02_03,0,手遅れだ,4,w,
-Speech_PDLC_INTERROGATION_Harley03_01,0,暗号をよこせ,6,w,
-Speech_PDLC_INTERROGATION_Harley03_02,0,もちろんさ　ほら　あんたの望みどおりだ,19,w,
-Speech_PDLC_INTERROGATION_Harley_Security_01,0,扉の開け方を教えろ\nウソついて時間をムダにするなよ　どうせバレる,33,w,
-Speech_PDLC_INTERROGATION_Harley_Security_02,0,ハーレーは信用できる相手にだけ暗号カードを渡した\n入るには3つの暗号が要る\n頼む　ありかを教えるから勘弁してくれ!,59,w,
-Speech_PDLC_INTERROGATION_Harley_Security_03,0,手加減するよ,6,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,さて　あんたをどうしようかしら?,16,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,ミスターJならどうするかしら?\n小さく切り刻んでパイにして孤児院に送るとか?\n笑える?　どう思う子ブタちゃん?,57,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,死ね!,3,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,そんな口をきいていいの?\n私は愛しい人の残酷な死が原因でストレス障害を患ってるの\n医者の話では極度の罪悪感や残虐性の発作が\n起きかねないそうよ　お気の毒さまね,82,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,どうかしてる!\nあんたの彼氏に起こったことは自業自得だ,28,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,あんた　あたしを怒らせる気?\n殺されたいの?\nジョーカーのためにあんたの舌を引っこ抜いてやる\nああミスターJ　何でいっちゃったの?\nあたしが何かした?,79,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,頼むよ　ゴッサム市警が突入してくる\n皆殺しにされるぞ,27,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,ホント?　そんなわけないわ,13,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,どうかしてるぞ!,8,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,いいえ　あたしは喪に服してるの\n忘れないでちょうだい,27,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,ちょっと黙ってて\n考えがまとまらないでしょ!,23,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,痛むか?,4,w,
-Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,お黙り　バカタレ\nあとで必要だから生かしてるだけよ,26,w,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,この負け犬は誰だ?,9,w,
-Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,ロビンだ　殺しちまえ!,11,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,こんばんは　ゴッサム\nこちらはヴィッキー・ヴェイル\nアーカム・シティからのライブ中継です,46,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,ハーレークィンに対する\nゴッサム市警の包囲攻撃は2日目を迎えています\n先ほどゴードン本部長に行方不明となっている\nバットマンについてのコメントを求めました,80,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,現在包囲を続けているがご覧のとおり\nゴッサム市警は封じ込めに全力を尽くしてる,39,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,本部長　バットマンがアーカム・\nシティにいるという報告について何かコメントは?,40,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,最後に確認した時は\nバットマンは私の管轄にはなっていなかった,31,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,本当に?　彼の行動を非公式で認可\nしていないということですか?　ジョーカーの遺体は?\n行方は分かったのでしょうか?,59,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,以上で終わりだ　報道陣を追っ払ってくれ,19,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,これは2週間前のジョーカーの\n死に対する報復だと噂されています\nアーカム・シティは再び封鎖されました,52,w,
-Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,バットマンが中にいるなら\n無事だといいのですが　私の経験からして\nアーカム・シティは閉じ込められたくない場所です\nヴィッキー・ヴェイル　随時現場からお送りします,83,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,バーブ　行方不明の警官たちを見つけた\nクィンに捕まってた,29,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,ブルースはどう?,8,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,いない　捜査を続ける　ハーレーは何か計画があると\n警官たちに話したらしいが今のところは安全だ,47,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,気をつけて,5,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,必ず終わらせる　約束するよ,13,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,そう?　あれ以来いつもの彼じゃないわ...\nタリアのこともジョーカーのことだって一切触れない,47,w,
-Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,彼を見つけさえすれば力になれる　それしかない,22,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,助けて!,4,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,早く来なさいよ　ノロマ!,12,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,このマヌケを追っ払ってよ!,13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,よく聞いて　ウスノロども!,13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,この部屋には誰も入れないで　死守するのよ\nどんな手を使ってもいいけど失敗は許さない\nあんたたちがあたしを失望させたら\nミスターJが黙ってないからね,76,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,当然よ　激怒してあんたたちを皆殺しに\nするかも　目を閉じれないようまぶたを接着剤で止めるか\nグレネードを食わせるか　甘いわ　ミスターJならもっと\nすごいことするはず　何でも心得てた　今のあたしは独り\nあんたたちを頼りにするしかないの　頼んだわよ!,127,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,下ろしてよ　鳥アタマ!,11,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,目が回る!,5,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,あいつを捜し出して!,10,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,もっと捜すのよ　ここにいるんだから,17,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,あたしを失望させたらただじゃおかない,18,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,逃がさないで突き止めるのよ,13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,バットのお友達よ　殺して!,13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,あらロビン!　ミスター・ビッグバット\nを捜してるの?　手遅れだったわね!,37,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,ミスターJのためよ\n彼をガッカリさせないで,22,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,あたしの秘密基地に入ってくる奴は皆殺しよ,20,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,大丈夫　これも計画のうちよ,13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,油断しちゃダメ　怪しげな奴を見かけたら\n頭を吹っ飛ばすのよ　いいわね?,36,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,こうしてるとアーカム・アサイラムを\n思い出す　あの頃は元気だったのに...ミスター...J,46,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,こっちへ来て!　負け犬どもがヘマしたわ!,20,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,手を貸して!　早く!,10,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,誰かおバカ人員を補充して\nこいつらウスノロすぎる!,26,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,ロビン!　ロビンよ!,10,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,ロビンよ!　ほらあそこ!,12,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,何してんの?　奴が現れたのに!,15,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,ほら　あそこにいるでしょ!,13,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,じっとして　ドジ　今殺すから!,15,w,
-Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,どこへ行くつもり?,9,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,ありがとう　バットマンが助けて\nくれようとしたが連中に捕まった　居場所は分からない,42,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,あの女はどうかしてる\n言ってることが正気じゃない,25,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,連中を痛めつけただろうね,12,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,バットマンが死んだとクィンが言ってたが\nまさか本当じゃないよな?,33,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,ありがとう　君がロビンか\nもっとチビかと思った,24,w,
-Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,バットマンは見つかったか?\n無事だといいが,22,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,ここアーカム・シティでは\nこう着状態が続いています　数時間前に中へ入るロビンを\n目撃したとの情報がありますが定かではありません\n本当だとしたらバットマンはどうなっているのでしょうか?,94,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,バットマンがトラブルに\n巻き込まれアーカム・シティにいるのか?\nそれともロビンの単独行動なのか?,50,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,ヒューゴ・ストレンジの計画の真相\nがテレビ画面に映し出され　私の場合それを目の前で\n見せられた運命の日　ゴッサム総合病院や他の病院で\n彼の姿が見られたのを覚えておいでかと思います,92,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,ご存じのようにジョーカーの\n汚染された血液が病院へ運ばれ患者に投与され感染\nが広がりました,47,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,私たちの知る限りではバットマンが\n治療薬を届け　ジョーカーの計画の犠牲者たちは良好な\n反応を示しています,54,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,アーカム・シティでバットマンに\n会った際　彼が苦しんでいるのは明らかでした\n彼も菌に感染していたのか?　今は無事なのか?\nあの夜　彼は質問に応じませんでしたが\nまた会えたら必ず真実を聞き出します,101,w,
-Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,こちらはヴィッキー・ヴェイル・\nショー　引き続きアーカム・シティからお送りします,41,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,早く!　拾え!,7,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,俺はお断りだぜ　あれは危険だ　お前も見ただろ?,23,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,ただのベルトだろ,8,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,いや　バットマンのベルトだ,13,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,それでもただのベルトだろ\n何だお前　電気ショックが怖いのか?,31,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,やめとけ　お前おちょくられてるんだ!,18,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,そんなことない!,8,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,やっぱりな!,6,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,最後にあのベルトを拾った奴は\n5万ボルトの電流を食らった,29,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,クソッタレが!　お前が拾え!,14,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,いやだね　あれは危険物だ,12,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,バットマンは死んだも同然だ,13,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,バットマンが死んでハーレーが落ち着くといいけどな,24,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,ハーレーはどんどんおかしくなってるぜ,18,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,これいくらで売れるんだろうな?,15,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,バットマンが死んだら俺のもんだ\nマッド・ハッターかそれともトイマンあたりが\n高い値で買うんじゃないか,52,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,バットマンがベルトを外すのに抵抗しなかったのが\n不思議だ,29,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,大体　何でここにあるんだ?,13,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,バットを捕らえた時に奴から奪ったのさ,18,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,何か仕掛けがあるんじゃないか,14,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,バットマンのことだ\nあいつは賢いから必ず何か企んでる,27,w,
-Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,今は違う　クィンに捕まって死ぬ運命だ　単純さ\nもう先がない　ジョーカーは死にバットマンもじき死ぬ\n新たな世界の始まりだ,61,w,
-Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,縛られてるんだ　バットマン,13,w,
-Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,頼む　外してくれ,8,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,泣くなブタ野郎　まだ息はあるじゃないか,19,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,とは言ってもそれが続くとは限らない　周りを見ろ\n俺が殺さなくても上にいる仲間が殺す\nほらスナイパーライフルが見えるだろ?　あれは強烈だ　,70,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,お前の体を細かいパーツごとの標的にして\nそれを順番に吹っ飛ばせるらしいぜ,37,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,なあ驚くほどのことじゃない　俺は悪者で\nお前は正義の味方だろ?　相性が悪いのは当然だ\n仕方ない　今更どうにもならないぜ,61,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,だから俺がお前に何をしようとお前がこのまま\n縛られていればいずれは俺がお前を殺す\nその前に拷問するかもしれない\n耳を切り落とすか何か　でもいずれ殺す,77,w,
-Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,おい　気絶するなよ　お楽しみはこれからだぜ,21,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,泣くな　ブタ　まだ始まったばかりだ,17,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,生き延びればそれだけ痛みも長引くってわけだ,21,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,こんな死に方をするとは思わなかったか?,19,w,
-Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,女房はいるのか?　彼女は?\nお前を始末したら彼女たちを訪ねてやろうか?,36,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,ティム?　どうなってるの?　彼を見つけた?,21,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,何となく,4,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,どういうこと?,7,w,
-Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,心配ない　あと一息だ　また連絡する,17,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,早く!　急ぐんだ!,9,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,ミスは許されないからな,11,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,ハーレーは大げさなのさ\nバットマンはさっきここを通った　今は俺たちのもんさ,38,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,でも誰か他のヒーローが助けに来たらどうする?,22,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,何?　奴と組んでるガキか?　ガキにビビッてられるか,25,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,キャットは?　あれも時々バットと組んでるぜ,21,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,あの女だって怖くないさ,11,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,俺は怖い　だからここでしくじるわけにいかないんだ,24,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,ノンビリしてる場合じゃないぜ,14,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,取説が必要か?,7,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,こんなに待たされると知ってたら\n本でも持ってくるんだった,29,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,黙れ　こっちは仕事してるんだ,14,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,ほかに行きたい場所でもあるのか?,16,w,
-Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,やりたきゃいつでも代わるぜ,13,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,さあ!　吹っ飛ばしてやるから頭を突き出せ!,21,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,お前が誰か知らんがそれ以上近づくな!,18,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,どうした?　俺の目を見るのが怖いのか?,19,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,これは一体...誰かいるか?,14,w,
-Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,何かが銃を発砲させてるのか?,14,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,進展は?,4,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,まだ何も　心配ない　誰かがここを通ったら\n後悔させてやる,29,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,頼むわよ\nほかの連中に連絡が取れなくて嫌な予感がする,27,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,気にしすぎさ　こいつを殺せば一息つける\nそしたら会いにいってもいいかな?,37,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,何ですって?,6,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,何でもない,5,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,今あたしを口説こうとした?,13,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,ああ　いや　友達として親切にしようとしただけだ,23,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,あたしは未亡人よ\nあたしのジョーカーに敵うとでも思うの?\n彼こそ理想の男よ　あの人が恋しくて\n仕方ないのに後釜を狙って土足で踏み込む気?,71,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,違う　誤解ですってば,10,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,誤解じゃないわ,7,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,いや本当に,5,w,
-Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,役目を果たせば許すかもしれないけど\nしくじったら後悔するわ　ミスターJ\nこのバカタレどもをどうやって扱ってたの?,58,w,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,ねえ　いるの?　どうなってるの?,16,w,
-Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,まったく　どういうつもりなの?\nねえ誰だか知らないけどそこにいるのは分かってるわ\n聞こえる?　いるのはバレてるんだから手遅れよ,65,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,落ち着け　ここなら安全だ　誰にも気づかれてない\nここは秘密基地だろ?,35,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,バットマンは?　一緒にいるガキは?,17,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,奴がJを殺して以来　どっちも息を潜めてる,20,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,バットマンはジョーカーを殺してない　ジョーカーは\nアサイラムで自分で打った注射で死んじまったんだ\nあの姿を見ただろ?,60,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,俺はそうは聞いてない,10,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,お前が聞いたのはガセネタだ,13,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,俺はハーレーから聞いたんだ\nその場にいた彼女の話だぜ,27,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,その場にはいなかった\n俺もハーレーも映画館の外にいたら\nバットマンがJを抱えて出てきた,45,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,マジか?,4,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,謎なのはクレイフェイスだ　ジョーカーはどうやって\nバットを騙したんだ?,36,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,灯台下暗しって言うからな,12,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,例えばバットマンが運び出したのが\nクレイフェイスだったら?,30,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,そんなことほざいてると恥かくぞ　そんなバカげた話\nあるわけないだろ　テレビ番組じゃあるまいし,47,w,
-Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,いや　マジな話　お前がどう思おうと\n俺たちが知らないことが起きてるんだ　勘で分かる,42,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,5分だけバットに会わせてくれれば十分だ\nジョーカーの敵を討つ,31,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,奴は上にいるんだろ?　何を待ってる?,18,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,別に何も,4,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,ならやれよ　奴のいる部屋へ直行してバットマンに\n思い知らせてやれ　俺たちは見物してる,43,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,上へ行くのを手伝ってやる,12,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,いやあとでいい　ハーレーには計画があるから\n邪魔したら悪いだろ?,33,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,根性なしのチキンはつらいだろ?,15,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,チキンじゃない　指示に従ってるだけだ,18,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,だろうな,4,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,誰かと思ったら!,8,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,ロビン君が遊びにきたぜ,11,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,可愛がってやる　覚悟はいいか　坊や?,18,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,遠慮するな,5,w,
-Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,楽しそうだ\nまず腕を折ってそれから細い首を折ってやる,27,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,一緒に遊ぼうぜ!,8,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,怖くないよ　少ししかいたぶらないから!,19,w,
-Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,ビビッてるのか　ロビン?,12,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,あたしの声が聞こえる　坊や?,14,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,気分はどう?\n自分が死ぬって分かってるのかしら\n死ぬ前のジョーカーの気持ちを思い知らせてやりたい,50,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,だからあたしは秘密の部屋から見物するのよ\n絶対見つからないわ　ここに造船所があることも\n知らないでしょ?,54,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,ええとハーレー　君は確か彼に話したような気が...,25,w,
-Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,あたしが言ったことは無視して\nほんの...ジョークだから　それだけよ　じゃあね　,41,w,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,この爆弾の仕組みは見覚えがある,15,w,
-Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,まず解除してから調べないと,13,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,やっぱりな　爆弾は先週\nゴッサム市警から盗まれた爆薬で作られてる,33,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,ハーレークィンは起爆の周波数を変更していない,22,w,
-Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,マスクを調整して\n同じ周波数になってる物の場所を突き止める,30,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,さしで勝負よ!　あんたとあたしと\n建物ごと吹っ飛ばす爆弾だけで勝負しよう,37,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,今のはとっくに予測してた!,13,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,この程度で張り合おうなんて甘いのよ!,18,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,何さ　人をバカにするのもいい加減にしな!,20,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,いい加減にあきらめな\nあたしは絶対捕まらない!,24,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,今すぐあきらめな　負け犬!,13,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,ミスターJなら騙されない　あたしもね!,19,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,勝負よ　バット男!\nあんたとあたしと爆弾でね!,24,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,ノコノコやってきてあたしを止められる\nと思う?　あたしも爆弾もそうはさせないよ!,41,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,完ぺきね!　あんたはここで死に\nあたしは永遠にミスターJと一緒!,33,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,さあ!　あたしを止めるんでしょ\nやれるもんならやってみな!,30,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,どうしたの?\nあたしの目を見て謝るのが怖い?\n今更謝ってもムダよ　観念するのね　バット!,46,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,火あぶりにして思い知らせてやる!,16,w,
-Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,ミスターJが今のあんたを見たら\n笑いながらあんたの死に目に立ち会うわ!,36,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,気に入らねえな,7,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,だが他に選択肢がない\nJが死んでからハーレーはまともじゃない,31,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,前からまともじゃないさ,11,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,確かに　だがひどくなってるぜ\n復讐しか頭にないからな　聞いただろ,33,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,だがバットを捕まえたし奴が死ねば彼女も\n落ち着くんじゃねえか?,32,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,どうかな　ありゃイカれてる　復讐のために\n俺たち全員を巻き込んで殺しかねないぜ\n今までにもそういうことをしでかす奴はいたからな,65,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,言えてる　策を考えとくべきだな\nヤバくなったら逃げる道を考えておこう,35,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,ヤバくなったらってジョーカーは死んで\nハーレーはイカれて俺たちは逃げ場がない\nこれ以上ヤバくなるか?,52,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,上には上があるのさ,9,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,誰かと思ったら,7,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,バットマンの助っ人坊やが助けにきたぜ\nどうした?　彼に会いたいか?,34,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,どうする気だ?　チキンのくせに,15,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,ハーレーから連絡は?,10,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,ない　きっとまだ泣いてんだろ,14,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,早いとこ立ち直ってくれないとこっちも負担だぜ,22,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,お前　ボスの座を乗っ取る気か?,15,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,かもな,3,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,世も末だな,5,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,できないと思ってるのか?,12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,お前は何か売りはあるのか?\nイカれた科学者のフリーズにはフリーズガン\nトゥーフェイスには焼けた顔がある　お前はどうだ?,61,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,何か考えとく,6,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,お前の売りはせいぜいママが感謝祭の七面鳥を\n焦がしたからって別の七面鳥を手に入れるために\nよその家族を抹殺しちまったってことくらいだろ,69,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,ターキーマンか　イケるな,12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,それ以上ムダ口を叩いたら痛い目に遭わすぞ,20,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,どうした　ターキーマン?,12,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,グワッグワッ,6,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,うるさい　黙れ　,8,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,落ち着け　ちょっとおちょくっただけさ,18,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,今度俺をターキーマン呼ばわりしたら\nゲンコツで顔に穴を開けるぞ,32,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,俺たちマジで転職を考えたほうがいいと思うぜ,21,w,
-Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,ジメジメした暗いトンネルに\n隠れるような身になるとは思いもしなかった,35,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,何か見つかったか?,9,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,いや　ガラクタばかりだ!　どこもゴミの山だ,21,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,探し続けろ　何か金目のものがあるはずだ\nこのイカれた街を出るには金しかない,38,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,解決策を求めて手当たり次第あさってるようじゃ\n俺たちお先真っ暗ってことだな,38,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,あきらめるな　何か見つかる　金になるような武器とか\n大悪党の隠し金とか　万が一ってこともあるだろ?,50,w,
-Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,ないね　俺たちはここで死ぬ\nハーレーがキレて俺たちの頭に銃を突きつけ\nなければ他のイカれ野郎にやられるさ,54,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,これで暗号は1つ　あと2つ必要だ,16,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,あと1つ暗号が分かればハーレークィンの\nセキュリティ・システムを突破できる,38,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,暗号がそろったぞ　お次はハーレークィンだ,20,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,暗号がないと警官たちを救出できない,17,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,暗号がなければ意味がない　まず暗号を手に入れないと,25,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,他に誰がいる?\n彼女の手下どもが俺の部下を待ち伏せして\n製鋼所の方へ連れていったが近づけない,48,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,俺に任せろ,5,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,大丈夫か?\n彼女は君を恨んでるぞ　ワナかもしれない,26,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,これ以上ケガ人が出ないよう退却して\nあとは俺に任せてくれ,29,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,ひどい姿だな,6,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,自分を責めてるんだろうがやめとけ\n君のせいじゃない,26,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,この騒ぎが片付いたら別の問題で話がある　覚えてるな?,26,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,とにかくここを見張ってろ\nあのイカれ女が逃げ出したら面倒だ　いいな?,35,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,ハーレークィンか?,9,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,無線は警官のものだ,9,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,彼がどこへ連れていかれたか\n付近に証拠があるかも　犯行現場を再現するか,36,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,この血痕は警官のものだ,11,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,これを追跡すれば行き先が分かるかもしれない,21,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,クィンの手下どもが消えた警官たちの話をしてた\nここにいたなら何か手がかりが残されてるかもしれない,49,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,全隊に告ぐ　こちらゴードン\n今からアーカム・シティを封鎖する\nいまだ行方不明の警官については全力で捜索している,57,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,ゴッサム市警警官は全員退却せよ\n今すぐにだ　英雄気取りはやめとけ\nすでに大勢失いすぎた,45,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,SWATチームは包囲の位置についた\n海への出口は封鎖した　これ以上あの女に\n部下を持っていかれてたまるか,54,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,失礼します　本部長,9,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,取り込み中だ　ミス・ヴェイル\nおい　この...レポーターをどかせ　早くしろ,38,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,バットマンはアーカム・シティに\nいるんですか?　ちょっと触らないでよ!\n何か秘密ですか本部長?　何を隠してるんですか?,61,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,ユニット26　応答せよ,11,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,ユニット71からウェイン大通りで10-14の\n連絡が入った　繰り返す　ウェインで10-14,46,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,全隊へ　応答せよ,8,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,市庁舎で10-10の可能性,13,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,先の10-54は現在ゴッサム総合病院,18,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,了解　ユニット963　アドレスを確認せよ,20,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,司令所へ　現在地で10-12発生　応援を頼む　,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,銃撃だ　警官が倒れた　撃たれたぞ!\n応援要請　急げ!,27,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,持ち場で10-16の可能性\n5丁目とメイン通りで容疑者を追跡中,32,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,容疑者が倒れた　繰り返す　容疑者が倒れた,20,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,応援はどうした?,8,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,司令所へ　ネコが木から下りれなくて\n飼い主が慌ててる　指示を頼む,33,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,司令所へ　ミラー交差点で複数の\n車両による事故発生　至急救急チームを頼む\nミラーで10-53発生,50,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,俺たちここで何してんだ?　スイッチの見張りなんて\nバカげてる　ここは秘密じゃなかったのか?\n大体ここに来る奴なんかいるのか?,64,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,バットマンとか?,8,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,バカ言え　第一これは解析不可能なはずだろ?\nそれにジョーカーが死んでからバットマンは\n姿を見せてないらしい　罪悪感に駆られてるんだろうな,70,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,奴がジョーカーを殺したのかな?,15,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,いや　奴のやり方に反する,12,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,分からないぜ　友達だったわけじゃないし,19,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,確かに　どっちにしても俺たちが何でクィンのために\nこのスイッチを見張ってるかの答えにはなってない,49,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,彼女が俺たちの頭に弾をぶち込むか\nもっとひどいことを防ぐためだと思いたい,37,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,まともな理由だな,8,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,警官どもはどこへ行った?,12,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,ハーレーが移動させた,10,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,どこへ?,4,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,分かるだろ,5,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,ああ　あの秘密の...,11,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,黙れ　ウスノロ,7,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,何?,2,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,誰かに知られたらマズいだろ?　頭を使え\nマイクの装置を使って誰かが盗聴してたらどうする?\nバットマンが聞いてたら最悪だ\nお前がしくじったとハーレーに白状するのか?,84,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,バットマンが来ると思うか?,13,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,そうだな　あり得る,9,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,どうかな　Jが死んで以来　彼は消えたって聞いたぞ　,25,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,Jを殺して以来ってことだろ,13,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,証拠はないしバットマンは殺しはやらないんだろ?,23,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,俺は現場にいた\nバットマンが映画館からボスを抱えて出てきた,30,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,俺には有罪に見えたぜ,10,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,ハーレーは落ち込んでた　あれ以来おかしいんだ,22,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,でもバットマンが殺したとは思えない,17,w,
-Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,お前がどう思おうと関係ねえよ　ハーレーが警官どもを\n拘束してるが今の彼女はまともじゃない　俺たち以外に\nやつ当たりできる相手がいてよかった　そうだろ?,77,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,もう安心だ,5,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,会えてよかった,7,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,何があった?　ほかの連中は?,14,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,待ち伏せされて製鋼所の外まで\n連れてかれてボコボコにされた\n他のみんなはどこかへ引きずられていき\n俺はここへ連れてこられた,64,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,俺が捜し出す　隠れて待っててくれ,16,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,話したくない?\n気にするな　俺はここで待ってるよ,25,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,ありがとう　殺されるかと思った,15,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,命の恩人だ,5,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,警官の1人だ,6,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,後悔しても遅いぞ!,9,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,行け　バットマン!　やっつけちまえ!,18,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,痛い目に遭わされた?,10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,何か言いたいことは?　どうかしたか?　いたぶられてる?,27,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,早く　下ろしてくれ!,10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,何を待ってるんだ?　俺を下ろせ!,16,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,助けてくれ!,6,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,助けて!,4,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,誰か　助けて!,7,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,お願いだ!,5,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,封鎖されたアーカム・シティから\nヴィッキー・ヴェイルが中継でお送りしています\nゴッサムを揺るがせた運命の事件からほんの\n数週間ですが再び混乱を極めています,80,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,数分前バットマン自身がゴッサム市警\nのゴードン本部長と話しているのを見かけました\n何の話をしていたのでしょう?,57,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,警官数人が行方不明との\n情報が入っていますがアーカムの建物の外側\nを見る限りハーレークィンが何らかの形で\n関わっているのは明白です,68,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,クィンは恋人のジョーカーが\n死亡した夜にアーカム・シティから移されました\n市に提出された精神科医の報告書をそのまま引用\nすると“彼女は相当異常を来たしていた”そうです,86,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,クィンは3日前に臨時の拘束施設から\n脱走しました　彼女の現在の居場所は私の\nすぐ後ろのようです　スタジオへ戻します,59,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,頼む　こんなことをする必要はない,16,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,必要がないからってやめる必要もないさ\n子分って立場がどんなにつらいか分かんねえだろ?\nイカれた奴の命令を聞いて黙って従うんだぜ?,66,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,あのイカれ女に怒鳴られるのが楽しいと思うか?,22,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,キツいぜ　ヒマこいてドーナツ食ってる警官も\n結構キツいだろうけどな,34,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,だから俺たちはゲームで息抜きするんだ,18,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,死んだ警官にシッポをピンで止めるゲームをしようと\n思ったが名案が浮かんだ,37,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,ピニャータ・タイム!,10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,やめてくれ　助けて!,10,w,
-Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,お前の中に何が詰まってるのか見たいんだ\nアメ玉じゃなかったらガッカリだな,37,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,バットマンにはもう時間がない\n一刻も早く助け出さないと,28,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,バットマンが閉じ込められてるあれには\nもう酸素がない　急がねば,32,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,ガラスが割れない　他の救出法を考えなければ,21,w,
-Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,ガラスが厚すぎる　バットマンを救うのに\n他の手を考えねば,29,w,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,この扉は開かない　別のルートを探す,17,w,
-Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,こっちからは通れない　扉が溶接してある,19,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,バットマンは近くにいるはずだ　このまま捜そう,22,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,まだ生きてたらバットマンには僕が必要だ\nハーレーにガジェットを奪われてるだろうからな,43,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,多機能ベルトの防衛システムが働いて手下はこれを\n使えなかったんだ　バットマンが近くにいるといいが,49,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,バットマンを見つけ出さねば,13,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,どこなんだ?\nバットマンはここのどこかにいるはずだ,26,w,
-Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,頼むよ　ブルース　どこへ行った?,16,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,クソッ　あの中に閉じ込められてる　めい想状態に\nなっているらしい　急がないと酸素がなくなる,46,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,バットマンのやり方で行け\n証拠を探さずに現場を去るな,27,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,ハーレークィンを見つけないと\nバットマンがあの中で死んでしまう,32,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,ハーレーが作ったジョーカーの像が邪魔して\nバットマンの所へ行けない,34,w,
-Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,このセキュリティパネルが像を制御しているらしい\nキーを見つけないとバットマンが死んでしまう\nハーレーを捜し出してキーをもらってこよう,68,w,
-Speech_PDLC_SEQ_BM_HQ_END_01,0,よこせ!,4,w,
-Speech_PDLC_SEQ_BM_HQ_END_02,0,あげるわボケ　どうせ...役に...立たないわ,23,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,助かったぞ,5,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,それはどうかしら　コウモリ頭,14,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,ねんねの時間よ,7,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,痛い?　お気の毒様,9,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,みんな　おいで,7,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,何してる?,5,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,急ぐのよ　ウスノロども,11,w,
-Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,ハーレーを怒らすな,9,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,彼を見つけた,6,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,よかった　無事なの?,10,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,クィンに閉じ込められてる,12,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,助け出して,5,w,
-Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,現場を見ると彼女は思った以上にイカれてる\n付近を調べて救出法を検討するよ,37,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,触らないで!,6,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,キーを!,4,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,絶対見つからないわ　ドジ!,13,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,そうかな?,5,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,やめて!　私のよ　放して!,13,w,
-Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,仰せのとおりに,7,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,遅かったな,5,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,“ありがとう”は?,9,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,警官たちはどうした?,10,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,言うわけないか,7,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,連中のことなら心配ないわ　コウモリ頭\nどうせ死ぬんだし　あんたもね!,35,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,警官は任せた　俺は爆弾を解除する,16,w,
-Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,せいぜい頑張って　負け犬ちゃん,15,w,
-Speech_PDLC_THUG1_Random_COLD_01,0,まだこんな所でケツを凍らせてる,15,w,
-Speech_PDLC_THUG1_Random_COLD_02,0,さっさと終わらせてアーカム・シティを出ようぜ\n凍えちまうぞ,30,w,
-Speech_PDLC_THUG1_Random_COLD_03,0,どんだけ寒くなったら誰かさんはコートの支給を\n思いつくんだ?,31,w,
-Speech_PDLC_THUG1_Random_COPS_01,0,どっちにしろサツの連中は死ぬ,14,w,
-Speech_PDLC_THUG1_Random_COPS_02,0,サツは嫌いだ　ハーレーが思い切りやっちまえばいい,24,w,
-Speech_PDLC_THUG1_Random_COPS_03,0,何で俺にもブタの1人くらい始末させてくれないんだ?,25,w,
-Speech_PDLC_THUG1_Random_STUFF_01,0,バットマンは絶対この辺には顔を見せない,19,w,
-Speech_PDLC_THUG1_Random_STUFF_02,0,誰が何と言おうとバットマンがジョーカーを殺したんだ\n俺には分かる,33,w,
-Speech_PDLC_THUG1_Random_STUFF_03,0,なあハーレー\nブタどもをさっさと始末してズラかろうぜ,27,w,
-Speech_PDLC_THUG1_Random_STUFF_04,0,ハーレーはまた男と付き合う気はあるのかな?,21,w,
-Speech_PDLC_THUG1_Random_STUFF_05,0,バットマンやロビンとか善人面した奴を見かけたら\n眉間に弾をぶち込んでやる,37,w,
-Speech_PDLC_THUG1_Random_STUFF_06,0,ここにおさらばする日が待ち遠しい,16,w,
-Speech_PDLC_THUG2_Random_COLD_01,0,外は今も死ぬほど寒いぜ,11,w,
-Speech_PDLC_THUG2_Random_COLD_02,0,ハーレーは死んでも俺たちに防寒具をよこさない気か?,25,w,
-Speech_PDLC_THUG2_Random_COLD_03,0,あの女のために凍え死にするのはご免だぜ,19,w,
-Speech_PDLC_THUG2_Random_COPS_01,0,何でとっととサツを始末してズラからねえんだ?,22,w,
-Speech_PDLC_THUG2_Random_COPS_02,0,マヌケなサツどもが捕まるからこんなことに\nどうなっても自業自得だぜ,34,w,
-Speech_PDLC_THUG2_Random_COPS_03,0,これ以上部下を拘束されるほどゴードンは\nマヌケじゃないよな,30,w,
-Speech_PDLC_THUG2_Random_STUFF_01,0,参ったな　嫌な予感がするぜ,13,w,
-Speech_PDLC_THUG2_Random_STUFF_02,0,ハーレーは今もイカれてる　怒らせたらヤバいぞ,22,w,
-Speech_PDLC_THUG2_Random_STUFF_03,0,俺に言わせればハーレーは復讐なんかあきらめて\n医者に診てもらうべきだ,35,w,
-Speech_PDLC_THUG2_Random_STUFF_04,0,おや　ストレンジの切れ端があるぞ　奴の耳かな?\n違うな　ただの腐った肉だ,37,w,
-Speech_PDLC_THUG2_Random_STUFF_05,0,一刻も早くここを出たい,11,w,
-Speech_PDLC_THUG2_Random_STUFF_06,0,Jが死んだなんていまだに信じられない　変な感じだ,24,w,
-Speech_PDLC_THUG3_Random_COLD_01,0,あのイカれた女はこの服をもう少し温かくしようとは\n思わなかったのかね,35,w,
-Speech_PDLC_THUG3_Random_COLD_02,0,寒すぎる,4,w,
-Speech_PDLC_THUG3_Random_COLD_03,0,何でここはいつも死ぬほど寒いんだ?,17,w,
-Speech_PDLC_THUG3_Random_COPS_01,0,警官どもはバットマンを捕まえるためのワナだ,21,w,
-Speech_PDLC_THUG3_Random_COPS_02,0,ハーレーは今頃もう警官どもを始末してるだろ,21,w,
-Speech_PDLC_THUG3_Random_COPS_03,0,アーカム・シティにノコノコやってくる\nマヌケなサツは拷問されたって仕方ない,38,w,
-Speech_PDLC_THUG3_Random_STUFF_01,0,Jが死んでからハーレーは正気じゃないんだ,20,w,
-Speech_PDLC_THUG3_Random_STUFF_02,0,いまだにここから報道したがる\nヴィッキー・ヴェイルの気持ちが謎だ,33,w,
-Speech_PDLC_THUG3_Random_STUFF_03,0,ここには他にも悪党が残っているのかな?\n皆よそへ移されたのか?,32,w,
-Speech_PDLC_THUG3_Random_STUFF_04,0,ここは大嫌いだ　一刻も早くここを出たい,19,w,
-Speech_PDLC_THUG3_Random_STUFF_05,0,ジョーカーが死ぬわけがない　俺は信じないぞ,21,w,
-Speech_PDLC_THUG3_Random_STUFF_06,0,ジョーカーは食わせ者だ　死んじゃいない\nあれはクレイフェイスかマネキンだ　間違いない,43,w,
-Speech_PDLC_THUG5_Random_COLD_01,0,クソ寒いな,5,w,
-Speech_PDLC_THUG5_Random_COLD_02,0,これ以上外にいたら凍傷になっちまう　もっと重傷かも,25,w,
-Speech_PDLC_THUG5_Random_COLD_03,0,もう夏か?　ちくしょう!　雪が増えてる,19,w,
-Speech_PDLC_THUG5_Random_COPS_01,0,何で俺にサツを始末させてくれねえんだ?,19,w,
-Speech_PDLC_THUG5_Random_COPS_02,0,ハーレーがここまでサツを生かしておくとは思わなかった,26,w,
-Speech_PDLC_THUG5_Random_COPS_03,0,ハーレーがぶち切れてるぞ\nサツどもに勝ち目はないな,26,w,
-Speech_PDLC_THUG5_Random_STUFF_01,0,俺はこんな所で何してるんだ?,14,w,
-Speech_PDLC_THUG5_Random_STUFF_02,0,アーカム・シティ　相変わらずの肥溜めだ,19,w,
-Speech_PDLC_THUG5_Random_STUFF_03,0,ここは悪い思い出ばかりだ\nバットマンがジョーカーを抱えて出てきたのを思い出す,39,w,
-Speech_PDLC_THUG5_Random_STUFF_04,0,ハーレーはバットを本気でやる気だ,16,w,
-Speech_PDLC_THUG5_Random_STUFF_05,0,フリーズはどうなった?,11,w,
-Speech_PDLC_THUG5_Random_STUFF_06,0,ブルース・ウェインがここを生きて出られるとは\n思わなかった,30,w,
+Speech_PDLC_DEATH_01,0,大変!　みんな死んじゃったわ\n誰がバットマンを救うの?,28,w,BANK:3450D742
+Speech_PDLC_DEATH_02,0,お気の毒ね　おバカさん,11,w,BANK:1D813D10
+Speech_PDLC_DEATH_03,0,ミスターJを死なせたからには\nただじゃおかないよ,25,w,BANK:358BD18D
+Speech_PDLC_DEATH_04,0,痛い目にあえばいいのさ,11,w,BANK:3FC89D7F
+Speech_PDLC_HARLEY_HEADS_01,0,放っといてよ!　いいから構わないで!,18,w,BANK:06DD46DC
+Speech_PDLC_HARLEY_HEADS_02,0,何よ　あたしに構うなって言ったでしょ\n医者に独りの時間を持てって言われたのさ\n立ち直る助けになるって...ミスターJのことで...,67,w,BANK:1561699A
+Speech_PDLC_HARLEY_HEADS_03,0,どこまでバカなの?\n邪魔するなと言ったでしょ,23,w,BANK:3A79E081
+Speech_PDLC_HARLEY_HEADS_04,0,そこのマヌケ!　あんたよ!　邪魔だってば\n世界一のプランをたてなきゃならないのに\nあんたがいると気が散って頭が働かないよ,62,w,BANK:220BE18A
+Speech_PDLC_HARLEY_HEADS_05,0,ボタンを押して楽しかった?　これであんた\nもリスト入り　私とミスターJを怒らせた連中のリストよ\nミスターJはもういないから私1人で思い知らせてやるわ,76,w,BANK:11B1EAA2
+Speech_PDLC_HQ_PA_bombsdeactivated_01,0,さぞやご満足なんでしょうね　コウモリ頭,19,w,BANK:28DF6670
+Speech_PDLC_HQ_PA_bombsdeactivated_02,0,まだ終わっちゃいないよ\nあたしはあんたごときに止められやしない!,33,w,BANK:2019671A
+Speech_PDLC_HQ_PA_bombsdeactivated_03,0,サプライズよ\nジョーカーがあたしを誇りに思うわ\n今彼と一緒にいるの　捜し出す勇気はある?,46,w,BANK:29CC4567
+Speech_PDLC_INTERROGATION_Harley01_01,0,暗号だ!　早くしろ!,10,w,BANK:3A19CD9A
+Speech_PDLC_INTERROGATION_Harley01_02,0,頼む　暴力はやめてくれ!　これだ,16,w,BANK:0E16764A
+Speech_PDLC_INTERROGATION_Harley01_03,0,おやすみ,4,w,BANK:34D2DDDE
+Speech_PDLC_INTERROGATION_Harley02_01,0,暗号だ　白状しないと痛い目に遭うぞ,17,w,BANK:3FC2900F
+Speech_PDLC_INTERROGATION_Harley02_02,0,これだ　頼む　面倒はご免だ,13,w,BANK:3BBD0720
+Speech_PDLC_INTERROGATION_Harley02_03,0,手遅れだ,4,w,BANK:0A97788B
+Speech_PDLC_INTERROGATION_Harley03_01,0,暗号をよこせ,6,w,BANK:09A03AC8
+Speech_PDLC_INTERROGATION_Harley03_02,0,もちろんさ　ほら　あんたの望みどおりだ,19,w,BANK:31E0BDD8
+Speech_PDLC_INTERROGATION_Harley_Security_01,0,扉の開け方を教えろ\nウソついて時間をムダにするなよ　どうせバレる,33,w,BANK:28EC6B7E
+Speech_PDLC_INTERROGATION_Harley_Security_02,0,ハーレーは信用できる相手にだけ暗号カードを渡した\n入るには3つの暗号が要る\n頼む　ありかを教えるから勘弁してくれ!,59,w,BANK:0E3CA115
+Speech_PDLC_INTERROGATION_Harley_Security_03,0,手加減するよ,6,w,BANK:1661C510
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01,0,さて　あんたをどうしようかしら?,16,w,BANK:0CFB0A18
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02,0,ミスターJならどうするかしら?\n小さく切り刻んでパイにして孤児院に送るとか?\n笑える?　どう思う子ブタちゃん?,57,w,BANK:11A42958
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03,0,死ね!,3,w,BANK:1B413E9D
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04,0,そんな口をきいていいの?\n私は愛しい人の残酷な死が原因でストレス障害を患ってるの\n医者の話では極度の罪悪感や残虐性の発作が\n起きかねないそうよ　お気の毒さまね,82,w,BANK:25E5D6AF
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05,0,どうかしてる!\nあんたの彼氏に起こったことは自業自得だ,28,w,BANK:21835574
+Speech_PDLC_PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06,0,あんた　あたしを怒らせる気?\n殺されたいの?\nジョーカーのためにあんたの舌を引っこ抜いてやる\nああミスターJ　何でいっちゃったの?\nあたしが何かした?,79,w,BANK:21CF58C7
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_02,0,頼むよ　ゴッサム市警が突入してくる\n皆殺しにされるぞ,27,w,BANK:36260CF0
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_03,0,ホント?　そんなわけないわ,13,w,BANK:25AB0F91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_05,0,どうかしてるぞ!,8,w,BANK:223C4C91
+Speech_PDLC_PDLC_A1_CH1_HQ_TAUNT_COPS_06,0,いいえ　あたしは喪に服してるの\n忘れないでちょうだい,27,w,BANK:2E74A68C
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_01,0,ちょっと黙ってて\n考えがまとまらないでしょ!,23,w,BANK:2147C250
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_02,0,痛むか?,4,w,BANK:33E8504A
+Speech_PDLC_PDLC_A1_CH1_HQ_intro_one_shot_03,0,お黙り　バカタレ\nあとで必要だから生かしてるだけよ,26,w,BANK:3285C44E
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_01,0,この負け犬は誰だ?,9,w,BANK:3F07FBC6
+Speech_PDLC_PDLC_A1_CH1_POST_INTRO_THUGS_02,0,ロビンだ　殺しちまえ!,11,w,BANK:08834764
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_01,0,こんばんは　ゴッサム\nこちらはヴィッキー・ヴェイル\nアーカム・シティからのライブ中継です,46,w,BANK:1CE2DF4F
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_02,0,ハーレークィンに対する\nゴッサム市警の包囲攻撃は2日目を迎えています\n先ほどゴードン本部長に行方不明となっている\nバットマンについてのコメントを求めました,80,w,BANK:35F25615
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_03,0,現在包囲を続けているがご覧のとおり\nゴッサム市警は封じ込めに全力を尽くしてる,39,w,BANK:3FB17E30
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_04,0,本部長　バットマンがアーカム・\nシティにいるという報告について何かコメントは?,40,w,BANK:187AE3DB
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_05,0,最後に確認した時は\nバットマンは私の管轄にはなっていなかった,31,w,BANK:1AB41BB1
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_06,0,本当に?　彼の行動を非公式で認可\nしていないということですか?　ジョーカーの遺体は?\n行方は分かったのでしょうか?,59,w,BANK:0109095C
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_07,0,以上で終わりだ　報道陣を追っ払ってくれ,19,w,BANK:3FA55924
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_08,0,これは2週間前のジョーカーの\n死に対する報復だと噂されています\nアーカム・シティは再び封鎖されました,52,w,BANK:0CB43903
+Speech_PDLC_PDLC_A1_CH1_RADIO_WAYNE_09,0,バットマンが中にいるなら\n無事だといいのですが　私の経験からして\nアーカム・シティは閉じ込められたくない場所です\nヴィッキー・ヴェイル　随時現場からお送りします,83,w,BANK:08F5B15B
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01,0,バーブ　行方不明の警官たちを見つけた\nクィンに捕まってた,29,w,BANK:1061F1F6
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02,0,ブルースはどう?,8,w,BANK:0BF04A0D
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03,0,いない　捜査を続ける　ハーレーは何か計画があると\n警官たちに話したらしいが今のところは安全だ,47,w,BANK:09CF74A5
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04,0,気をつけて,5,w,BANK:1D67E080
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05,0,必ず終わらせる　約束するよ,13,w,BANK:3D8D3377
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06,0,そう?　あれ以来いつもの彼じゃないわ...\nタリアのこともジョーカーのことだって一切触れない,47,w,BANK:3016C7C9
+Speech_PDLC_PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07,0,彼を見つけさえすれば力になれる　それしかない,22,w,BANK:3E151B39
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_01,0,助けて!,4,w,BANK:2C3FB341
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_02,0,早く来なさいよ　ノロマ!,12,w,BANK:351917F3
+Speech_PDLC_PDLC_A1_CH3_HQ_Help_03,0,このマヌケを追っ払ってよ!,13,w,BANK:0FF333A0
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_01,0,よく聞いて　ウスノロども!,13,w,BANK:1FEE3B62
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_02,0,この部屋には誰も入れないで　死守するのよ\nどんな手を使ってもいいけど失敗は許さない\nあんたたちがあたしを失望させたら\nミスターJが黙ってないからね,76,w,BANK:31D2C17C
+Speech_PDLC_PDLC_A1_CH3_HQ_INTRO_03,0,当然よ　激怒してあんたたちを皆殺しに\nするかも　目を閉じれないようまぶたを接着剤で止めるか\nグレネードを食わせるか　甘いわ　ミスターJならもっと\nすごいことするはず　何でも心得てた　今のあたしは独り\nあんたたちを頼りにするしかないの　頼んだわよ!,127,w,BANK:132737C8
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_01,0,下ろしてよ　鳥アタマ!,11,w,BANK:3A864242
+Speech_PDLC_PDLC_A1_CH3_HQ_dangle_02,0,目が回る!,5,w,BANK:1551B920
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_01,0,あいつを捜し出して!,10,w,BANK:2FBA9A46
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_02,0,もっと捜すのよ　ここにいるんだから,17,w,BANK:1119EF00
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_03,0,あたしを失望させたらただじゃおかない,18,w,BANK:2D3F8AC0
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_04,0,逃がさないで突き止めるのよ,13,w,BANK:3DC647C5
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_05,0,バットのお友達よ　殺して!,13,w,BANK:22949B2D
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_aware_06,0,あらロビン!　ミスター・ビッグバット\nを捜してるの?　手遅れだったわね!,37,w,BANK:2842A8B6
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_01,0,ミスターJのためよ\n彼をガッカリさせないで,22,w,BANK:31258CF4
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_02,0,あたしの秘密基地に入ってくる奴は皆殺しよ,20,w,BANK:0BE4C3A1
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_03,0,大丈夫　これも計画のうちよ,13,w,BANK:1E4AF980
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_04,0,油断しちゃダメ　怪しげな奴を見かけたら\n頭を吹っ飛ばすのよ　いいわね?,36,w,BANK:341AB2E7
+Speech_PDLC_PDLC_A1_CH3_HQ_orders_unaware_05,0,こうしてるとアーカム・アサイラムを\n思い出す　あの頃は元気だったのに...ミスター...J,46,w,BANK:0F46A18D
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_01,0,こっちへ来て!　負け犬どもがヘマしたわ!,20,w,BANK:2F936E8E
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_02,0,手を貸して!　早く!,10,w,BANK:05165A14
+Speech_PDLC_PDLC_A1_CH3_HQ_reinforcement_03,0,誰かおバカ人員を補充して\nこいつらウスノロすぎる!,26,w,BANK:3E0B2BB7
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_01,0,ロビン!　ロビンよ!,10,w,BANK:1B33DD62
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_02,0,ロビンよ!　ほらあそこ!,12,w,BANK:32ED5D21
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_03,0,何してんの?　奴が現れたのに!,15,w,BANK:02D72AAD
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_04,0,ほら　あそこにいるでしょ!,13,w,BANK:1459E194
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_05,0,じっとして　ドジ　今殺すから!,15,w,BANK:0A018F03
+Speech_PDLC_PDLC_A1_CH3_HQ_spotted_06,0,どこへ行くつもり?,9,w,BANK:2E677029
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_01,0,ありがとう　バットマンが助けて\nくれようとしたが連中に捕まった　居場所は分からない,42,w,BANK:04C6B8C5
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP1_IDLE_02,0,あの女はどうかしてる\n言ってることが正気じゃない,25,w,BANK:1347A349
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_01,0,連中を痛めつけただろうね,12,w,BANK:213BBE7E
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP3_IDLE_02,0,バットマンが死んだとクィンが言ってたが\nまさか本当じゃないよな?,33,w,BANK:14FEDDC6
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_01,0,ありがとう　君がロビンか\nもっとチビかと思った,24,w,BANK:3308A26F
+Speech_PDLC_PDLC_A1_CH3_PDLC_COP4_IDLE_02,0,バットマンは見つかったか?\n無事だといいが,22,w,BANK:2EFA1F36
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01,0,ここアーカム・シティでは\nこう着状態が続いています　数時間前に中へ入るロビンを\n目撃したとの情報がありますが定かではありません\n本当だとしたらバットマンはどうなっているのでしょうか?,94,w,BANK:3D75CD64
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02,0,バットマンがトラブルに\n巻き込まれアーカム・シティにいるのか?\nそれともロビンの単独行動なのか?,50,w,BANK:225DF543
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03,0,ヒューゴ・ストレンジの計画の真相\nがテレビ画面に映し出され　私の場合それを目の前で\n見せられた運命の日　ゴッサム総合病院や他の病院で\n彼の姿が見られたのを覚えておいでかと思います,92,w,BANK:32607571
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04,0,ご存じのようにジョーカーの\n汚染された血液が病院へ運ばれ患者に投与され感染\nが広がりました,47,w,BANK:3EAD995B
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05,0,私たちの知る限りではバットマンが\n治療薬を届け　ジョーカーの計画の犠牲者たちは良好な\n反応を示しています,54,w,BANK:0C1693A9
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06,0,アーカム・シティでバットマンに\n会った際　彼が苦しんでいるのは明らかでした\n彼も菌に感染していたのか?　今は無事なのか?\nあの夜　彼は質問に応じませんでしたが\nまた会えたら必ず真実を聞き出します,101,w,BANK:12A345BC
+Speech_PDLC_PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07,0,こちらはヴィッキー・ヴェイル・\nショー　引き続きアーカム・シティからお送りします,41,w,BANK:04ADD246
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_01,0,早く!　拾え!,7,w,BANK:32A46419
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_02,0,俺はお断りだぜ　あれは危険だ　お前も見ただろ?,23,w,BANK:0545FB8B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_03,0,ただのベルトだろ,8,w,BANK:1E8DD783
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_04,0,いや　バットマンのベルトだ,13,w,BANK:303B3C45
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_05,0,それでもただのベルトだろ\n何だお前　電気ショックが怖いのか?,31,w,BANK:1EBD8D0B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_06,0,やめとけ　お前おちょくられてるんだ!,18,w,BANK:39BEBE5F
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_07,0,そんなことない!,8,w,BANK:1EFB40C5
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_08,0,やっぱりな!,6,w,BANK:05EE231D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_09,0,最後にあのベルトを拾った奴は\n5万ボルトの電流を食らった,29,w,BANK:2736E88B
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_10,0,クソッタレが!　お前が拾え!,14,w,BANK:277DFCE1
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_11,0,いやだね　あれは危険物だ,12,w,BANK:25AE3C7D
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01,0,バットマンは死んだも同然だ,13,w,BANK:03F75FB3
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02,0,バットマンが死んでハーレーが落ち着くといいけどな,24,w,BANK:233145C9
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03,0,ハーレーはどんどんおかしくなってるぜ,18,w,BANK:29422415
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01,0,これいくらで売れるんだろうな?,15,w,BANK:0266ACC7
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02,0,バットマンが死んだら俺のもんだ\nマッド・ハッターかそれともトイマンあたりが\n高い値で買うんじゃないか,52,w,BANK:2DB04D10
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03,0,バットマンがベルトを外すのに抵抗しなかったのが\n不思議だ,29,w,BANK:018A0A64
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01,0,大体　何でここにあるんだ?,13,w,BANK:3DEC525E
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02,0,バットを捕らえた時に奴から奪ったのさ,18,w,BANK:20F53EA6
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03,0,何か仕掛けがあるんじゃないか,14,w,BANK:0E23016A
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04,0,バットマンのことだ\nあいつは賢いから必ず何か企んでる,27,w,BANK:32A4FD49
+Speech_PDLC_PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05,0,今は違う　クィンに捕まって死ぬ運命だ　単純さ\nもう先がない　ジョーカーは死にバットマンもじき死ぬ\n新たな世界の始まりだ,61,w,BANK:35D2952F
+Speech_PDLC_PDLC_B1_CH2_HELPME_01,0,縛られてるんだ　バットマン,13,w,BANK:1B70C703
+Speech_PDLC_PDLC_B1_CH2_HELPME_02,0,頼む　外してくれ,8,w,BANK:301E2D42
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01,0,泣くなブタ野郎　まだ息はあるじゃないか,19,w,BANK:203204F5
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02,0,とは言ってもそれが続くとは限らない　周りを見ろ\n俺が殺さなくても上にいる仲間が殺す\nほらスナイパーライフルが見えるだろ?　あれは強烈だ　,70,w,BANK:12A36774
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03,0,お前の体を細かいパーツごとの標的にして\nそれを順番に吹っ飛ばせるらしいぜ,37,w,BANK:2AFCCDC9
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04,0,なあ驚くほどのことじゃない　俺は悪者で\nお前は正義の味方だろ?　相性が悪いのは当然だ\n仕方ない　今更どうにもならないぜ,61,w,BANK:132DD942
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05,0,だから俺がお前に何をしようとお前がこのまま\n縛られていればいずれは俺がお前を殺す\nその前に拷問するかもしれない\n耳を切り落とすか何か　でもいずれ殺す,77,w,BANK:04738DF0
+Speech_PDLC_PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06,0,おい　気絶するなよ　お楽しみはこれからだぜ,21,w,BANK:201D532B
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_01,0,泣くな　ブタ　まだ始まったばかりだ,17,w,BANK:02591874
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_02,0,生き延びればそれだけ痛みも長引くってわけだ,21,w,BANK:1D8D4F15
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_03,0,こんな死に方をするとは思わなかったか?,19,w,BANK:187047BD
+Speech_PDLC_PDLC_B1_CH2_Thug_taunts_random_04,0,女房はいるのか?　彼女は?\nお前を始末したら彼女たちを訪ねてやろうか?,36,w,BANK:029EF078
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_01,0,ティム?　どうなってるの?　彼を見つけた?,21,w,BANK:116FD778
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_02,0,何となく,4,w,BANK:327CCB29
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_03,0,どういうこと?,7,w,BANK:36A33220
+Speech_PDLC_PDLC_B1_CH3_Robin_oracle_catchup_04,0,心配ない　あと一息だ　また連絡する,17,w,BANK:245DE1B4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_01,0,早く!　急ぐんだ!,9,w,BANK:3933C9E4
+Speech_PDLC_PDLC_B2_CH1_Doorweld_02,0,ミスは許されないからな,11,w,BANK:106E1E43
+Speech_PDLC_PDLC_B2_CH1_Doorweld_03,0,ハーレーは大げさなのさ\nバットマンはさっきここを通った　今は俺たちのもんさ,38,w,BANK:098FB73B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_04,0,でも誰か他のヒーローが助けに来たらどうする?,22,w,BANK:2A6FABBF
+Speech_PDLC_PDLC_B2_CH1_Doorweld_05,0,何?　奴と組んでるガキか?　ガキにビビッてられるか,25,w,BANK:2D2B800F
+Speech_PDLC_PDLC_B2_CH1_Doorweld_06,0,キャットは?　あれも時々バットと組んでるぜ,21,w,BANK:07E7C44B
+Speech_PDLC_PDLC_B2_CH1_Doorweld_07,0,あの女だって怖くないさ,11,w,BANK:37249877
+Speech_PDLC_PDLC_B2_CH1_Doorweld_08,0,俺は怖い　だからここでしくじるわけにいかないんだ,24,w,BANK:20B51C82
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_01,0,ノンビリしてる場合じゃないぜ,14,w,BANK:1A4E4CC5
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_02,0,取説が必要か?,7,w,BANK:245B96C3
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug1_03,0,こんなに待たされると知ってたら\n本でも持ってくるんだった,29,w,BANK:1BD9757D
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_01,0,黙れ　こっちは仕事してるんだ,14,w,BANK:2EE3C8AC
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_02,0,ほかに行きたい場所でもあるのか?,16,w,BANK:2DA70B5C
+Speech_PDLC_PDLC_B2_CH1_Doorweld_Idle_thug2_03,0,やりたきゃいつでも代わるぜ,13,w,BANK:2D402AE8
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_01,0,さあ!　吹っ飛ばしてやるから頭を突き出せ!,21,w,BANK:0731C200
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_02,0,お前が誰か知らんがそれ以上近づくな!,18,w,BANK:0DDB5AD7
+Speech_PDLC_PDLC_B2_CH1_Gun_fired_taunts_03,0,どうした?　俺の目を見るのが怖いのか?,19,w,BANK:06F0B298
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_01,0,これは一体...誰かいるか?,14,w,BANK:0F8088F1
+Speech_PDLC_PDLC_B2_CH1_Gun_firing_close_02,0,何かが銃を発砲させてるのか?,14,w,BANK:2E48F4EF
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_01,0,進展は?,4,w,BANK:24A67548
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_02,0,まだ何も　心配ない　誰かがここを通ったら\n後悔させてやる,29,w,BANK:1389B709
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_03,0,頼むわよ\nほかの連中に連絡が取れなくて嫌な予感がする,27,w,BANK:18816E7B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_04,0,気にしすぎさ　こいつを殺せば一息つける\nそしたら会いにいってもいいかな?,37,w,BANK:288E4AA6
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_05,0,何ですって?,6,w,BANK:0E85105F
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_06,0,何でもない,5,w,BANK:32CF4602
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_07,0,今あたしを口説こうとした?,13,w,BANK:1CA4597E
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_08,0,ああ　いや　友達として親切にしようとしただけだ,23,w,BANK:33D21B6B
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_09,0,あたしは未亡人よ\nあたしのジョーカーに敵うとでも思うの?\n彼こそ理想の男よ　あの人が恋しくて\n仕方ないのに後釜を狙って土足で踏み込む気?,71,w,BANK:16A67030
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_10,0,違う　誤解ですってば,10,w,BANK:282B96B9
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_11,0,誤解じゃないわ,7,w,BANK:0013DE9D
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_12,0,いや本当に,5,w,BANK:2BDEDCF0
+Speech_PDLC_PDLC_B2_CH1_Intro_conv_thug_and_HQ_13,0,役目を果たせば許すかもしれないけど\nしくじったら後悔するわ　ミスターJ\nこのバカタレどもをどうやって扱ってたの?,58,w,BANK:35F8D82F
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_01,0,ねえ　いるの?　どうなってるの?,16,w,BANK:15E047ED
+Speech_PDLC_PDLC_B2_CH1_Sniper_down_HQ_radio_02,0,まったく　どういうつもりなの?\nねえ誰だか知らないけどそこにいるのは分かってるわ\n聞こえる?　いるのはバレてるんだから手遅れよ,65,w,BANK:0779F072
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_01,0,落ち着け　ここなら安全だ　誰にも気づかれてない\nここは秘密基地だろ?,35,w,BANK:2CA3B048
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_02,0,バットマンは?　一緒にいるガキは?,17,w,BANK:244ADD26
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_03,0,奴がJを殺して以来　どっちも息を潜めてる,20,w,BANK:30C402E5
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_04,0,バットマンはジョーカーを殺してない　ジョーカーは\nアサイラムで自分で打った注射で死んじまったんだ\nあの姿を見ただろ?,60,w,BANK:0F89A05E
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_05,0,俺はそうは聞いてない,10,w,BANK:113BD59F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_06,0,お前が聞いたのはガセネタだ,13,w,BANK:27DDF0D2
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_07,0,俺はハーレーから聞いたんだ\nその場にいた彼女の話だぜ,27,w,BANK:2A827716
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_08,0,その場にはいなかった\n俺もハーレーも映画館の外にいたら\nバットマンがJを抱えて出てきた,45,w,BANK:0C7D0E9F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_09,0,マジか?,4,w,BANK:077704C6
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_10,0,謎なのはクレイフェイスだ　ジョーカーはどうやって\nバットを騙したんだ?,36,w,BANK:1C90277D
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_11,0,灯台下暗しって言うからな,12,w,BANK:07F8CFD3
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_12,0,例えばバットマンが運び出したのが\nクレイフェイスだったら?,30,w,BANK:272FD635
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_13,0,そんなことほざいてると恥かくぞ　そんなバカげた話\nあるわけないだろ　テレビ番組じゃあるまいし,47,w,BANK:1AB5D65F
+Speech_PDLC_PDLC_B2_CH2_Thugs_intro_14,0,いや　マジな話　お前がどう思おうと\n俺たちが知らないことが起きてるんだ　勘で分かる,42,w,BANK:30BBA589
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_01,0,5分だけバットに会わせてくれれば十分だ\nジョーカーの敵を討つ,31,w,BANK:3C542043
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_02,0,奴は上にいるんだろ?　何を待ってる?,18,w,BANK:086A2F9A
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_03,0,別に何も,4,w,BANK:02DEBBF6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_04,0,ならやれよ　奴のいる部屋へ直行してバットマンに\n思い知らせてやれ　俺たちは見物してる,43,w,BANK:3B4702C4
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_05,0,上へ行くのを手伝ってやる,12,w,BANK:1BDD71A3
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_06,0,いやあとでいい　ハーレーには計画があるから\n邪魔したら悪いだろ?,33,w,BANK:3BD90900
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_07,0,根性なしのチキンはつらいだろ?,15,w,BANK:275BC33E
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_08,0,チキンじゃない　指示に従ってるだけだ,18,w,BANK:0291D8A7
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_09,0,だろうな,4,w,BANK:105977F6
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_01,0,誰かと思ったら!,8,w,BANK:03E20E01
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_02,0,ロビン君が遊びにきたぜ,11,w,BANK:0AFD6284
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_03,0,可愛がってやる　覚悟はいいか　坊や?,18,w,BANK:2C539F28
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_04,0,遠慮するな,5,w,BANK:0B671AAB
+Speech_PDLC_PDLC_B3_CH3_Thugs_in_tunnel_return_05,0,楽しそうだ\nまず腕を折ってそれから細い首を折ってやる,27,w,BANK:10ACA5DF
+Speech_PDLC_PDLC_B3_CH3_taunt_random_01,0,一緒に遊ぼうぜ!,8,w,BANK:3ED8A2B7
+Speech_PDLC_PDLC_B3_CH3_taunt_random_02,0,怖くないよ　少ししかいたぶらないから!,19,w,BANK:3F470C36
+Speech_PDLC_PDLC_B3_CH3_taunt_random_03,0,ビビッてるのか　ロビン?,12,w,BANK:333337E9
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01,0,あたしの声が聞こえる　坊や?,14,w,BANK:08C2A3F7
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02,0,気分はどう?\n自分が死ぬって分かってるのかしら\n死ぬ前のジョーカーの気持ちを思い知らせてやりたい,50,w,BANK:11E8437F
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03,0,だからあたしは秘密の部屋から見物するのよ\n絶対見つからないわ　ここに造船所があることも\n知らないでしょ?,54,w,BANK:0F0BC75E
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04,0,ええとハーレー　君は確か彼に話したような気が...,25,w,BANK:3850C328
+Speech_PDLC_PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05,0,あたしが言ったことは無視して\nほんの...ジョークだから　それだけよ　じゃあね　,41,w,BANK:26EBAAA2
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_01,0,この爆弾の仕組みは見覚えがある,15,w,BANK:0EA9328E
+Speech_PDLC_PDLC_B3_CH4_BM_examine_bomb_02,0,まず解除してから調べないと,13,w,BANK:2C4AF387
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_01,0,やっぱりな　爆弾は先週\nゴッサム市警から盗まれた爆薬で作られてる,33,w,BANK:07EDC74D
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_02,0,ハーレークィンは起爆の周波数を変更していない,22,w,BANK:3AFD9507
+Speech_PDLC_PDLC_B3_CH4_BM_post_bomb_explain_03,0,マスクを調整して\n同じ周波数になってる物の場所を突き止める,30,w,BANK:1E6555A3
+Speech_PDLC_PDLC_B3_CH4_HQ_BOMB_INTRO_02,0,さしで勝負よ!　あんたとあたしと\n建物ごと吹っ飛ばす爆弾だけで勝負しよう,37,w,BANK:0B43D29C
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_03,0,今のはとっくに予測してた!,13,w,BANK:1D731F6F
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_04,0,この程度で張り合おうなんて甘いのよ!,18,w,BANK:1868CAE7
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_05,0,何さ　人をバカにするのもいい加減にしな!,20,w,BANK:0570E739
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_07,0,いい加減にあきらめな\nあたしは絶対捕まらない!,24,w,BANK:15C9B80E
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_08,0,今すぐあきらめな　負け犬!,13,w,BANK:178FA39D
+Speech_PDLC_PDLC_B3_CH4_HQ_COUNTER_TAUNT_09,0,ミスターJなら騙されない　あたしもね!,19,w,BANK:274112D9
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_01,0,勝負よ　バット男!\nあんたとあたしと爆弾でね!,24,w,BANK:2EB18498
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_02,0,ノコノコやってきてあたしを止められる\nと思う?　あたしも爆弾もそうはさせないよ!,41,w,BANK:034E38CD
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_03,0,完ぺきね!　あんたはここで死に\nあたしは永遠にミスターJと一緒!,33,w,BANK:283988EF
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_04,0,さあ!　あたしを止めるんでしょ\nやれるもんならやってみな!,30,w,BANK:2692C101
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_05,0,どうしたの?\nあたしの目を見て謝るのが怖い?\n今更謝ってもムダよ　観念するのね　バット!,46,w,BANK:1F7FAD24
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_06,0,火あぶりにして思い知らせてやる!,16,w,BANK:0DEB9D8E
+Speech_PDLC_PDLC_B3_CH4_HQ_FAR_TAUNT_07,0,ミスターJが今のあんたを見たら\n笑いながらあんたの死に目に立ち会うわ!,36,w,BANK:1BF10851
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01,0,気に入らねえな,7,w,BANK:2B64B6B3
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02,0,だが他に選択肢がない\nJが死んでからハーレーはまともじゃない,31,w,BANK:34619058
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03,0,前からまともじゃないさ,11,w,BANK:1594217F
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04,0,確かに　だがひどくなってるぜ\n復讐しか頭にないからな　聞いただろ,33,w,BANK:02C8F108
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05,0,だがバットを捕まえたし奴が死ねば彼女も\n落ち着くんじゃねえか?,32,w,BANK:3F91626C
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06,0,どうかな　ありゃイカれてる　復讐のために\n俺たち全員を巻き込んで殺しかねないぜ\n今までにもそういうことをしでかす奴はいたからな,65,w,BANK:12E18873
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07,0,言えてる　策を考えとくべきだな\nヤバくなったら逃げる道を考えておこう,35,w,BANK:34DAF8DC
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08,0,ヤバくなったらってジョーカーは死んで\nハーレーはイカれて俺たちは逃げ場がない\nこれ以上ヤバくなるか?,52,w,BANK:21CBE1E9
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09,0,上には上があるのさ,9,w,BANK:19EC5E78
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01,0,誰かと思ったら,7,w,BANK:3622FFAB
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02,0,バットマンの助っ人坊やが助けにきたぜ\nどうした?　彼に会いたいか?,34,w,BANK:03CC6F5B
+Speech_PDLC_PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03,0,どうする気だ?　チキンのくせに,15,w,BANK:2B10FA3B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_01,0,ハーレーから連絡は?,10,w,BANK:1633E425
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_02,0,ない　きっとまだ泣いてんだろ,14,w,BANK:38903603
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_03,0,早いとこ立ち直ってくれないとこっちも負担だぜ,22,w,BANK:2BC42969
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_04,0,お前　ボスの座を乗っ取る気か?,15,w,BANK:1D43095B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_05,0,かもな,3,w,BANK:05225C1B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_06,0,世も末だな,5,w,BANK:39E29523
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_07,0,できないと思ってるのか?,12,w,BANK:2B720FFE
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_08,0,お前は何か売りはあるのか?\nイカれた科学者のフリーズにはフリーズガン\nトゥーフェイスには焼けた顔がある　お前はどうだ?,61,w,BANK:25D180E2
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_09,0,何か考えとく,6,w,BANK:0FA9EBE3
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_10,0,お前の売りはせいぜいママが感謝祭の七面鳥を\n焦がしたからって別の七面鳥を手に入れるために\nよその家族を抹殺しちまったってことくらいだろ,69,w,BANK:0204CB9F
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_11,0,ターキーマンか　イケるな,12,w,BANK:2ABB1370
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_12,0,それ以上ムダ口を叩いたら痛い目に遭わすぞ,20,w,BANK:05FA7FAF
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_13,0,どうした　ターキーマン?,12,w,BANK:0354757B
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_14,0,グワッグワッ,6,w,BANK:000C3555
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_15,0,うるさい　黙れ　,8,w,BANK:38425C65
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_chat_16,0,落ち着け　ちょっとおちょくっただけさ,18,w,BANK:29B3BE09
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_01,0,今度俺をターキーマン呼ばわりしたら\nゲンコツで顔に穴を開けるぞ,32,w,BANK:161D8CE4
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_02,0,俺たちマジで転職を考えたほうがいいと思うぜ,21,w,BANK:3585AD2D
+Speech_PDLC_PDLC_C1_CH1_Thugs_intro_randoms_03,0,ジメジメした暗いトンネルに\n隠れるような身になるとは思いもしなかった,35,w,BANK:3C210095
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_01,0,何か見つかったか?,9,w,BANK:31544F1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_02,0,いや　ガラクタばかりだ!　どこもゴミの山だ,21,w,BANK:0FF8BD1E
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_03,0,探し続けろ　何か金目のものがあるはずだ\nこのイカれた街を出るには金しかない,38,w,BANK:337901E5
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_04,0,解決策を求めて手当たり次第あさってるようじゃ\n俺たちお先真っ暗ってことだな,38,w,BANK:0E850536
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_05,0,あきらめるな　何か見つかる　金になるような武器とか\n大悪党の隠し金とか　万が一ってこともあるだろ?,50,w,BANK:243C9890
+Speech_PDLC_PDLC_C2_CH3_Thugs_searching_06,0,ないね　俺たちはここで死ぬ\nハーレーがキレて俺たちの頭に銃を突きつけ\nなければ他のイカれ野郎にやられるさ,54,w,BANK:1E30EADA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_01,0,これで暗号は1つ　あと2つ必要だ,16,w,BANK:357C74BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_02,0,あと1つ暗号が分かればハーレークィンの\nセキュリティ・システムを突破できる,38,w,BANK:24BC3ED3
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_03,0,暗号がそろったぞ　お次はハーレークィンだ,20,w,BANK:2B60E418
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_05,0,暗号がないと警官たちを救出できない,17,w,BANK:130B8C46
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_CODES_06,0,暗号がなければ意味がない　まず暗号を手に入れないと,25,w,BANK:344B8E73
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03,0,他に誰がいる?\n彼女の手下どもが俺の部下を待ち伏せして\n製鋼所の方へ連れていったが近づけない,48,w,BANK:09D8492E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04,0,俺に任せろ,5,w,BANK:3720884B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05,0,大丈夫か?\n彼女は君を恨んでるぞ　ワナかもしれない,26,w,BANK:1C70EFDA
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06,0,これ以上ケガ人が出ないよう退却して\nあとは俺に任せてくれ,29,w,BANK:33EFEF4C
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01,0,ひどい姿だな,6,w,BANK:0D3A6B4B
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02,0,自分を責めてるんだろうがやめとけ\n君のせいじゃない,26,w,BANK:3AD4DFD5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03,0,この騒ぎが片付いたら別の問題で話がある　覚えてるな?,26,w,BANK:12F3545E
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01,0,とにかくここを見張ってろ\nあのイカれ女が逃げ出したら面倒だ　いいな?,35,w,BANK:31CDC381
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02,0,ハーレークィンか?,9,w,BANK:19AB962A
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01,0,無線は警官のものだ,9,w,BANK:2A3BD305
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02,0,彼がどこへ連れていかれたか\n付近に証拠があるかも　犯行現場を再現するか,36,w,BANK:25C90B24
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03,0,この血痕は警官のものだ,11,w,BANK:2BCD0921
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04,0,これを追跡すれば行き先が分かるかもしれない,21,w,BANK:2A30C0A5
+Speech_PDLC_PDLC_OUTSIDE_CH2_BM_searcharea_01,0,クィンの手下どもが消えた警官たちの話をしてた\nここにいたなら何か手がかりが残されてるかもしれない,49,w,BANK:3B348FE2
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01,0,全隊に告ぐ　こちらゴードン\n今からアーカム・シティを封鎖する\nいまだ行方不明の警官については全力で捜索している,57,w,BANK:0E1DDF55
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02,0,ゴッサム市警警官は全員退却せよ\n今すぐにだ　英雄気取りはやめとけ\nすでに大勢失いすぎた,45,w,BANK:39DF5F3E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03,0,SWATチームは包囲の位置についた\n海への出口は封鎖した　これ以上あの女に\n部下を持っていかれてたまるか,54,w,BANK:2C162DCE
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04,0,失礼します　本部長,9,w,BANK:2E8C88BF
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05,0,取り込み中だ　ミス・ヴェイル\nおい　この...レポーターをどかせ　早くしろ,38,w,BANK:272CDDD6
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06,0,バットマンはアーカム・シティに\nいるんですか?　ちょっと触らないでよ!\n何か秘密ですか本部長?　何を隠してるんですか?,61,w,BANK:2B1B18BD
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_01,0,ユニット26　応答せよ,11,w,BANK:14B2F384
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_02,0,ユニット71からウェイン大通りで10-14の\n連絡が入った　繰り返す　ウェインで10-14,46,w,BANK:350E080E
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_03,0,全隊へ　応答せよ,8,w,BANK:22A548A8
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_04,0,市庁舎で10-10の可能性,13,w,BANK:0C5093CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_05,0,先の10-54は現在ゴッサム総合病院,18,w,BANK:24E1EC7A
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_06,0,了解　ユニット963　アドレスを確認せよ,20,w,BANK:0409DB0B
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_07,0,司令所へ　現在地で10-12発生　応援を頼む　,23,w,BANK:3D4F5DEB
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_08,0,銃撃だ　警官が倒れた　撃たれたぞ!\n応援要請　急げ!,27,w,BANK:2770E379
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_09,0,持ち場で10-16の可能性\n5丁目とメイン通りで容疑者を追跡中,32,w,BANK:28F36511
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_10,0,容疑者が倒れた　繰り返す　容疑者が倒れた,20,w,BANK:21475985
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_11,0,応援はどうした?,8,w,BANK:3BAC42EA
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_12,0,司令所へ　ネコが木から下りれなくて\n飼い主が慌ててる　指示を頼む,33,w,BANK:29F29D09
+Speech_PDLC_PDLC_OUTSIDE_CH2_RADIO_IDLES_13,0,司令所へ　ミラー交差点で複数の\n車両による事故発生　至急救急チームを頼む\nミラーで10-53発生,50,w,BANK:1E77C364
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_01,0,俺たちここで何してんだ?　スイッチの見張りなんて\nバカげてる　ここは秘密じゃなかったのか?\n大体ここに来る奴なんかいるのか?,64,w,BANK:165A3656
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_02,0,バットマンとか?,8,w,BANK:2F8FF7CB
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_03,0,バカ言え　第一これは解析不可能なはずだろ?\nそれにジョーカーが死んでからバットマンは\n姿を見せてないらしい　罪悪感に駆られてるんだろうな,70,w,BANK:2B3F810E
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_04,0,奴がジョーカーを殺したのかな?,15,w,BANK:030C5B3D
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_05,0,いや　奴のやり方に反する,12,w,BANK:21C9ACFE
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_06,0,分からないぜ　友達だったわけじゃないし,19,w,BANK:2E87BF22
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_07,0,確かに　どっちにしても俺たちが何でクィンのために\nこのスイッチを見張ってるかの答えにはなってない,49,w,BANK:37F9C2F2
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_08,0,彼女が俺たちの頭に弾をぶち込むか\nもっとひどいことを防ぐためだと思いたい,37,w,BANK:0D71FC57
+Speech_PDLC_PDLC_OUTSIDE_CH2_THUGS_guard_switch_09,0,まともな理由だな,8,w,BANK:3C5FD40E
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01,0,警官どもはどこへ行った?,12,w,BANK:1212B290
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02,0,ハーレーが移動させた,10,w,BANK:22BAA75A
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03,0,どこへ?,4,w,BANK:277D87DE
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04,0,分かるだろ,5,w,BANK:0E97E355
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05,0,ああ　あの秘密の...,11,w,BANK:27E5B980
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06,0,黙れ　ウスノロ,7,w,BANK:377050A2
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07,0,何?,2,w,BANK:151C26FA
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08,0,誰かに知られたらマズいだろ?　頭を使え\nマイクの装置を使って誰かが盗聴してたらどうする?\nバットマンが聞いてたら最悪だ\nお前がしくじったとハーレーに白状するのか?,84,w,BANK:3C20D42F
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09,0,バットマンが来ると思うか?,13,w,BANK:2854B805
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10,0,そうだな　あり得る,9,w,BANK:1E682185
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11,0,どうかな　Jが死んで以来　彼は消えたって聞いたぞ　,25,w,BANK:02DEAF0D
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12,0,Jを殺して以来ってことだろ,13,w,BANK:0691EB22
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13,0,証拠はないしバットマンは殺しはやらないんだろ?,23,w,BANK:3914C499
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14,0,俺は現場にいた\nバットマンが映画館からボスを抱えて出てきた,30,w,BANK:2491FF26
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15,0,俺には有罪に見えたぜ,10,w,BANK:35083189
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16,0,ハーレーは落ち込んでた　あれ以来おかしいんだ,22,w,BANK:34DB0EF8
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17,0,でもバットマンが殺したとは思えない,17,w,BANK:09C374C6
+Speech_PDLC_PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18,0,お前がどう思おうと関係ねえよ　ハーレーが警官どもを\n拘束してるが今の彼女はまともじゃない　俺たち以外に\nやつ当たりできる相手がいてよかった　そうだろ?,77,w,BANK:37B49E20
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01,0,もう安心だ,5,w,BANK:12B43753
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02,0,会えてよかった,7,w,BANK:26AFADEC
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03,0,何があった?　ほかの連中は?,14,w,BANK:1534C01D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04,0,待ち伏せされて製鋼所の外まで\n連れてかれてボコボコにされた\n他のみんなはどこかへ引きずられていき\n俺はここへ連れてこられた,64,w,BANK:37369E06
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05,0,俺が捜し出す　隠れて待っててくれ,16,w,BANK:07B2E7F0
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01,0,話したくない?\n気にするな　俺はここで待ってるよ,25,w,BANK:028C027B
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01,0,ありがとう　殺されるかと思った,15,w,BANK:0482A72D
+Speech_PDLC_PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02,0,命の恩人だ,5,w,BANK:07FE75A9
+Speech_PDLC_PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01,0,警官の1人だ,6,w,BANK:39F3C3CB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_01,0,後悔しても遅いぞ!,9,w,BANK:173F1F2D
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_02,0,行け　バットマン!　やっつけちまえ!,18,w,BANK:137A8FFB
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_03,0,痛い目に遭わされた?,10,w,BANK:1B1EEDA5
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_cheers_BM_04,0,何か言いたいことは?　どうかしたか?　いたぶられてる?,27,w,BANK:026A5C43
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_01,0,早く　下ろしてくれ!,10,w,BANK:337F5B1F
+Speech_PDLC_PDLC_STEEL_B1_CH2_COP_get_me_down_02,0,何を待ってるんだ?　俺を下ろせ!,16,w,BANK:2D9F147D
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_01,0,助けてくれ!,6,w,BANK:38A649DD
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_02,0,助けて!,4,w,BANK:1187B834
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_03,0,誰か　助けて!,7,w,BANK:1C6E80D0
+Speech_PDLC_PDLC_STEEL_B1_CH2_Cop_screams_for_help_04,0,お願いだ!,5,w,BANK:1C2A38AD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01,0,封鎖されたアーカム・シティから\nヴィッキー・ヴェイルが中継でお送りしています\nゴッサムを揺るがせた運命の事件からほんの\n数週間ですが再び混乱を極めています,80,w,BANK:15874FFA
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02,0,数分前バットマン自身がゴッサム市警\nのゴードン本部長と話しているのを見かけました\n何の話をしていたのでしょう?,57,w,BANK:17965418
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03,0,警官数人が行方不明との\n情報が入っていますがアーカムの建物の外側\nを見る限りハーレークィンが何らかの形で\n関わっているのは明白です,68,w,BANK:3D36FDBD
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04,0,クィンは恋人のジョーカーが\n死亡した夜にアーカム・シティから移されました\n市に提出された精神科医の報告書をそのまま引用\nすると“彼女は相当異常を来たしていた”そうです,86,w,BANK:08081B7B
+Speech_PDLC_PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05,0,クィンは3日前に臨時の拘束施設から\n脱走しました　彼女の現在の居場所は私の\nすぐ後ろのようです　スタジオへ戻します,59,w,BANK:314BBE90
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01,0,頼む　こんなことをする必要はない,16,w,BANK:2F90ECCB
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02,0,必要がないからってやめる必要もないさ\n子分って立場がどんなにつらいか分かんねえだろ?\nイカれた奴の命令を聞いて黙って従うんだぜ?,66,w,BANK:05CA77CC
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03,0,あのイカれ女に怒鳴られるのが楽しいと思うか?,22,w,BANK:3725902B
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04,0,キツいぜ　ヒマこいてドーナツ食ってる警官も\n結構キツいだろうけどな,34,w,BANK:0B450535
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05,0,だから俺たちはゲームで息抜きするんだ,18,w,BANK:2834A733
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06,0,死んだ警官にシッポをピンで止めるゲームをしようと\n思ったが名案が浮かんだ,37,w,BANK:361BAA7F
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07,0,ピニャータ・タイム!,10,w,BANK:24E79A6A
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08,0,やめてくれ　助けて!,10,w,BANK:3750B565
+Speech_PDLC_PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09,0,お前の中に何が詰まってるのか見たいんだ\nアメ玉じゃなかったらガッカリだな,37,w,BANK:1629885F
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_01,0,バットマンにはもう時間がない\n一刻も早く助け出さないと,28,w,BANK:0C5667F3
+Speech_PDLC_ROBIN_help_and_thoughts_BATMAN_in_bubble_02,0,バットマンが閉じ込められてるあれには\nもう酸素がない　急がねば,32,w,BANK:031CFB12
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_01,0,ガラスが割れない　他の救出法を考えなければ,21,w,BANK:3014EA0A
+Speech_PDLC_ROBIN_help_and_thoughts_BUBBLE_BATARANG_02,0,ガラスが厚すぎる　バットマンを救うのに\n他の手を考えねば,29,w,BANK:069E7236
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_01,0,この扉は開かない　別のルートを探す,17,w,BANK:30AA31F8
+Speech_PDLC_ROBIN_help_and_thoughts_DoorLocked_02,0,こっちからは通れない　扉が溶接してある,19,w,BANK:295EF354
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01,0,バットマンは近くにいるはずだ　このまま捜そう,22,w,BANK:1017353B
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02,0,まだ生きてたらバットマンには僕が必要だ\nハーレーにガジェットを奪われてるだろうからな,43,w,BANK:2533D6BD
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03,0,多機能ベルトの防衛システムが働いて手下はこれを\n使えなかったんだ　バットマンが近くにいるといいが,49,w,BANK:266ED4C5
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_01,0,バットマンを見つけ出さねば,13,w,BANK:3C6E7E7D
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_02,0,どこなんだ?\nバットマンはここのどこかにいるはずだ,26,w,BANK:32AF05EE
+Speech_PDLC_ROBIN_help_and_thoughts_FIND_Batman_03,0,頼むよ　ブルース　どこへ行った?,16,w,BANK:0E82616B
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Bubble_01,0,クソッ　あの中に閉じ込められてる　めい想状態に\nなっているらしい　急がないと酸素がなくなる,46,w,BANK:12CAF644
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Dont_Leave_01,0,バットマンのやり方で行け\n証拠を探さずに現場を去るな,27,w,BANK:1D337C46
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Key_Reminder_01,0,ハーレークィンを見つけないと\nバットマンがあの中で死んでしまう,32,w,BANK:2865CB40
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_Statue_01,0,ハーレーが作ったジョーカーの像が邪魔して\nバットマンの所へ行けない,34,w,BANK:3E5DC667
+Speech_PDLC_ROBIN_help_and_thoughts_SCAN_switch_01,0,このセキュリティパネルが像を制御しているらしい\nキーを見つけないとバットマンが死んでしまう\nハーレーを捜し出してキーをもらってこよう,68,w,BANK:30B589E8
+Speech_PDLC_SEQ_BM_HQ_END_01,0,よこせ!,4,w,BANK:0A314C7F
+Speech_PDLC_SEQ_BM_HQ_END_02,0,あげるわボケ　どうせ...役に...立たないわ,23,w,BANK:2FAD761F
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_01,0,助かったぞ,5,w,BANK:01B03902
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_02,0,それはどうかしら　コウモリ頭,14,w,BANK:20A278AF
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_03,0,ねんねの時間よ,7,w,BANK:08406F3D
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04,0,痛い?　お気の毒様,9,w,BANK:34F2EA76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_04a,0,みんな　おいで,7,w,BANK:06E890F9
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_06,0,何してる?,5,w,BANK:33A05E76
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_08,0,急ぐのよ　ウスノロども,11,w,BANK:10C7185B
+Speech_PDLC_SEQ_BM_SAVE_COP_HQ_09,0,ハーレーを怒らすな,9,w,BANK:30FECD61
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_01,0,彼を見つけた,6,w,BANK:1BCD3404
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_02,0,よかった　無事なの?,10,w,BANK:1DA9F40B
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_03,0,クィンに閉じ込められてる,12,w,BANK:176AAA50
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_04,0,助け出して,5,w,BANK:1D1AEC68
+Speech_PDLC_SEQ_ROBIN_FINDS_BATMAN_05,0,現場を見ると彼女は思った以上にイカれてる\n付近を調べて救出法を検討するよ,37,w,BANK:0252C9E2
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_01,0,触らないで!,6,w,BANK:158889B1
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_02,0,キーを!,4,w,BANK:2DC3929E
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_03,0,絶対見つからないわ　ドジ!,13,w,BANK:184BA914
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_04,0,そうかな?,5,w,BANK:15B780DA
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_05,0,やめて!　私のよ　放して!,13,w,BANK:35A2F643
+Speech_PDLC_SEQ_ROBIN_HQ_KEY_06,0,仰せのとおりに,7,w,BANK:2AB8913B
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_01,0,遅かったな,5,w,BANK:17355C0D
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_02,0,“ありがとう”は?,9,w,BANK:19415E84
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_03,0,警官たちはどうした?,10,w,BANK:02A75DC0
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_04,0,言うわけないか,7,w,BANK:15BDA29C
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_05,0,連中のことなら心配ないわ　コウモリ頭\nどうせ死ぬんだし　あんたもね!,35,w,BANK:355264BC
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_06,0,警官は任せた　俺は爆弾を解除する,16,w,BANK:1B19F083
+Speech_PDLC_SEQ_ROBIN_RESCUES_BM_07,0,せいぜい頑張って　負け犬ちゃん,15,w,BANK:3D0FD282
+Speech_PDLC_THUG1_Random_COLD_01,0,まだこんな所でケツを凍らせてる,15,w,BANK:0074BE4E
+Speech_PDLC_THUG1_Random_COLD_02,0,さっさと終わらせてアーカム・シティを出ようぜ\n凍えちまうぞ,30,w,BANK:2FDC3CD5
+Speech_PDLC_THUG1_Random_COLD_03,0,どんだけ寒くなったら誰かさんはコートの支給を\n思いつくんだ?,31,w,BANK:0934BECD
+Speech_PDLC_THUG1_Random_COPS_01,0,どっちにしろサツの連中は死ぬ,14,w,BANK:304ACA74
+Speech_PDLC_THUG1_Random_COPS_02,0,サツは嫌いだ　ハーレーが思い切りやっちまえばいい,24,w,BANK:3E3CE867
+Speech_PDLC_THUG1_Random_COPS_03,0,何で俺にもブタの1人くらい始末させてくれないんだ?,25,w,BANK:10DF5D97
+Speech_PDLC_THUG1_Random_STUFF_01,0,バットマンは絶対この辺には顔を見せない,19,w,BANK:351AA3B4
+Speech_PDLC_THUG1_Random_STUFF_02,0,誰が何と言おうとバットマンがジョーカーを殺したんだ\n俺には分かる,33,w,BANK:12E784F4
+Speech_PDLC_THUG1_Random_STUFF_03,0,なあハーレー\nブタどもをさっさと始末してズラかろうぜ,27,w,BANK:29ACCF53
+Speech_PDLC_THUG1_Random_STUFF_04,0,ハーレーはまた男と付き合う気はあるのかな?,21,w,BANK:09D63499
+Speech_PDLC_THUG1_Random_STUFF_05,0,バットマンやロビンとか善人面した奴を見かけたら\n眉間に弾をぶち込んでやる,37,w,BANK:1DA14AC2
+Speech_PDLC_THUG1_Random_STUFF_06,0,ここにおさらばする日が待ち遠しい,16,w,BANK:053A90E8
+Speech_PDLC_THUG2_Random_COLD_01,0,外は今も死ぬほど寒いぜ,11,w,BANK:00E177A6
+Speech_PDLC_THUG2_Random_COLD_02,0,ハーレーは死んでも俺たちに防寒具をよこさない気か?,25,w,BANK:14763E79
+Speech_PDLC_THUG2_Random_COLD_03,0,あの女のために凍え死にするのはご免だぜ,19,w,BANK:33C99941
+Speech_PDLC_THUG2_Random_COPS_01,0,何でとっととサツを始末してズラからねえんだ?,22,w,BANK:2FA96EF8
+Speech_PDLC_THUG2_Random_COPS_02,0,マヌケなサツどもが捕まるからこんなことに\nどうなっても自業自得だぜ,34,w,BANK:3878830B
+Speech_PDLC_THUG2_Random_COPS_03,0,これ以上部下を拘束されるほどゴードンは\nマヌケじゃないよな,30,w,BANK:29CE9004
+Speech_PDLC_THUG2_Random_STUFF_01,0,参ったな　嫌な予感がするぜ,13,w,BANK:243705C8
+Speech_PDLC_THUG2_Random_STUFF_02,0,ハーレーは今もイカれてる　怒らせたらヤバいぞ,22,w,BANK:1EEA5D99
+Speech_PDLC_THUG2_Random_STUFF_03,0,俺に言わせればハーレーは復讐なんかあきらめて\n医者に診てもらうべきだ,35,w,BANK:113D4C7A
+Speech_PDLC_THUG2_Random_STUFF_04,0,おや　ストレンジの切れ端があるぞ　奴の耳かな?\n違うな　ただの腐った肉だ,37,w,BANK:1E7ABF81
+Speech_PDLC_THUG2_Random_STUFF_05,0,一刻も早くここを出たい,11,w,BANK:2CB893CA
+Speech_PDLC_THUG2_Random_STUFF_06,0,Jが死んだなんていまだに信じられない　変な感じだ,24,w,BANK:0046BBE0
+Speech_PDLC_THUG3_Random_COLD_01,0,あのイカれた女はこの服をもう少し温かくしようとは\n思わなかったのかね,35,w,BANK:0834351B
+Speech_PDLC_THUG3_Random_COLD_02,0,寒すぎる,4,w,BANK:3D1AD060
+Speech_PDLC_THUG3_Random_COLD_03,0,何でここはいつも死ぬほど寒いんだ?,17,w,BANK:1AC769D7
+Speech_PDLC_THUG3_Random_COPS_01,0,警官どもはバットマンを捕まえるためのワナだ,21,w,BANK:184CF027
+Speech_PDLC_THUG3_Random_COPS_02,0,ハーレーは今頃もう警官どもを始末してるだろ,21,w,BANK:38D5F652
+Speech_PDLC_THUG3_Random_COPS_03,0,アーカム・シティにノコノコやってくる\nマヌケなサツは拷問されたって仕方ない,38,w,BANK:0526CD6F
+Speech_PDLC_THUG3_Random_STUFF_01,0,Jが死んでからハーレーは正気じゃないんだ,20,w,BANK:3DE298D1
+Speech_PDLC_THUG3_Random_STUFF_02,0,いまだにここから報道したがる\nヴィッキー・ヴェイルの気持ちが謎だ,33,w,BANK:02BB68D6
+Speech_PDLC_THUG3_Random_STUFF_03,0,ここには他にも悪党が残っているのかな?\n皆よそへ移されたのか?,32,w,BANK:18B9E447
+Speech_PDLC_THUG3_Random_STUFF_04,0,ここは大嫌いだ　一刻も早くここを出たい,19,w,BANK:330D0CC4
+Speech_PDLC_THUG3_Random_STUFF_05,0,ジョーカーが死ぬわけがない　俺は信じないぞ,21,w,BANK:2605E85A
+Speech_PDLC_THUG3_Random_STUFF_06,0,ジョーカーは食わせ者だ　死んじゃいない\nあれはクレイフェイスかマネキンだ　間違いない,43,w,BANK:3D0B88C8
+Speech_PDLC_THUG5_Random_COLD_01,0,クソ寒いな,5,w,BANK:2B04D935
+Speech_PDLC_THUG5_Random_COLD_02,0,これ以上外にいたら凍傷になっちまう　もっと重傷かも,25,w,BANK:1043B020
+Speech_PDLC_THUG5_Random_COLD_03,0,もう夏か?　ちくしょう!　雪が増えてる,19,w,BANK:3EB8455B
+Speech_PDLC_THUG5_Random_COPS_01,0,何で俺にサツを始末させてくれねえんだ?,19,w,BANK:3873EA3A
+Speech_PDLC_THUG5_Random_COPS_02,0,ハーレーがここまでサツを生かしておくとは思わなかった,26,w,BANK:30295381
+Speech_PDLC_THUG5_Random_COPS_03,0,ハーレーがぶち切れてるぞ\nサツどもに勝ち目はないな,26,w,BANK:3E2CB171
+Speech_PDLC_THUG5_Random_STUFF_01,0,俺はこんな所で何してるんだ?,14,w,BANK:058C4EA4
+Speech_PDLC_THUG5_Random_STUFF_02,0,アーカム・シティ　相変わらずの肥溜めだ,19,w,BANK:12F4C754
+Speech_PDLC_THUG5_Random_STUFF_03,0,ここは悪い思い出ばかりだ\nバットマンがジョーカーを抱えて出てきたのを思い出す,39,w,BANK:13DB6C8E
+Speech_PDLC_THUG5_Random_STUFF_04,0,ハーレーはバットを本気でやる気だ,16,w,BANK:205D3966
+Speech_PDLC_THUG5_Random_STUFF_05,0,フリーズはどうなった?,11,w,BANK:029FE9A0
+Speech_PDLC_THUG5_Random_STUFF_06,0,ブルース・ウェインがここを生きて出られるとは\n思わなかった,30,w,BANK:0DB44F68
 Speech_PRED_COPTER_BATMAN_Killed_01,0,標的に着弾　繰り返す　バットマンに着弾を確認,22,w,INT:690D7005:0
 Speech_PRED_COPTER_BATMAN_Killed_02,0,標的を倒した　バットマンは死亡,15,w,INT:690D7005:2
 Speech_PRED_COPTER_BATMAN_Killed_03,0,バットマンが倒れた　標的は死亡,15,w,INT:690D7005:4
@@ -3561,8 +3561,8 @@ Speech_PRED_J_Automated_Nervous_CH7_steelext_01,0,よく聞け　俺にはちょ
 Speech_PRED_J_Automated_Nervous_CH7_steelext_02,0,奴のことは心配するな　ハーレーに出し抜かれたんで\nマゴマゴしてるだけだ　俺にも信じられないが\nいい気味だぜ,55,w,INT:A63A84B3:8
 Speech_PRED_J_Automated_Nervous_CH7_steelext_03,0,しばらくここで1人になりたい　誰も製鋼所に入れるなよ\nバットも　キャットも　ラットもだ　ああだがハーレーが\n来たら入れてやれ,64,w,INT:A63A84B3:22
 Speech_PRED_J_Automated_Nervous_CH7_steelext_04,0,奴がお前らみんなを倒せるわけがない　何人か　いや\nほとんどか　ほとんどの奴らはちょっとかすり傷を\n負わされると思うが　少なくとも誰か1人くらいは生き\n延びて　バットの脳天に銃弾をぶち込めるはずだ,100,w,INT:A63A84B3:23
-Speech_PRED_J_Automated_Nervous_GCPD_01,0,俺をガッカリさせないでくれよ　野郎ども　でももし\nガッカリさせられても俺は怒らないよ　俺は死んで\nハーレーはとんでもなく取り乱すだろう　マジな話\nそれだけは見たくないだろう?,90,w,
-Speech_PRED_J_Automated_Nervous_GCPD_02,0,バットマンはハーレーより先にゴッサム市警に行かない\nほうがいい,32,w,
+Speech_PRED_J_Automated_Nervous_GCPD_01,0,俺をガッカリさせないでくれよ　野郎ども　でももし\nガッカリさせられても俺は怒らないよ　俺は死んで\nハーレーはとんでもなく取り乱すだろう　マジな話\nそれだけは見たくないだろう?,90,w,BANK:083376BF
+Speech_PRED_J_Automated_Nervous_GCPD_02,0,バットマンはハーレーより先にゴッサム市警に行かない\nほうがいい,32,w,BANK:21C79A7C
 Speech_PRED_J_Automated_Nervous_GCPD_03,0,お前ら負け犬どものうち誰が一番先にバットマンに\nやられるか　早く知りたくて死にそうだ　ど～れ～に～\nし～よ～う～か～な,61,w,INT:A63A84B3:24
 Speech_PRED_J_Automated_Nervous_Male,0,お前らは奴にすっかりコケにされてる\nそれは俺の仕事だ!,28,w,INT:A63A84B3:28
 Speech_PRED_J_Automated_Nervous_Nervous_train_01,0,奴を見つけろ　俺の命がかかってる　お前らの命もだ,24,w,INT:A63A84B3:13
@@ -3659,7 +3659,7 @@ Speech_PRED_PENG_Automated_Nervous_5,0,これじゃ面白くないな　奴は�
 Speech_PRED_PENG_Automated_Nervous_6,0,止めろ　奴のせいでお前らはお嬢ちゃんみたいだぞ,23,w,INT:A4A15205:3
 Speech_PRED_PENG_Automated_NumDownFive,0,5人やられた　マズいことになったな,17,w,INT:A4A15205:8
 Speech_PRED_PENG_Automated_NumDownFour,0,4人やられた　4人?　誰か笑ってるか?,19,w,INT:A4A15205:30
-Speech_PRED_PENG_Automated_NumDownOne,0,1人やられた　こいつはマズい\nだが残った者たちはきっと俺の期待に\n応えてくれると信じているぞ,48,w,
+Speech_PRED_PENG_Automated_NumDownOne,0,1人やられた　こいつはマズい\nだが残った者たちはきっと俺の期待に\n応えてくれると信じているぞ,48,w,BANK:0B71DB72
 Speech_PRED_PENG_Automated_NumDownThree,0,奴を見つけろ　もう3人もやられた,16,w,INT:A4A15205:40
 Speech_PRED_PENG_Automated_NumDownThree_2,0,3人やられた!　奴に捕まらなければ\n逃げたほうがいいぞ　俺がお前を捕まえたら\nたとえ歩いていても息の根を止めるからな,60,w,INT:A4A15205:2
 Speech_PRED_PENG_Automated_NumDownTwo,0,お前らならもっとやれると思っていた\nもう2人もやられたのにまだバットマンを捕まえていない,45,w,INT:A4A15205:39
@@ -3777,7 +3777,7 @@ Speech_PRED_STRANGE_See_Batman_02,0,あそこだ!　バットマンだ!,13,w,INT
 Speech_PRED_STRANGE_See_Batman_03,0,どこを見ている?　バットマンはあそこだ!,20,w,INT:B3CC4EAE:4
 Speech_PRED_STRANGE_See_Batman_04,0,あそこにいるぞ!,8,w,INT:B3CC4EAE:0
 Speech_PRED_STRANGE_See_Batman_05,0,この部屋にバットマンがいる!,14,w,INT:B3CC4EAE:2
-Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,お前はまだ勝っていない\nいや　勝てない　この私ヒューゴ・ストレンジが後継者だ\n私はゴッサムを救った,51,w,
+Speech_PRED_STRANGE_Strange_end_Taunts_all_taken_down_05,0,お前はまだ勝っていない\nいや　勝てない　この私ヒューゴ・ストレンジが後継者だ\n私はゴッサムを救った,51,w,BANK:1C3F8264
 Speech_PRED_STRANGE_Strange_to_Tyger_01,0,今日は栄光の日だ\nプロトコル10が発動し間もなくバットマンが死ぬ,33,w,INT:D3C582B5:5
 Speech_PRED_STRANGE_Strange_to_Tyger_02,0,バットマンを甘く見るな\n奴はここに入ろうとするだろう　お前らを倒そうとするだろう\nそれを許すな,49,w,INT:D3C582B5:7
 Speech_PRED_STRANGE_Strange_to_Tyger_03,0,ゴッサムに新しい時代が来る,13,w,INT:D3C582B5:1
@@ -4160,9 +4160,9 @@ Speech_PRED_THUG1_FULL_Terrified_T179,0,どうしよう　人質が1人逃げた
 Speech_PRED_THUG1_FULL_Terrified_T180,0,人質が2人も逃げたってどういうことだ　やれやれ\nボスに殺されちまう,34,w,INT:C125723E:43
 Speech_PRED_THUG1_FULL_Terrified_T181,0,3人も逃げた?　ボスに殺される!,16,w,INT:C125723E:42
 Speech_PRED_THUG1_FULL_Terrified_T182_01,0,それ以上近寄ると女を殺すぞ!,14,w,INT:C125723E:80
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,銃が詰まりやがった!,10,w,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,このくだらない銃はどうしたんだ?,16,w,
-Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,おい　どうなってんだ?　ちゃんと動け!,19,w,
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_01,0,銃が詰まりやがった!,10,w,BANK:3843B96D
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_02,0,このくだらない銃はどうしたんだ?,16,w,BANK:0977CFED
+Speech_PRED_THUG1_Generic_FULL_Generic_Weapon_jam_03,0,おい　どうなってんだ?　ちゃんと動け!,19,w,BANK:3856B639
 Speech_PRED_THUG1_Generic_G001,0,...,3,a,INT:60609B3D:15
 Speech_PRED_THUG1_Generic_G002,0,放せ!,3,w,INT:60609B3D:11
 Speech_PRED_THUG1_Generic_G002_01,0,助けてくれ!,6,w,INT:60609B3D:5
@@ -4185,7 +4185,7 @@ Speech_PRED_THUG1_Generic_G011_01,0,女を見つけろ　捜せ!,10,w,INT:60609B
 Speech_PRED_THUG1_Generic_G012,0,撃つな!　撃つな!,9,w,INT:60609B3D:2
 Speech_PRED_THUG1_Generic_G012_01,0,何もしてない!　撃つな!,12,w,INT:60609B3D:7
 Speech_PRED_THUG1_Generic_G012_02,0,頼む!　撃たないでくれ!,12,w,INT:60609B3D:8
-Speech_PRED_THUG1_Nervous_Confident_C001_01,0,何だと?,4,w,
+Speech_PRED_THUG1_Nervous_Confident_C001_01,0,何だと?,4,w,BANK:399F192C
 Speech_PRED_THUG1_Nervous_N001,0,これはマズい,6,w,INT:FE9963E8:78
 Speech_PRED_THUG1_Nervous_N001_01,0,どうした　俺たちが仕切ってたはずだ,17,w,INT:FE9963E8:73
 Speech_PRED_THUG1_Nervous_N001_02,0,いったいどういうことだ?,12,w,INT:FE9963E8:59
@@ -4718,9 +4718,9 @@ Speech_PRED_THUG8_FULL_Terrified_T179_01,0,クソ　人質が1人消えた　こ
 Speech_PRED_THUG8_FULL_Terrified_T180,0,人質2人はどこへ行った?,12,w,INT:59BD7319:69
 Speech_PRED_THUG8_FULL_Terrified_T181,0,人質は3人いたよな?　誰もいない,16,w,INT:59BD7319:0
 Speech_PRED_THUG8_FULL_Terrified_T182_01,0,それ以上近づいたらこの女の顔はなくなるぞ!,21,w,INT:76550AEB
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,銃が詰まりやがった!,10,w,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,このくだらない銃はどうしたんだ?,16,w,
-Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,おい　どうなってんだ?　ちゃんと動け!,19,w,
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_01,0,銃が詰まりやがった!,10,w,BANK:00E000F3
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_02,0,このくだらない銃はどうしたんだ?,16,w,BANK:2CC2015B
+Speech_PRED_THUG8_Generic_FULL_Generic_Weapon_jam_03,0,おい　どうなってんだ?　ちゃんと動け!,19,w,BANK:2349EB0A
 Speech_PRED_THUG8_Generic_G001,0,...,3,a,INT:6886C1E8:10
 Speech_PRED_THUG8_Generic_G002,0,放せ!,3,w,INT:6886C1E8:3
 Speech_PRED_THUG8_Generic_G002_01,0,助けてくれ!,6,w,INT:6886C1E8:13
@@ -4741,7 +4741,7 @@ Speech_PRED_THUG8_Generic_G010_01,0,奴を見つけなくては!,10,w,INT:6886C1
 Speech_PRED_THUG8_Generic_G011,0,早く見つけろ!,7,w,INT:6886C1E8:6
 Speech_PRED_THUG8_Generic_G011_01,0,女を見つけろ　捜せ!,10,w,INT:6886C1E8:17
 Speech_PRED_THUG8_Generic_G012,0,撃つな!　撃つな!,9,w,INT:6886C1E8:9
-Speech_PRED_THUG8_Nervous_Confident_C001_01,0,何だと?,4,w,
+Speech_PRED_THUG8_Nervous_Confident_C001_01,0,何だと?,4,w,BANK:18047197
 Speech_PRED_THUG8_Nervous_N001,0,これはマズい,6,w,INT:1BE7C29D:61
 Speech_PRED_THUG8_Nervous_N001_01,0,どうした　俺たちが仕切ってたはずだ,17,w,INT:1BE7C29D:76
 Speech_PRED_THUG8_Nervous_N001_02,0,いったいどういうことだ?,12,w,INT:1BE7C29D:132
@@ -4920,8 +4920,8 @@ Speech_PRED_TYGER1_Nervous_N012_01,0,床に損傷!,5,w,INT:1072F84F:57
 Speech_PRED_TYGER1_Nervous_N016_01,0,はあ?,3,w,INT:1072F84F:39
 Speech_PRED_TYGER1_Nervous_N017_01,0,殺してやる!,6,w,INT:1072F84F:77
 Speech_PRED_TYGER1_Nervous_N018_01,0,標的は頭上に動いた,9,w,INT:1072F84F:10
-Speech_PRED_TYGER1_Nervous_N020_01,0,標的が消えた,6,w,
-Speech_PRED_TYGER1_Nervous_N020_02,0,標的を見失った,7,w,
+Speech_PRED_TYGER1_Nervous_N020_01,0,標的が消えた,6,w,BANK:0D7355F1
+Speech_PRED_TYGER1_Nervous_N020_02,0,標的を見失った,7,w,BANK:2D5B41C9
 Speech_PRED_TYGER1_Nervous_N022_01,0,再装填中,4,w,INT:1072F84F:0
 Speech_PRED_TYGER1_Nervous_N023_01,0,標的を我々の頭上で目撃,11,w,INT:1072F84F:19
 Speech_PRED_TYGER1_Nervous_N025_01,0,接触あり　移動,7,w,INT:1072F84F:78
@@ -5066,8 +5066,8 @@ Speech_PRED_TYGER2_Nervous_N012_01,0,床に損傷!,5,w,INT:6B4A49B4:8
 Speech_PRED_TYGER2_Nervous_N016_01,0,はあ?,3,w,INT:6B4A49B4:29
 Speech_PRED_TYGER2_Nervous_N017_01,0,殺してやる!,6,w,INT:6B4A49B4:33
 Speech_PRED_TYGER2_Nervous_N018_01,0,標的は頭上に動いた,9,w,INT:6B4A49B4:64
-Speech_PRED_TYGER2_Nervous_N020_01,0,標的が消えた,6,w,
-Speech_PRED_TYGER2_Nervous_N020_02,0,標的を見失った,7,w,
+Speech_PRED_TYGER2_Nervous_N020_01,0,標的が消えた,6,w,BANK:013E8A3B
+Speech_PRED_TYGER2_Nervous_N020_02,0,標的を見失った,7,w,BANK:2E76A8FA
 Speech_PRED_TYGER2_Nervous_N022_01,0,再装填中,4,w,INT:6B4A49B4:9
 Speech_PRED_TYGER2_Nervous_N023_01,0,標的を我々の頭上で目撃,11,w,INT:6B4A49B4:111
 Speech_PRED_TYGER2_Nervous_N025_01,0,接触あり　移動,7,w,INT:6B4A49B4:11
@@ -5421,7 +5421,7 @@ Speech_RIDDLER_R2_Hostage_scream_at_BM_02,0,奴はイカれてる　バットマ
 Speech_RIDDLER_R2_Hostage_screams_01,0,ここから出してくれ!,10,w,INT:714AE534:2
 Speech_RIDDLER_R2_Hostage_screams_02,0,助けてくれ!,6,w,INT:714AE534:0
 Speech_RIDDLER_R2_Hostage_screams_03,0,助けて!,4,w,INT:714AE534:1
-Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,選べ　バットマン,8,w,
+Speech_RIDDLER_R2_Pick_R2_wait_too_long_03,0,選べ　バットマン,8,w,BANK:0249E644
 Speech_RIDDLER_R2_Post_hostage_save_idles_01,0,コードを\n覚えておけ　8-6-0　1-2-0だ,24,w,INT:85347B3C:2
 Speech_RIDDLER_R2_Post_hostage_save_idles_02,0,アサイラムでの\nニグマを覚えている\n奴はいつも自分が誰より賢いと思っていた\n奴に蹴りを入れたくなると思うぞ,56,w,INT:85347B3C:0
 Speech_RIDDLER_R2_Post_hostage_save_idles_03,0,さっきは\nありがとう,11,w,INT:85347B3C:1
@@ -5587,9 +5587,9 @@ Speech_RIDDLER_R6_buttonloops_R6_Riddler_button_11,0,あり得ない!,6,w,INT:6E
 Speech_RIDDLER_R_Cheat_Cheat,0,カンニングだ!　しかし驚きはしない\nこれはお前には難しすぎると分かって\nいたからな,43,w,
 Speech_RIDDLER_R_Cheat_Cheat_2,0,私の難問を解くためにカンニングに手を染めたようだな\nだがお前に失望すべきではないな　問題を解くには\nこうするしかなかったのだから,66,w,
 Speech_RIDDLER_R_Cheat_Cheat_3,0,不正をする者はいつか敗れる　ダークナイト\n私がお前を負かした時にこの言葉を思い出せ,42,w,
-Speech_RIDDLER_R_Cheat_Cheat__2,0,私の難問を解くためにカンニングに手を染めたようだな\nだがお前に失望すべきではないな　問題を解くには\nこうするしかなかったのだから,66,w,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,私がそれを予想してなかったと思うのか\nバットマン?　もちろん予想はしていた\nお前の原始的なシナプスが思いつくよりも前から\nお前の考えていることはすべてお見通しだ,83,w,
-Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,私のパズルを解けると思ったか?,15,w,
+Speech_RIDDLER_R_Cheat_Cheat__2,0,私の難問を解くためにカンニングに手を染めたようだな\nだがお前に失望すべきではないな　問題を解くには\nこうするしかなかったのだから,66,w,BANK:1E3D3796
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_2,0,私がそれを予想してなかったと思うのか\nバットマン?　もちろん予想はしていた\nお前の原始的なシナプスが思いつくよりも前から\nお前の考えていることはすべてお見通しだ,83,w,BANK:2B16D548
+Speech_RIDDLER_R_Cheat_R_outsmarted_Fake_praise_3,0,私のパズルを解けると思ったか?,15,w,BANK:359D6351
 Speech_RIDDLER_R_Count_down2_01,0,3...,4,a,INT:B7EA52E2:2
 Speech_RIDDLER_R_Count_down2_02,0,2...,4,a,INT:B7EA52E2:3
 Speech_RIDDLER_R_Count_down2_03,0,1...,4,a,INT:B7EA52E2:1
@@ -5664,7 +5664,7 @@ Speech_RIDDLES_CAMEO_DONOTUSE_59,0,過去を見通せる場所はどこだ?,14,w
 Speech_RIDDLES_CAMEO_DONOTUSE_60,0,犯罪率は天井知らずだ　地球の自転を止められないのと同様　止めることなどできん,38,w,INT:B52CC069:18
 Speech_RIDDLES_CAMEO_DONOTUSE_61,0,号外だ!　こういう時代だからか?,16,w,INT:B52CC069:5
 Speech_RIDDLES_CAMEO_DONOTUSE_62,0,ザズーはまだ脅威なのか?　この男は電話で確かめた,24,w,INT:B52CC069:27
-Speech_RIDDLES_CAMEO_DONOTUSE_63,0,この質問に答えるには常識に縛られない物の見方が必要だ　それができるかね?,36,w,
+Speech_RIDDLES_CAMEO_DONOTUSE_63,0,この質問に答えるには常識に縛られない物の見方が必要だ　それができるかね?,36,w,BANK:0A808E53
 Speech_SEQUENCE_CAT_GOTO_IVY_01,0,ハロー　アイビー?いるの?,13,w,
 Speech_SEQUENCE_CAT_GOTO_IVY_02,0,何でここに来るのよ!,10,w,INT:2AD031D1:2
 Speech_SEQUENCE_CAT_GOTO_IVY_04,0,あらやだ　まさかあのこと\nいまだに怒ってるんじゃないでしょうね?,33,w,INT:2AD031D1:9
@@ -5692,7 +5692,7 @@ Speech_SEQUENCE_CATsaveBAT_03,0,やっぱり私がいないとダメね,13,w,INT
 Speech_SEQUENCE_CATsaveBAT_04,0,そうなんだ　さっき爪が割れちゃってね,18,w,INT:4CFEAD20:5
 Speech_SEQUENCE_CATsaveBAT_05alt,0,あんたはいつも通り深刻にして皮肉は私に任せなさい,24,w,INT:4CFEAD20:1
 Speech_SEQUENCE_CATsaveBAT_06,0,これでお互いプロトコル10の内容は\n分かったわけね?　阻止する気なら急がないと,40,w,INT:4CFEAD20:3
-Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,ちっぽけな私よ,7,w,
+Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,ちっぽけな私よ,7,w,BANK:156F8775
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_01,0,やれるならやってごらんなさいハーブ　どうせムリでしょ,26,w,INT:780C3DCC:1
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_04,0,その汚い前足で触るな,10,w,INT:780C3DCC:2
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_05,0,奴の言う通りにした方がいい,13,w,INT:780C3DCC:0
@@ -8775,12 +8775,12 @@ Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_02,0,死ね!,3,w,INT:8846369
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_03,0,ジョーカーはもうじきくたばる\nそうなったら笑うのはどっちだ!,31,w,INT:8846369D:8
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_04,0,黙ってろ!,5,w,INT:8846369D:7
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_05,0,口を縫い合わせるぞ!,10,w,INT:8846369D:5
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,この負け犬どもを製鋼所へ連れてって\nとかした鉄に漬けて彫像にして\nペンギンのコレクションに加えたらどうだ,54,w,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_06,0,この負け犬どもを製鋼所へ連れてって\nとかした鉄に漬けて彫像にして\nペンギンのコレクションに加えたらどうだ,54,w,BANK:3EAB35A2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_07,0,いい考えだ　聞こえたか?\nお前ら芸術品になるんだぜ,26,w,INT:8846369D:0
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_08,0,頼む　言うことを聞くよ,11,w,INT:8846369D:2
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_09,0,俺はご免だ,5,w,INT:8846369D:6
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_10,0,何を言ってるんだ　殺されるんだぞ,16,w,INT:8846369D:9
-Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,脅しじゃない,6,w,
+Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_11,0,脅しじゃない,6,w,BANK:208936A9
 Speech_ZONES_STREET_B_ROAD3_CH3_J_thugs_int_P_thugs_12,0,俺は言うことを聞く　こいつは関係ない,18,w,INT:8846369D:4
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_01,0,おい　どうする?　みんなつく側を選んでるぜ\nこのままじゃ俺たち爪はじきだ,37,w,INT:14324CC5:3
 Speech_ZONES_STREET_B_ROAD3_CH4_OUTCAST_on_church_roof_02,0,どっちが勝つと思う?　ジョーカーかな?,19,w,INT:14324CC5:0
