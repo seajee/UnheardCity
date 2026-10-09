@@ -77,3 +77,5 @@
   the divider is dragged). Windows installer: tools/installer (Install.cmd -> install.ps1/uninstall.ps1, per-user,
   HKCU uninstall entry), copied into the build by build_app.py; install/upgrade/uninstall cycle verified.
   User chose no new software (no Inno Setup).
+- 2026-10-09: app/assets is committed (user: public artwork and generated content, not Warner Bros. pictures).
+  build_app.py regenerates it only when missing or with --art; after changing make_assets.py run it by hand.

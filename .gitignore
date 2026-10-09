@@ -10,9 +10,6 @@ dist/
 external/
 logs/
 
-# Arkham City artwork imported by tools/make_assets.py (Warner Bros.; kept local, bundled in your builds)
-app/assets/
-
 # game data, audio and dumps: never commit Arkham City files
 *.wad
 *.wem

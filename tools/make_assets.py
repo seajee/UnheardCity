@@ -2,11 +2,11 @@
 
     python tools/make_assets.py ["C:/Users/<you>/Downloads/Arkham City"]
 
-tools/build_app.py runs this by itself when app/assets is missing or older than this script (from the default
-folder or --art FOLDER).
+tools/build_app.py runs this by itself when app/assets is missing (from the default folder) or with --art FOLDER.
+After changing this script, run it by hand and commit the new app/assets.
 
 Input folder: bac_logo_full.png (logo with transparent background) and wallpaper.jpg.
-Output (app/assets/, git-ignored because it is Warner Bros. artwork):
+Output (app/assets/, committed: public artwork and generated content):
   wallpaper.jpg   background of the filter panel
   app_icon.png    256 px icon: the logo bat in black over a red audio waveform, on a white rounded tile
   app_icon.ico    Windows icon (16-256 px)

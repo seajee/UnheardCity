@@ -32,7 +32,7 @@ def main():
     app = QApplication([])
     with tempfile.TemporaryDirectory() as td:
         os.environ["ACKIT_HOME"] = td  # do not touch the real settings/notes
-        # docs show no wallpaper (Warner Bros. artwork stays out of the repository; the app still shows it)
+        # docs show no wallpaper (the app still shows it)
         st = {"full_backup": True, "background_enabled": False}
         theme.apply(app)
         w = MainWindow(settings=st, runner=Runner(sync=True), game_dir=a.game)

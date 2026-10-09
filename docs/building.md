@@ -11,7 +11,7 @@ py -3.14 -m venv .venv            (Python 3.10-3.14)
 .venv\Scripts\python -m pytest -q
 .venv\Scripts\python tools\build_app.py
 ```
-That one command does everything, offline. If `app/assets/` (git-ignored icon and wallpaper) is missing, it is
+That one command does everything, offline. If `app/assets/` (committed icon and wallpaper) is missing, it is
 made from `bac_logo_full.png` and `wallpaper.jpg` in `Downloads\Arkham City` (or `--art FOLDER`); without those
 images the build still works, with a plain icon and no wallpaper.
 Output: `dist\UnheardCity\UnheardCity.exe` and `dist\UnheardCity-<ver>-windows-amd64.zip`
