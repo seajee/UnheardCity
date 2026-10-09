@@ -1,0 +1,65 @@
+{
+ "DEU": {
+  "wad": "BmGame/CookedPCConsole/German/FFB9E71B_LOC_DEU.wad",
+  "fingerprint": "2464-93ff67901d8eb43b",
+  "sounds": 10816,
+  "groups": {
+   "Speech": 10815,
+   "Ambience": 1
+  },
+  "with_character": 3366
+ },
+ "ESN": {
+  "wad": "BmGame/CookedPCConsole/Spanish(Spain)/0E07A43D_LOC_ESN.wad",
+  "fingerprint": "2464-90591332cf02ddad",
+  "sounds": 10816,
+  "groups": {
+   "Speech": 10815,
+   "Ambience": 1
+  },
+  "with_character": 3366
+ },
+ "FRA": {
+  "wad": "BmGame/CookedPCConsole/French(France)/134795B3_LOC_FRA.wad",
+  "fingerprint": "2464-b4b42ed9b0c025cf",
+  "sounds": 10816,
+  "groups": {
+   "Speech": 10815,
+   "Ambience": 1
+  },
+  "with_character": 3366
+ },
+ "INT": {
+  "wad": "BmGame/CookedPCConsole/English(US)/28CCF006_LOC_INT.wad",
+  "fingerprint": "2464-09e6656cc3fe5209",
+  "sounds": 10816,
+  "groups": {
+   "Speech": 10815,
+   "Ambience": 1
+  },
+  "with_character": 3366
+ },
+ "ITA": {
+  "wad": "BmGame/CookedPCConsole/Italian/49D84887_LOC_ITA.wad",
+  "fingerprint": "2464-f667c0ac06942f00",
+  "sounds": 10816,
+  "groups": {
+   "Speech": 10815,
+   "Ambience": 1
+  },
+  "with_character": 3366
+ },
+ "SFX": {
+  "wad": "BmGame/CookedPCConsole/SFX/17705D3E.wad",
+  "fingerprint": "83-a700d4ee8d10ae1f",
+  "sounds": 651,
+  "groups": {
+   "Ambience": 225,
+   "Unknown": 6,
+   "SFX": 31,
+   "Music": 389
+  },
+  "with_character": 0
+ },
+ "_info": "unmodified game files"
+}

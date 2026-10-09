@@ -1,0 +1,27 @@
+Alfred   : 46
+Azrael   : 10
+Bane     : 45
+Batman   : 789
+Calendar : 119
+Catwoman : 223
+Croc     : 3
+Deadshot : 34
+Freeze   : 238
+Gordon   : 2
+Ivy      : 54
+Joker    : 289
+Madhatter: 40
+Oracle   : 83
+Penguin  : 296
+Quinn    : 121
+Ras      : 100
+Riddler  : 353
+Robin    : 10
+Strange  : 182
+Talia    : 50
+Twoface  : 112
+Unknown  : 33
+Vicky    : 51
+Zsazz    : 90
+
+tot. 3373
