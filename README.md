@@ -59,4 +59,4 @@ NOTES.md        project status and working notes; CLAUDE.md: guidance for AI ses
 ```
 
 Tests: `pytest` (the real-game tests are skipped when the game is not installed).
-In-game test (Windows, Steam running, WinDbg installed): `ackit verify --ingame`.
+In-game tests (Windows, Steam running, WinDbg installed): `ackit verify --ingame`, `--ingame --banks`, `--ingame --texts`.
