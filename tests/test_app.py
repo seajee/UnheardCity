@@ -97,7 +97,7 @@ def test_bank_sound_apply_revert_in_editor(win, tmp_path):
     w, root, originals = win
     before = files(root)
     w.cmb_arch.setCurrentText("BANK")
-    assert w.proxy.rowCount() == 5
+    assert w.proxy.rowCount() == 6
     assert w.select_name("CHR_SynthFoley_1")
     ed = w.editor
     assert "bank CHR_SynthFoley (2 copies)" in ed.meta.text()

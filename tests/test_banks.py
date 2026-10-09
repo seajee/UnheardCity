@@ -32,7 +32,7 @@ def test_bank_catalog(synth_game, tmp_path):
     root, originals = synth_game
     ws = _ws(root, tmp_path)
     bank = {s.target: s for s in ws.catalog.sounds if s.archive == "BANK"}
-    assert set(bank) == {"%08X" % m for m in synth.FOOT + synth.FOLEY + synth.GUI}
+    assert set(bank) == {"%08X" % m for m in synth.FOOT + synth.FOLEY + synth.GUI + (synth.DLG_MEDIA,)}
     foot = bank["%08X" % synth.FOOT[0]]
     assert foot.bank == "CHR_SynthFootsteps_Media" and foot.name == "CHR_SynthFootsteps_Media_1"
     assert (foot.group, foot.category) == ("SFX", "Footsteps")

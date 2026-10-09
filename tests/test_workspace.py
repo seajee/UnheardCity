@@ -136,7 +136,7 @@ def test_mod_export_import_roundtrip(synth_game, synth_template, tmp_path):
     ws2 = ws_for(other, store_root=str(tmp_path / "store2"))
     _, items = match_mod(ws2, pkg)
     assert [i.how for i in items] == ["exact", "exact"]
-    res = import_mod(ws2, pkg)
+    res, _ = import_mod(ws2, pkg)
     assert all(i.note == "exact copy" for i in res)
     assert ws2.current_bytes(ws2.catalog.by_key[a.key]) == wa
     assert ws2.current_bytes(ws2.catalog.by_key[b.key]) == wb

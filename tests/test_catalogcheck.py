@@ -12,7 +12,7 @@ def test_clean_synthetic_catalog_passes(synth_game):
     root, _ = synth_game
     rep = catalogcheck.run(Game(root), log=lambda *a: None)
     assert rep.ok, rep.issues
-    assert rep.checked["BANK"] == 5 and rep.checked["INT"] == 4
+    assert rep.checked["BANK"] == 6 and rep.checked["INT"] == 4
 
 
 def test_corrupted_catalog_is_reported(synth_game):
