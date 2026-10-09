@@ -19,8 +19,7 @@ from . import audio, settings
 from .game import Game, GameError, find_installs, default_game_dir
 
 
-def _workspace(a, archives=None):
-    from .workspace import Workspace
+def _game(a):
     st = settings.load()
     gd = a.game or default_game_dir(st)
     if not gd:
@@ -29,9 +28,15 @@ def _workspace(a, archives=None):
     if a.game:
         st["game_dir"] = os.path.abspath(a.game)
         settings.save(st)
-    game = Game(gd)
+    return Game(gd)
+
+
+def _workspace(a, archives=None):
+    from .workspace import Workspace
+    st = settings.load()
+    game = _game(a)
     if archives is None and getattr(a, "lang", None):
-        archives = [a.lang, "SFX"]
+        archives = [a.lang, "SFX", "BANK"]
     return Workspace(game, a.store or st.get("store_root"), archives,
                      full_backup=not getattr(a, "no_full_backup", False) and st.get("full_backup", True),
                      progress=lambda n, t: None)
@@ -242,13 +247,25 @@ def cmd_game(a):
 
 
 def cmd_verify(a):
+    if a.catalog:
+        from .verify import catalogcheck
+        rep = catalogcheck.run(_game(a), [x.upper() for x in a.archive] or None, quick=a.quick)
+        for (arch, kind), n in sorted(rep.counts().items()):
+            print("%-14s %-10s %d" % (arch, kind, n))
+        for arch, kind, key, detail in rep.issues[:a.show]:
+            print("  %s %s %s %s" % (arch, kind, key, detail))
+        print("checked: %s" % ", ".join("%s %d" % kv for kv in sorted(rep.checked.items())))
+        print("catalog OK" if rep.ok else "%d issue(s)" % len(rep.issues))
+        sys.exit(0 if rep.ok else 1)
     from .verify import selfcheck
     ws = _workspace(a)
     if not a.ingame:
         ok = selfcheck.run(ws, log=print)
         sys.exit(0 if ok else 1)
     from .verify import ingame
-    if a.baseline:
+    if a.banks:
+        rep = ingame.run_banks(ws, a.sound or None)
+    elif a.baseline:
         rep = ingame.run(ws, a.target, mode="baseline", seconds=a.seconds)
     elif a.installed:
         rep = ingame.run(ws, a.target, mode="installed", seconds=a.seconds)
@@ -310,10 +327,18 @@ def build_parser():
     s = add("import-mod", cmd_import_mod, "install a .acmod package", (enc,))
     s.add_argument("file")
     add("game", cmd_game, "show the detected game folder, archives, language and store")
-    s = add("verify", cmd_verify, "self-check (offline), or test in the real game with --ingame (Windows)")
+    s = add("verify", cmd_verify, "self-check (offline), catalog cross-check (--catalog), or test in the real "
+            "game with --ingame (Windows)")
+    s.add_argument("--catalog", action="store_true", help="cross-check the catalog against the game files")
+    s.add_argument("--archive", action="append", default=[], help="with --catalog: only this archive (repeatable)")
+    s.add_argument("--quick", action="store_true", help="with --catalog: loose banks + a sample of packages")
+    s.add_argument("--show", type=int, default=30, help="with --catalog: issues to list (default 30)")
     s.add_argument("--ingame", action="store_true"); s.add_argument("--target", default="SFX:EDF036D6/393BC53A")
     s.add_argument("--audio"); s.add_argument("--baseline", action="store_true")
     s.add_argument("--installed", action="store_true"); s.add_argument("--seconds", type=float, default=40)
+    s.add_argument("--banks", action="store_true",
+                   help="with --ingame: test in-memory sounds (default: the front-end banks, or --sound NAME ...)")
+    s.add_argument("--sound", action="append", default=[], help="with --banks: a sound to test (repeatable)")
     # advanced
     s = add("encode", cmd_encode, "[advanced] audio -> .wem file", (enc,))
     s.add_argument("audio"); s.add_argument("out"); s.add_argument("--like", metavar="NAME")

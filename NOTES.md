@@ -20,15 +20,18 @@
      `ackit/bnk.py` (bank parsing: DIDX/DATA/HIRC sources). Docs: formats/upk.md, banks.md. Findings: pure-Python
      LZO ~47 MB/s (== decompress.exe on every block); 15,800 media IDs in 96,011 copies, 396 are prefetch heads
      of WAD sounds (2,101 copies) -> 15,404 in-memory sounds; copies identical except 1C898731.
-  2. [ ] Catalog of in-memory sounds (archive `BANK`): build from loose banks + packages, location index,
-     names/categories, prefetch handling; `ackit verify --catalog` cross-check (missing/extra/duplicate/
-     character/category/language) + test.
-  3. [ ] Writing in-memory sounds through `Workspace` (in place, <= original size; every copy in every
-     package; byte-identical revert), CLI + editor; real-game e2e.
+  2. [x] Catalog archive `BANK` (15,404 sounds, 6,416 named by events) + `BANK_locations.csv.gz` (93,910 copies,
+     2,101 prefetch heads of 396 speech lines); `ackit verify --catalog` (full: catalog OK; fixed 2 duplicate
+     names per language: variation shown as NAME#i); categories for bank prefixes.
+  3. [x] Workspace writes BANK sounds into every copy and keeps speech-line prefetch heads in sync (bank files
+     rebuilt from a mandatory full original copy); editor shows bank + copies. `ackit verify` PASS (300/300
+     BANK WEMs rebuilt identically); `ackit verify --ingame --banks` PASS (loaded, no crash, revert identical;
+     audible check not possible without input: findings 18).
   4. [ ] Subtitles + menu text: find/document formats, `ackit` parse/write with backup/revert.
   5. [ ] Editor: Subtitles section linked to audio, separate Menu text section, revert, mod export/import.
   6. [ ] Final e2e (audio + text), packaged build, REPORT.md.
-- OPEN: channel order for >2 channels unverified; speech heard in-game (needs gameplay).
+- OPEN: channel order for >2 channels unverified; speech and in-memory sounds *heard* in-game (need gameplay;
+  posted keys do not drive the menu).
 
 ## Environment facts
 - Game: Steam AppID 200260 "Batman: Arkham City GOTY", `C:\Program Files (x86)\Steam\steamapps\common\Batman Arkham
@@ -95,3 +98,8 @@
   soundbanks are missing (docs/formats/banks.md). Packages were unpacked with Gildor's decompress.exe from
   a folder outside the repo. User: document now, implement
   editing later.
+- 2026-10-09 (mission 3): BANK = one row per media ID, written into every copy in place (assumption: the game
+  may load any copy; a partial write would be inconsistent). Package writes store changed blocks as LZO literal
+  runs (no compressor needed). Bank-file conflicts use the whole-file SHA-1 (the cheap guid+chunk-table
+  fingerprint missed same-size edits in tests). Name collisions in the WAD catalogs (2 per language) are shown as
+  NAME#i. `soundcard` comes from the `verify` extra (was missing from the venv).

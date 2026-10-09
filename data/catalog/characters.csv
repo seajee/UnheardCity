@@ -1381,6 +1381,7 @@ Speech_GCPD_Joker_laugh_2,Joker
 Speech_GCPD_Radio_intro_1,Penguin
 Speech_GCPD_Radio_intro_2,Penguin
 Speech_GCPD_Radio_intro_3,Penguin
+Speech_INTERROGATION_Cat_01#3,Catwoman
 Speech_INTERROGATION_Cat_01_2,Catwoman
 Speech_INTERROGATION_Cat_01_3,Catwoman
 Speech_INTERROGATION_CH5_MAYOR_01_4,Batman
@@ -1994,6 +1995,7 @@ Speech_RIDDLER_Enigma_Control_box_goto_church_3,Riddler
 Speech_RIDDLER_Enigma_Control_box_too_soon_1,Riddler
 Speech_RIDDLER_Enigma_Control_box_too_soon_2,Riddler
 Speech_RIDDLER_Enigma_Control_box_too_soon_3,Riddler
+Speech_RIDDLER_Enigma_Fail#1,Riddler
 Speech_RIDDLER_Enigma_Fail_1,Riddler
 Speech_RIDDLER_Enigma_Fail_10,Riddler
 Speech_RIDDLER_Enigma_Fail_11,Riddler

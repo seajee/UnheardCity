@@ -61,5 +61,25 @@
   },
   "with_character": 0
  },
+ "BANK": {
+  "fingerprint": "3f9766af425b8eef",
+  "sounds": 15404,
+  "groups": {
+   "Ambience": 1015,
+   "SFX": 6912,
+   "Speech": 7471,
+   "Music": 2,
+   "Unknown": 4
+  },
+  "copies": 93910,
+  "files": 1499,
+  "named_by_event": 6416,
+  "prefetch_heads": {
+   "lines": 396,
+   "copies": 2101,
+   "unmapped": 0
+  },
+  "issues": []
+ },
  "_info": "unmodified game files"
 }
