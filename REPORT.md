@@ -13,15 +13,21 @@ editor Unheard City (mission 2).
 - **Catalog check**: `ackit verify --catalog` compares the catalog with a fresh scan of the game (missing, extra,
   duplicate, size/checksum, category, character, language, bank copies, subtitle copies/texts): **catalog OK**
   on the full game. It found and fixed 2 duplicate names per language (variation shown as `NAME#i`).
-- **Subtitles**: found in `RDialogueEvent` objects inside the packages (9,016 speech lines x 11 languages,
-  168,122 stored copies), parsed, cataloged (`SUB_<LANG>.csv`) and linked to their speech sound through the
-  soundbanks (~99 % of the strings, e.g. INT 9,265 / 9,379; the rest are unused/placeholder lines). Edited in
-  place in every copy.
+- **Subtitles**: found in `RDialogueEvent` objects inside the packages (9,016 speech lines x 11 languages) and
+  in 41 scripted `RSubtitle` objects (radio, encryption cards, Riddler; linked through `RSubtitleLookup`),
+  parsed, cataloged (`SUB_<LANG>.csv`) and linked to their speech sound through the soundbanks (~99 % of the
+  strings). Edited in place in every copy.
+- **Names true to the game**: the position of a variation inside a WAD entry differs between languages (75 % of
+  the lines), so speech sounds are named after the game's line (its speech event) - the same in every language
+  and the same as the subtitle. The curated ITA speaker lists are mapped through these names; checked against
+  the speaker field of the game's own dialogue objects: 955 / 955 agree. In-memory speech is per language too
+  (one bank copy per language): the sound list shows only the selected language.
 - **Menu text**: the localization files (`BmGame\Localization\<LANG>\*.int`, ~7,000 strings per language),
   edited value by value; everything else in the files stays byte-identical.
 - **Editor**: one *Language* setting (default: the game's language) for voices, subtitles and menu text
-  (languages without voices use the INT ones, like the game); tabs *Sounds* / *Subtitles* / *Menu text*. The sound editor shows and edits the selected speech
-  line's subtitle side by side; the subtitle list links back to the sound. Search, filters (character,
+  (languages without voices use the INT ones, like the game); tabs *Sounds* / *Subtitles* / *Menu text*. The sound
+  editor shows Listen / Replace / Subtitle side by side (resizable columns, no scrolling at usual window sizes);
+  the subtitle list links back to the sound. Search, filters (character,
   category, file, modified), room counter, apply/revert/revert all, find & replace on the filtered rows, mod
   export/import with texts, changed-outside banner for sounds and texts.
 - **Safety**: every changed file (WAD, bank, package, localization file) is rebuilt from a verified original copy
@@ -50,6 +56,11 @@ editor Unheard City (mission 2).
   not be verified automatically in the game (decisions 4c).
 - **Unlinked subtitles**: ~1 % of the subtitle strings have no event path to a sound (unused or placeholder
   lines); they are listed and editable but not linked.
+- **Subtitle coverage is uneven in the game itself**: no subtitles exist for efforts/grunts, few for combat barks
+  (11 %) and cutscene lines (10 %; most cutscene lines are not played through speech events and have no dialogue
+  object). No other subtitle storage was found in the packages (all classes with subtitle data checked).
+- ~200 speech sounds per language are played by no event and keep a position name (`NAME_i`); their speaker
+  labels apply to ITA only.
 - **Unnamed sounds**: ~9,000 BANK sounds have no event name and are named `<Bank>_<n>`.
 - Two copies of media `1C898731` differ; its checksum is left empty. Channel order for 4-6 channel sounds is
   unverified. M4A/AAC/WMA input needs an ffmpeg on the system.

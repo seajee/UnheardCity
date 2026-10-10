@@ -1,4 +1,7 @@
 speech,line,text,room,enc,sound
+Got_enough_trophies_05,0,"Aquí está tu último acertijo, Caballero Nocturno. Debo admitir que no esperaba que en verdad vivieras lo suficiente para escucharlo,",132,a,
+Got_enough_trophies_05,1,pero no hay problema. Resolver este acertijo desbloqueará un desafío tan artero que solo será cuestión de tiempo para verte a ti y a ese,136,a,
+Got_enough_trophies_05,2,guardia arder. ¿Estás listo?,28,a,
 Speech_AUGMENTED_Challenge_Complete_01,0,Entrenamiento de Realidad Aumentada completado.,47,a,INT:3BC50710
 Speech_AUGMENTED_Challenge_Fail_01,0,Entrenamiento de Realidad Aumentada fallido.,44,a,INT:D1FDC955
 Speech_AUGMENTED_Challenge_start_01,0,Entrenamiento de Realidad Aumentada activado.,45,a,INT:7F82685B
@@ -5376,6 +5379,16 @@ Speech_PRED_TYGER2_NewGenric_Smoke_escape_02,0,El objetivo utilizó humo para es
 Speech_PRED_TYGER2_NewGenric_Smoke_react_01,0,El objetivo utilizó humo.,25,a,INT:A8DCB254:16
 Speech_PRED_TYGER2_NewGenric_Smoke_react_02,0,El objetivo está usando humo.,29,a,INT:A8DCB254:6
 Speech_PRED_TYGER2_NewGenric_Smoke_react_04,0,El objetivo utilizó humo. Intentando reubicarlo.,48,a,INT:A8DCB254:1
+Speech_RADIO_SCAN_CH1_VV_01,0,Buenas noches. Soy Vicki Vale. Hace un momento les presentamos un dramático video de Bruno Díaz siendo arrestado y arrastrado a Ciudad Arkham.,142,a,
+Speech_RADIO_SCAN_CH1_VV_02,0,"Hasta ahora, la oficina del alcalde ha rehusado justificar esta severa reacción ante una protesta pacífica.",107,a,
+Speech_RADIO_SCAN_CH1_VV_03,0,¿Qué le ocurrirá al señor Díaz tras estos muros?,48,a,
+Speech_RADIO_SCAN_CH1_VV_03,1,"Conocido como un conquistador internacional, ahora tendrá que enfrentarse a ladrones, asesinos y caníbales convictos. ¿Tendrá las aptitudes para sobrevivir?",156,a,
+Speech_RADIO_SCAN_CH1_VV_05,0,"Soy Vicki Vale, reportando para Ciudad Gótica en vivo. Tendremos más información.",81,a,
+Speech_RADIO_SCAN_CH2_VV_Church_01,0,"Así es, Ciudad Gótica. Están viendo imágenes dramáticas que ocurren en vivo en Ciudad Arkham.",93,a,
+Speech_RADIO_SCAN_CH2_VV_Church_02,0,"Parece que todo el campanario explotó. En este momento, se desconoce cómo y por qué.",84,a,
+Speech_RADIO_SCAN_CH2_VV_Church_03,0,"Lo que sí sabemos es que, al parecer, Batman también está dentro de Ciudad Arkham.",82,a,
+Speech_RADIO_SCAN_CH2_VV_Church_04,0,"¿Por qué está ahí? Ahora, solo podemos especular. ¿Está Batman insatisfecho con los planes del profesor Strange para Ciudad Arkham?",131,a,
+Speech_RADIO_SCAN_CH2_VV_Church_04,1,¿Hace algo al respecto? Solo el tiempo lo dirá.,47,a,
 Speech_RADIO_SCAN_CH3_PENG_1Jammer_down_01,0,¿Qué está pasando allá afuera? ¡La señal de uno de los interruptores de comunicaciones desapareció!,99,a,INT:ABAC53B2:1
 Speech_RADIO_SCAN_CH3_PENG_1Jammer_down_02,0,"Lo siento, Sr. Cobblepot. No lo sé.",35,a,INT:ABAC53B2:2
 Speech_RADIO_SCAN_CH3_PENG_1Jammer_down_03,0,"¡Pues averígualo! Y mientras lo haces, asegúrate de que el otro interruptor de comunicaciones esté bien,",104,a,INT:ABAC53B2:0
@@ -5413,6 +5426,12 @@ Speech_RADIO_SCAN_CH6_VV_BM_Losing_lose_3,0,Batman no se lo esperaba. Parece que
 Speech_RADIO_SCAN_CH6_VV_BM_Winning_NorthEast,0,Los disparos han cesado desde las Torres Dini. Ya no veo a los francotiradores en el techo del edificio.,104,a,INT:C50CF9ED:2
 Speech_RADIO_SCAN_CH6_VV_BM_Winning_SouthEast,0,Parece que los francotiradores que cubrían mi posición desde el Sudeste ya no están. La azotea del edificio Kirshen se quedó en silencio.,137,a,INT:C50CF9ED:1
 Speech_RADIO_SCAN_CH6_VV_BM_Winning_SouthEast,1,O se fueron todos o alguien se encargó de ellos.,48,a,INT:C50CF9ED:1
+Speech_RADIO_SCAN_CH6_VV_COURT_01,0,"Así es, Don. Los reclusos están libres y hay reportes de que la lucha territorial en tierra se ha intensificado.",112,a,
+Speech_RADIO_SCAN_CH6_VV_COURT_02,0,"Como recordarán los televidentes regulares, cuando hablé con el alcalde hace unas horas,",88,a,
+Speech_RADIO_SCAN_CH6_VV_COURT_02,1,dijo que se estaban tomando todas las medidas necesarias para restringir el flujo de armamento ilegal en Ciudad Arkham.,119,a,
+Speech_RADIO_SCAN_CH6_VV_COURT_03,0,La respuesta del alcalde fue muy clara. Dijo que todas las armas son ilegales dentro de la zona en cuarentena.,110,a,
+Speech_RADIO_SCAN_CH6_VV_COURT_03,1,Aseguró que se estaban tomando las medidas posibles para controlar estos estallidos anárquicos.,95,a,
+Speech_RADIO_SCAN_CH6_VV_COURT_04,0,"Ciudad Gótica, déjenme preguntarles. ¿Luce esto como un estallido anárquico? En mi opinión, y enfatizo que es solo mi opinión, todo el sitio es un caos.",152,a,
 Speech_RADIO_SCAN_CH6_VV_SniperIdles_1,0,"Desde el suelo, aquí en Ciudad Arkham, puedo confirmar que el lugar está en caos.",81,a,INT:F990D6DF:2
 Speech_RADIO_SCAN_CH6_VV_SniperIdles_3,0,"Soy Vicki Vale, reportando eventos en vivo dentro de Ciudad Arkham.",67,a,INT:F990D6DF:0
 Speech_RADIO_SCAN_CH6_VV_SniperIdles_4,0,"Si alguien escucha esta transmisión, envíe ayuda, por favor.",60,a,INT:F990D6DF:3
@@ -5439,6 +5458,15 @@ Speech_RADIO_SCAN_CH8_Tyger_Choppers_Leaving_01,0,Repórtense todas las unidades
 Speech_RADIO_SCAN_FIRST_copter_spot_BM_01,0,Aquí TYGER Aéreo 3. Tenemos a Batman a la vista. Esperando instrucciones. Cambio.,81,a,INT:4374FCBB:2
 Speech_RADIO_SCAN_FIRST_copter_spot_BM_02,0,"Es inofensivo. Sigan vigilando su progreso, pero no lo enfrenten. Tenemos planes especiales para Batman.",104,a,INT:4374FCBB:0
 Speech_RADIO_SCAN_FIRST_copter_spot_BM_03,0,Afirmativo. Regresando a formación de patrullaje. Fuera.,56,a,INT:4374FCBB:1
+Speech_RADIO_SCAN_GCPD_CH0_Wayne_captured_01,0,A todas las unidades. Tenemos confirmación de que Bruno Díaz fue arrestado por guardias TYGER y fue llevado a Ciudad Arkham.,124,a,
+Speech_RADIO_SCAN_GCPD_CH0_Wayne_captured_02,0,"Les habla Gordon. Para tratar de impedir que esta situación se vuelva una pesadilla legal, quiero que todos los oficiales del D.P.C.G.",134,a,
+Speech_RADIO_SCAN_GCPD_CH0_Wayne_captured_02,1,dejen de llevar prisioneros a Ciudad Arkham. Llévenlos al D.P.C.G.,66,a,
+Speech_RADIO_SCAN_GCPD_CH0_Wayne_captured_02,2,", al zoológico, no importa dónde, solo no permitan que ese maniaco Strange les ponga las manos encima.",102,a,
+Speech_RADIO_SCAN_GCPD_CH0_Wayne_captured_03,0,"Los abogados de Díaz van a hacer un día de campo con esto,",58,a,
+Speech_RADIO_SCAN_GCPD_CH0_Wayne_captured_03,1,y no quiero que recorten mis presupuestos para pagar las próximas vacaciones de un tipo adinerado. ¿Entendido?,110,a,
+Speech_RADIO_SCAN_GCPD_Cop,0,"Central, Wesker ha tomado un rehén y está preparándose para disparar a otros oficiales.",87,a,
+Speech_RADIO_SCAN_GCPD_DISPATCH,0,"Todas las unidades, tenemos un 10-34 en progreso en el Parque Robinson.",71,a,
+Speech_RADIO_SCAN_Riddler_intro_01,0,"Batman. Si puedes oírme, ¡por favor escucha este acertijo! La única manera de detener la oscuridad es ir hacia la luz.",118,a,
 Speech_RADIO_SCAN_Secret1FULL_RADIO_SCAN_Secret1FULL,0,¿Alguien me escucha? Mi nombre es Bárbara Gordon. Nos están atacando. Las fuerzas del Guasón son demasiado poderosas. Mi padre está muerto.,139,a,INT:C39BDC76
 Speech_RADIO_SCAN_Secret1FULL_RADIO_SCAN_Secret1FULL,1,"Maldición, todos están muertos. Perderemos. La Mansión Díaz corre peligro. El Guasón ganó. No puedo creer que esté diciendo esto. Él ganó.",138,a,INT:C39BDC76
 Speech_RADIO_SCAN_Secret1FULL_RADIO_SCAN_Secret1FULL,2,No hay nada que podamos hacer. Bruno está muerto. Se ha ido. Si escuchas esto... envía ayuda. Por favor...,106,a,INT:C39BDC76
