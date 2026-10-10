@@ -25,7 +25,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from ackit import banks, settings, subtitles  # noqa: E402
-from ackit.catalog import (apply_lines, character_of, hash_names, read_csv, scan_archive, scan_text,  # noqa: E402
+from ackit.catalog import (apply_lines, character_of, read_csv, scan_archive, scan_text,  # noqa: E402
                            write_csv)
 from ackit.classify import USER_LABELS  # noqa: E402
 from ackit.game import Game, default_game_dir, wad_fingerprint  # noqa: E402
@@ -119,7 +119,6 @@ def main():
     game = Game(a.game or default_game_dir(settings.load()))
     out_dir = catalog_dir()
     src_root = os.path.join(out_dir, "source")
-    hash_names()
 
     # 1. every package once: in-memory sounds, prefetch heads, subtitles, events (a few minutes)
     t0 = time.time()

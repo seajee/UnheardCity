@@ -133,18 +133,11 @@ class Workspace:
     def original_audio(self, s):
         return audio.decode_wem(self.original_bytes(s))
 
-    def current_audio(self, s):
-        return audio.decode_wem(self.current_bytes(s))
-
     # encoding ----------------------------------------------------------------------------------
     def prepare(self, s, x, src_rate, quality="auto", progress=None):
         """Encode PCM for sound `s` (its rate/channels, fitted to its size limit) -> (wem, info)."""
         return encode_fit(x, src_rate, s.rate or src_rate, s.channels or x.shape[1], self.limit(s),
                           quality, progress)
-
-    def prepare_file(self, s, path, quality="auto", progress=None):
-        x, sr = audio.load(path)
-        return self.prepare(s, x, sr, quality, progress)
 
     # writing -----------------------------------------------------------------------------------
     def _backup(self, wad, pack_hashes):

@@ -37,8 +37,8 @@ ackit find joker tape                             # search by name, category or 
 ackit extract Speech_TAPE_JOKER_1_04 orig.wav     # listen to the original (a line has one name in every language)
 ackit replace Speech_TAPE_JOKER_1_04 my_line.wav --match-loudness
 ackit revert Speech_TAPE_JOKER_1_04               # or: ackit revert --all
-ackit text find --lang ITA protocollo            # subtitles and menu texts (keys SUB:... / MENU:...)
-ackit text set "MENU:ITA:FRONTEND.ITA:Menu:Start" "Premi Invio"
+ackit text find --lang INT protocol             # subtitles and menu texts (keys SUB:... / MENU:...)
+ackit text set "MENU:INT:FRONTEND.int:Buttonpress:DoubleTap" "Tap twice"
 ```
 More: `ackit status`, `ackit list --character Joker`, `ackit export-mod my.acmod` / `ackit import-mod`,
 `ackit verify` (offline self-check), `ackit verify --catalog` (catalog vs game files), `ackit game` (detected

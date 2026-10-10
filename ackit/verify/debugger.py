@@ -98,39 +98,6 @@ def search_memory(pid, needles, limit=1 << 32):
     return found
 
 
-u32 = ctypes.WinDLL("user32", use_last_error=True)
-WM_KEYDOWN, WM_KEYUP = 0x0100, 0x0101
-VK = dict(enter=0x0D, space=0x20, esc=0x1B, up=0x26, down=0x28, left=0x25, right=0x27, e=0x45)
-
-
-def game_windows(pid):
-    """Top-level windows of the game process."""
-    found = []
-    cb_t = ctypes.WINFUNCTYPE(wt.BOOL, wt.HWND, wt.LPARAM)
-
-    def cb(hwnd, _):
-        p = wt.DWORD()
-        u32.GetWindowThreadProcessId(hwnd, ctypes.byref(p))
-        if p.value == pid and u32.IsWindowVisible(hwnd):
-            found.append(hwnd)
-        return True
-    u32.EnumWindows(cb_t(cb), 0)
-    return found
-
-
-def post_key(pid, key, hold=0.08):
-    """Post a key press to the game's window only (never global SendInput)."""
-    vk = VK[key] if isinstance(key, str) else key
-    sc = u32.MapVirtualKeyW(vk, 0)
-    n = 0
-    for hwnd in game_windows(pid):
-        u32.PostMessageW(hwnd, WM_KEYDOWN, vk, 1 | (sc << 16))
-        time.sleep(hold)
-        u32.PostMessageW(hwnd, WM_KEYUP, vk, 1 | (sc << 16) | (3 << 30))
-        n += 1
-    return n
-
-
 def running_game_pids():
     out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq BatmanAC.exe", "/FO", "CSV", "/NH"],
                          capture_output=True, text=True).stdout

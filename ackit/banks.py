@@ -207,12 +207,6 @@ def _assign(positions, regions, issues, rel, what):
     return out
 
 
-def bank_languages(data, start, imports, exports, banks, issues=None, rel=""):
-    """{bank offset in data: language} for localized banks (one bank per declared language, in that order).
-    Banks of other exports are language-neutral (not in the result)."""
-    return _assign(sorted(bk.at for bk in banks), localized_exports(data, start, imports, exports), issues, rel, "banks")
-
-
 def bkpk_positions(data):
     """Offsets of the BKPK tables (docs/formats/wad.md) embedded in a package."""
     out = []

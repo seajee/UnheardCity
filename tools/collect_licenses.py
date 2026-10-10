@@ -80,8 +80,6 @@ def components():
          "https://github.com/pyinstaller/pyinstaller", dist_file("pyinstaller", "COPYING.txt")),
         ("Wwise codebook data (ackit/data/game_codebooks.bin)", "-", "derived from libvorbis codebooks (BSD-3-Clause)",
          "https://github.com/xiph/vorbis", "(see libvorbis above)"),
-        ("Community hash list (ackit/data/hashlist.txt)", "-", "no license stated (list of Wwise ID -> name pairs)",
-         "from the 'Batman_bnk' tool shipped with AbdAshes' Batman Arkham Audio Guide", ""),
     ]
 
 

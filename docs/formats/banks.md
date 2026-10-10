@@ -28,7 +28,7 @@ All WEMs seen are Vorbis (format tag 0xFFFF), the same codec as the WADs: the fo
 the embedded ones mono or stereo (~22 % stereo in a 2,533-WEM sample).
 
 ## Names
-- The community hash list names none of these media IDs; only the bank names are known.
+- No list names these media IDs (the community hash list names only WAD entries and banks).
 - `CookedPCConsole\CookedBanks.txt` lists all 3,345 cooked bank names. Bank ID = FNV-1 32 of the lowercased
   name (the same hash Wwise uses for every name). 3,338 of them are embedded in packages, 4 are loose `.bnk`
   files (`Init`, `Global`, `Music`, `Music_PDLC`); `AMB_OW_A6`, `AMB_OW_C1`, `AMB_OW_E1`,

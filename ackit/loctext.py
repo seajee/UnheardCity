@@ -13,8 +13,6 @@ from collections import namedtuple
 # key: "<LANG>:<File>:<Section>:<Key>" + ("#n" for the n-th repeat, n >= 2)
 Entry = namedtuple("Entry", "key lang file section name occurrence value quoted line")
 
-LANG_DIRS = ("INT", "ITA", "FRA", "DEU", "ESN", "ESM", "POL", "POR", "RUS", "JPN", "KOR")
-
 
 class TextError(ValueError):
     pass

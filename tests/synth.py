@@ -269,7 +269,9 @@ HEAD = 0x200                          # prefetch head size of variation 1
 def make_banks(cooked, speech_wems):
     """Loose bank + two packages (one bank in both) + a prefetch head of INT SPEECH_ENTRY variation 1."""
     from ackit.bnk import fnv1
-    names = ["Init", "CHR_SynthFootsteps_Media", "CHR_SynthFoley", "GUI_Synth", "Speech_Synth"]
+    names = ["Init", "CHR_SynthFootsteps_Media", "CHR_SynthFoley", "GUI_Synth", "Speech_Synth",
+             # banks whose streamed media are the WAD entries (entry ID = FNV-1 of the bank name)
+             "CHR_RadioScanner", "Speech_TAPE_JOKER_1", "Music", "AMB_Steel_B3"]
     with open(os.path.join(cooked, "CookedBanks.txt"), "w", newline="\r\n") as f:
         f.write("\n".join(names) + "\n")
     foot = {FOOT[0]: wem(0.4, 800), FOOT[1]: wem(0.3, 900)}
