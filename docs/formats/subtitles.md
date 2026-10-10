@@ -5,14 +5,15 @@ the UE3 packages (`upk.md`), holding the subtitle text of all 11 languages. acki
 `ackit/subtitles.py` and writes them through `Workspace.texts` (`ackit/texts.py`).
 
 ## Inventory (buildid 3718300)
-- 14,743 dialogue objects in the packages for 9,016 speech lines (a line's object is copied into every package
+- 14,744 dialogue objects in the packages for 9,032 speech lines (a line's object is copied into every package
   that uses it; all copies are identical), plus 41 scripted subtitles (below): ~9,400 subtitle strings and
   168,688 stored copies.
 - 11 languages: INT, FRA, ITA, DEU, ESN, ESM, POL, POR, RUS, JPN, KOR (the speech WADs exist only for INT, FRA,
   ITA, DEU, ESN; the other languages play the INT voices with their own subtitles).
-- ~9,400 subtitle strings per language: 94 % of the subtitles have one line, the rest up to 5 lines.
-- Strings are stored as cp1252 (positive FString length) or UTF-16 (negative length): RUS, POL, JPN, KOR
-  and some INT/ESN/FRA/DEU strings are UTF-16.
+- 9,035-9,667 subtitle strings per language: 94-98 % of the subtitles have one line (JPN: all), the rest up
+  to 5 lines.
+- Strings are stored as cp1252 (positive FString length) or UTF-16 (negative length): almost all RUS, JPN and
+  KOR strings and 85 % of POL are UTF-16; the other languages have 17-56 UTF-16 strings each.
 
 ## Scripted subtitles (`RSubtitle`)
 41 more subtitles (radio and encryption-card lines) are `RSubtitle` objects in `Startup.upk`: the same layout,
@@ -34,7 +35,7 @@ or property name from the name table, i32 byte size, i32 array index, then `size
 | `0x09 LocalizedSubtitles` | u32 count, then per language: `0D 00 00 00` FString language code, `09 00 0C 00 Subtitles` struct, `00 00` |
 | `Subtitles` | u32 line count, then per line: `0D 00 00 00` FString text, `04 00 0C 00` 4-byte value, `00 00` |
 
-The sizes add up exactly in all 14,743 objects (checked by the parser: `SubtitleError` otherwise).
+The sizes add up exactly in all 14,744 objects (checked by the parser: `SubtitleError` otherwise).
 
 ## Link to the speech sound
 The speech event name is hashed (FNV-1) to the Wwise event ID and followed through the soundbanks (event ->
@@ -46,7 +47,7 @@ export names) and from the subtitle objects themselves: some events are listed i
 dialogue / RSubtitle object names them (Vicki Vale's radio reports, the Hush tape reveal).
 An event that plays two versions of a line (105 subtitled events, e.g. Mr. Freeze's lines) links its subtitle
 to both (`sound` = `key1;key2`). Linked: 103,304 of 103,658 strings in the 11 languages (INT 9,373 / 9,404),
-each to the same line in every language. The rest (29 speech names, ~32 strings per language: Riddler trophy
+each to the same line in every language. The rest (24 speech names, 24-36 strings per language: Riddler trophy
 texts, Arkham City Stories, radio reports and tapes the game does not ship audio events for) have no event in
 any bank and stay editable without a sound link.
 

@@ -56,12 +56,13 @@ app/            Unheard City (PySide6)
 tests/          pytest suite (synthetic game data; real-game tests run when the game is installed)
 data/catalog/   sound catalogs (CSV), character lists (source/), schema in data/catalog/README.md
 docs/           formats, reverse engineering, decisions, categories, user guide, building
-tools/          catalog builder, real-game e2e checks (e2e_editor.py, e2e_features.py), packaging
+tools/          catalog builder, docs figure check, real-game e2e checks (e2e_editor.py, e2e_features.py), packaging
                 (build_app.py, installer/), artwork, license and screenshot scripts
 NOTES.md        project status and working notes; CLAUDE.md: guidance for AI sessions
 ```
 
-Tests: `pytest` (the real-game tests are skipped when the game is not installed).
+Tests: `pytest` (the real-game tests are skipped when the game is not installed). Figures in the docs:
+`python tools/check_docs.py [--scan] [--wems]`.
 Real-game write round trips (no game launch): `python tools/e2e_features.py [--lang all]`,
 `python tools/e2e_editor.py`.
 In-game tests (Windows, Steam running, WinDbg installed): `ackit verify --ingame`, `--ingame --banks`,

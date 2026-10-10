@@ -63,20 +63,21 @@
  },
  "BANK": {
   "fingerprint": "3f9766af425b8eef",
-  "sounds": 15404,
+  "sounds": 15355,
   "groups": {
    "Ambience": 1015,
    "SFX": 6912,
-   "Speech": 7471,
+   "Speech": 7422,
    "Music": 2,
    "Unknown": 4
   },
-  "copies": 93910,
+  "named_by_event": 13501,
+  "named_by_bank": 1854,
+  "copies": 93826,
   "files": 1499,
-  "named_by_event": 6456,
   "prefetch_heads": {
-   "lines": 396,
-   "copies": 2101,
+   "recordings": 445,
+   "copies": 2185,
    "unmapped": 0
   },
   "issues": []
@@ -111,6 +112,9 @@
    "RUS": 9463
   },
   "copies": 168688,
+  "dialogue_objects": 14744,
+  "dialogue_lines": 9032,
+  "scripted_objects": 41,
   "issues": []
  },
  "LINES": {
@@ -121,8 +125,11 @@
    "INT",
    "ITA"
   ],
-  "recordings": 61510,
+  "recordings": 61485,
   "lines": 12434,
+  "wad_lines": 10811,
+  "wad_lines_named_by_event": 10174,
+  "wad_lines_named_after_int_recording": 637,
   "lines_in_every_language": 12434,
   "lines_missing_a_language": {},
   "without_line": [],
