@@ -149,8 +149,13 @@ copy per voice language) is filtered the same way, so the sound list never mixes
 
 ## 7. Editor UX choices
 - One window with three tabs. *Sounds*: filters (left) and sound table on top, the editor of the selected
-  sound below across the full width, in three resizable columns (Listen | Replace | Subtitle) so nothing has
-  to scroll at usual window sizes. *Subtitles* and *Menu text*: search, filters, table, editor. The primary flow
+  sound below across the full width, in three resizable columns (Listen | Replace | Subtitle). Inside each
+  column the controls are aligned, not packed in rows that wrap: Replace's edit fields in a grid with one
+  label column, and every column's actions in one full-width bar at its bottom, level across the three
+  columns (Listen: Original | Installed | Stop; Replace: Apply to game, twice as wide, | Revert | Save WAV;
+  Subtitle: Apply | Revert). Every row of buttons fills its column's width (Load file / device / Record; Trim
+  silence / Replacement; Show in list). A/B and Loop are icon buttons with tooltips next to the volume. The editor fits a 1000-pixel-wide window without horizontal scrolling (measured:
+  minimum 984 px with the window's vertical scroll bar). *Subtitles* and *Menu text*: search, filters, table, editor. The primary flow
   (search -> select -> Space to listen -> Load file/Record -> Apply) needs no menus; power features (tags,
   favorites, multi-select revert, mod packages, settings) are in the toolbar and context menu.
 - Long work (loading, encoding, writing 0.5 GB WADs) runs in background jobs with status messages; the
