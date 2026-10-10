@@ -65,6 +65,7 @@ def main():
     import collect_licenses
     collect_licenses.main(os.path.join(out, "THIRD_PARTY_LICENSES.txt"))
     shutil.copy("README.md", os.path.join(out, "README.md"))
+    shutil.copy("LICENSE", os.path.join(out, "LICENSE"))
     docs = os.path.join(out, "docs")
     os.makedirs(docs, exist_ok=True)
     for f in ("user-guide.md",):
