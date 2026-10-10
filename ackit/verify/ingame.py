@@ -200,10 +200,10 @@ def bank_probes(ws, sounds):
         secs = min(10.0, max(0.4, s.seconds or 1.0))
         while secs >= 0.1:
             wem, _ = encode(x[:int(secs * sr)], sr, PROBE_RATE, 1, PROBE_Q)
-            if len(wem) <= lim:
+            if ws.fits(s, wem):                 # within the slot, and able to fill it exactly (wem.fill)
                 out.append((s, wem))
                 break
-            secs *= 0.7
+            secs *= 0.7 if len(wem) > lim else 0.98
     return out
 
 
