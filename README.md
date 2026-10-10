@@ -26,7 +26,7 @@ localization files. Details in `docs/`.
 - Nothing else is needed (no Python, no Wwise, no ffmpeg). To build it yourself: [docs/building.md](docs/building.md).
 - **Toolkit (developers):** Python 3.10+:
   ```
-  python -m venv .venv && .venv/Scripts/activate        # Linux: source .venv/bin/activate
+  python -m venv .venv && .venv/Scripts/activate         # Linux: source .venv/bin/activate
   pip install -e .[app,dev,verify]                       # app = editor, dev = tests/packaging, verify = in-game test
   python -m app.main                                     # run the editor from source
   ```
@@ -37,7 +37,7 @@ ackit find joker tape                             # search by name, category or 
 ackit extract Speech_TAPE_JOKER_1_04 orig.wav     # listen to the original (a line has one name in every language)
 ackit replace Speech_TAPE_JOKER_1_04 my_line.wav --match-loudness
 ackit revert Speech_TAPE_JOKER_1_04               # or: ackit revert --all
-ackit text find --lang INT protocol             # subtitles and menu texts (keys SUB:... / MENU:...)
+ackit text find --lang INT protocol               # subtitles and menu texts (keys SUB:... / MENU:...)
 ackit text set "MENU:INT:FRONTEND.int:Buttonpress:DoubleTap" "Tap twice"
 ```
 More: `ackit status`, `ackit list --character Joker`, `ackit export-mod my.acmod` / `ackit import-mod`,
