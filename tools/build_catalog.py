@@ -33,7 +33,7 @@ from ackit.inject import read_target  # noqa: E402
 from ackit.paths import catalog_dir  # noqa: E402
 from ackit.wad import Wad  # noqa: E402
 
-SKIP = {"files.txt", "stats.txt", "checkpoint.txt"}
+SKIP = {"files.txt", "stats.txt"}
 
 
 def read_user_lists(src_dir):
