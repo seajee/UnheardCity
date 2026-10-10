@@ -300,6 +300,8 @@ def cmd_verify(a):
         for arch, kind, key, detail in rep.issues[:a.show]:
             print("  %s %s %s %s" % (arch, kind, key, detail))
         print("checked: %s" % ", ".join("%s %d" % kv for kv in sorted(rep.checked.items())))
+        for f in rep.facts:
+            print("fact: " + f)
         print("catalog OK" if rep.ok else "%d issue(s)" % len(rep.issues))
         sys.exit(0 if rep.ok else 1)
     from .verify import selfcheck

@@ -1,35 +1,35 @@
 name,character,language
-CHR_RadioScanner_13,Vicki Vale,ITA
-CHR_RadioScanner_17,Vicki Vale,ITA
-CHR_RadioScanner_18,Penguin,ITA
-CHR_RadioScanner_19,Riddler,ITA
-CHR_RadioScanner_2,Hugo Strange,ITA
-CHR_RadioScanner_20,Vicki Vale,ITA
-CHR_RadioScanner_24,Gordon,ITA
-CHR_RadioScanner_27,Vicki Vale,ITA
-CHR_RadioScanner_3,Hugo Strange,ITA
-CHR_RadioScanner_37,Vicki Vale,ITA
-CHR_RadioScanner_39,Vicki Vale,ITA
-CHR_RadioScanner_4,Vicki Vale,ITA
-CHR_RadioScanner_42,Riddler,ITA
-CHR_RadioScanner_43,Riddler,ITA
-CHR_RadioScanner_45,Riddler,ITA
-CHR_RadioScanner_48,Riddler,ITA
-CHR_RadioScanner_5,Riddler,ITA
-CHR_RadioScanner_51,Vicki Vale,ITA
-CHR_RadioScanner_55,Penguin,ITA
-CHR_RadioScanner_58,Vicki Vale,ITA
-CHR_RadioScanner_60,Vicki Vale,ITA
-CHR_RadioScanner_65,Vicki Vale,ITA
-CHR_RadioScanner_71,Hugo Strange,ITA
-CHR_RadioScanner_76,Vicki Vale,ITA
-CHR_RadioScanner_79,Hugo Strange,ITA
-CHR_RadioScanner_81,Riddler,ITA
-CHR_RadioScanner_87,Gordon,ITA
-CHR_RadioScanner_89,Riddler,ITA
-CHR_RadioScanner_90,Penguin,ITA
-Speech_AUGMENTED_Challenge_Alf_1,Alfred,ITA
-Speech_AUGMENTED_Challenge_Alf_2,Alfred,ITA
+CHR_RadioScanner#1,Vicki Vale,
+CHR_RadioScanner#3,Riddler,
+CHR_RadioScanner#6,Hugo Strange,
+CHR_RadioScanner#9,Riddler,
+CHR_RadioScanner_13,Vicki Vale,
+CHR_RadioScanner_14,Vicki Vale,
+CHR_RadioScanner_22,Hugo Strange,
+CHR_RadioScanner_27,Penguin,
+CHR_RadioScanner_31,Vicki Vale,
+CHR_RadioScanner_33,Penguin,
+CHR_RadioScanner_36,Penguin,
+CHR_RadioScanner_45,Hugo Strange,
+CHR_RadioScanner_46,Riddler,
+CHR_RadioScanner_47,Riddler,
+CHR_RadioScanner_48,Gordon,
+CHR_RadioScanner_49,Riddler,
+CHR_RadioScanner_53,Vicki Vale,
+CHR_RadioScanner_54,Vicki Vale,
+CHR_RadioScanner_61,Hugo Strange,
+CHR_RadioScanner_71,Vicki Vale,
+CHR_RadioScanner_72,Riddler,
+CHR_RadioScanner_73,Vicki Vale,
+CHR_RadioScanner_75,Vicki Vale,
+CHR_RadioScanner_80,Vicki Vale,
+CHR_RadioScanner_82,Riddler,
+CHR_RadioScanner_86,Vicki Vale,
+CHR_RadioScanner_89,Gordon,
+CHR_RadioScanner_90,Riddler,
+CHR_RadioScanner_91,Vicki Vale,
+Speech_AUGMENTED_Challenge_Alf_1,Alfred,
+Speech_AUGMENTED_Challenge_Alf_2,Alfred,
 Speech_Boss_Clayface_JOKER_Batarang_01,Joker,
 Speech_Boss_Clayface_JOKER_Batarang_02,Joker,
 Speech_Boss_Clayface_JOKER_Batarang_03,Joker,
@@ -82,20 +82,20 @@ Speech_CH_ZERO_CH0_BW_ALF_Climb2_04,Batman,
 Speech_CH_ZERO_CH0_BW_ALF_Climb2_05,Batman,
 Speech_CH_ZERO_CH0_BW_ALF_Climb3_02,Alfred,
 Speech_CH_ZERO_CH0_BW_ALF_Climb3_03,Batman,
-Speech_CH_ZERO_CH0_BW_Breathing_1,Batman,ITA
-Speech_CH_ZERO_CH0_BW_Breathing_2,Batman,ITA
-Speech_CH_ZERO_CH0_BW_Breathing_3,Batman,ITA
+Speech_CH_ZERO_CH0_BW_Breathing_01,Batman,
+Speech_CH_ZERO_CH0_BW_Breathing_02,Batman,
+Speech_CH_ZERO_CH0_BW_Breathing_3,Batman,
 Speech_CH_ZERO_CH0_BW_JR_save_01,Batman,
 Speech_CH_ZERO_CH0_BW_JR_save_02,Batman,
 Speech_CH_ZERO_CH0_CLIMB_THOUGHTS_01,Batman,
 Speech_CH_ZERO_CH0_CLIMB_THOUGHTS_02,Batman,
-Speech_CH_ZERO_CH0_close_door_1,Hugo Strange,ITA
+Speech_CH_ZERO_CH0_close_door_2,Hugo Strange,
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD1_04,Batman,
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD2_02,Alfred,
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD2_04,Hugo Strange,
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_01,Batman,
+Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_02,Alfred,
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_03,Batman,
-Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_3,Alfred,ITA
 Speech_CH_ZERO_CH0_fight_intro2_01,Penguin,
 Speech_CH_ZERO_CH0_fight_intro_01,Penguin,
 Speech_CH_ZERO_CH0_fight_intro_02,Penguin,
@@ -108,8 +108,8 @@ Speech_CH_ZERO_CH0_Peng_scream_03,Penguin,
 Speech_CH_ZERO_CH0_Penguin_reveal_01,Penguin,
 Speech_CH_ZERO_CH0_Penguin_reveal_02,Penguin,
 Speech_CH_ZERO_CH0_strange_guardstoRoom_01,Hugo Strange,
-Speech_CH_ZERO_CH0_strange_picks_victim_3,Hugo Strange,ITA
-Speech_CH_ZERO_CH0_strange_picks_victim_6,Hugo Strange,ITA
+Speech_CH_ZERO_CH0_strange_picks_victim_2,Hugo Strange,
+Speech_CH_ZERO_CH0_strange_picks_victim_8,Hugo Strange,
 Speech_CH_ZERO_CH0_thug1_heckle_01,Unknown,
 Speech_CH_ZERO_CH0_thug1_heckle_01_2,Unknown,
 Speech_CH_ZERO_CH0_thug1_heckle_01_3,Hugo Strange,
@@ -131,8 +131,8 @@ Speech_CH_ZERO_PENG_GATEHELP_05,Penguin,
 Speech_CH_ZERO_PENG_TRASHTALK2_01,Penguin,
 Speech_CH_ZERO_PENG_TRASHTALK2_02,Penguin,
 Speech_CH_ZERO_PENG_TRASHTALK2_03,Penguin,
-Speech_CHAR_BATMAN_AfterCroc_1,Batman,ITA
-Speech_CHAR_BATMAN_AfterCroc_2,Batman,ITA
+Speech_CHAR_BATMAN_AfterCroc_1,Batman,
+Speech_CHAR_BATMAN_AfterCroc_2,Batman,
 Speech_CHAR_BATMAN_Batarang_01,Batman,
 Speech_CHAR_BATMAN_Cant_leave_mayor_01,Batman,
 Speech_CHAR_BATMAN_Cant_leave_ryder_01,Batman,
@@ -145,10 +145,10 @@ Speech_CHAR_BATMAN_Cops_Find_cops_3,Batman,
 Speech_CHAR_BATMAN_Cops_ice_Find_cops,Batman,
 Speech_CHAR_BATMAN_Cops_ice_Find_cops_2,Batman,
 Speech_CHAR_BATMAN_Crane_06,Batman,
-Speech_CHAR_BATMAN_Crane_2,Batman,ITA
-Speech_CHAR_BATMAN_Crane_3,Batman,ITA
-Speech_CHAR_BATMAN_Crane_4,Batman,ITA
-Speech_CHAR_BATMAN_Crane_5,Batman,ITA
+Speech_CHAR_BATMAN_Crane_1,Batman,
+Speech_CHAR_BATMAN_Crane_3,Batman,
+Speech_CHAR_BATMAN_Crane_4,Batman,
+Speech_CHAR_BATMAN_Crane_5,Batman,
 Speech_CHAR_BATMAN_Deadshot_Can_wait_01,Batman,
 Speech_CHAR_BATMAN_Destroy_last_crate_01,Batman,
 Speech_CHAR_BATMAN_Dont_leave_burlow_01,Batman,
@@ -261,14 +261,14 @@ Speech_CHAR_BATMAN_Water_too_hot_01,Batman,
 Speech_CHAR_BATMAN_Water_too_hot_02,Batman,
 Speech_CHAR_BATMAN_Zsasz_no_door_01,Batman,
 Speech_CHAR_BATMAN_Zsasz_no_door_02,Batman,
+Speech_CHAR_CATWOMAN_CW2_intro_mono_01,Catwoman,
 Speech_CHAR_CATWOMAN_CW2_intro_mono_02,Catwoman,
 Speech_CHAR_CATWOMAN_CW2_intro_mono_03,Catwoman,
 Speech_CHAR_CATWOMAN_CW2_intro_mono_04,Catwoman,
 Speech_CHAR_CATWOMAN_CW2_intro_mono_06,Catwoman,
 Speech_CHAR_CATWOMAN_CW2_intro_mono_07,Catwoman,
-Speech_CHAR_CATWOMAN_CW2_intro_mono_2,Catwoman,ITA
 Speech_CHAR_CATWOMAN_CW2_Round1_over_01,Catwoman,
-Speech_CHAR_CATWOMAN_CW2_Round1_over_1,Catwoman,ITA
+Speech_CHAR_CATWOMAN_CW2_Round1_over_2,Catwoman,
 Speech_CHAR_CATWOMAN_CW2_Round2_over_01,Catwoman,
 Speech_CHAR_CATWOMAN_CW2_Round2_over_02,Poison Ivy,
 Speech_CHAR_CATWOMAN_CW2_Round2_over_03,Catwoman,
@@ -289,15 +289,15 @@ Speech_CHAR_CATWOMAN_CW3_remind_save_Bat_02,Catwoman,
 Speech_CHAR_CATWOMAN_CW3_remind_save_Bat_03,Catwoman,
 Speech_CHAR_CATWOMAN_CW3_save_Bat_01,Catwoman,
 Speech_CHAR_CATWOMAN_CW3_save_Bat_02,Catwoman,
+Speech_CHAR_CATWOMAN_CW3_vault_mono_01,Catwoman,
 Speech_CHAR_CATWOMAN_CW3_vault_mono_02,Catwoman,
 Speech_CHAR_CATWOMAN_CW3_vault_mono_03,Catwoman,
 Speech_CHAR_CATWOMAN_CW3_vault_mono_04,Catwoman,
-Speech_CHAR_CATWOMAN_CW3_vault_mono_1,Catwoman,ITA
 Speech_CHAR_CATWOMAN_CW_all_loot_01,Catwoman,
 Speech_CHAR_CATWOMAN_CW_all_loot_02,Catwoman,
 Speech_CHAR_CATWOMAN_CW_find_safe_02,Catwoman,
 Speech_CHAR_CATWOMAN_CW_find_safe_03,Catwoman,
-Speech_CHAR_CATWOMAN_CW_find_safe_1,Catwoman,ITA
+Speech_CHAR_CATWOMAN_CW_find_safe_3,Catwoman,
 Speech_CHAR_CATWOMAN_CW_FindIvy_01,Catwoman,
 Speech_CHAR_CATWOMAN_CW_Home_01,Catwoman,
 Speech_CHAR_CATWOMAN_CW_Home_02,Catwoman,
@@ -319,7 +319,7 @@ Speech_CHAR_CATWOMAN_Frontend_taunt_Catwoman_6,Catwoman,
 Speech_CHAR_CATWOMAN_Frontend_taunt_Catwoman_7,Catwoman,
 Speech_CHAR_CATWOMAN_Goto_Apart_02,Catwoman,
 Speech_CHAR_CATWOMAN_Goto_Apart_03,Catwoman,
-Speech_CHAR_CATWOMAN_Goto_Apart_3,Catwoman,ITA
+Speech_CHAR_CATWOMAN_Goto_Apart_1,Catwoman,
 Speech_CHAR_CATWOMAN_Grates_01,Catwoman,
 Speech_CHAR_CATWOMAN_Grates_02,Catwoman,
 Speech_CHAR_CATWOMAN_Grates_03,Catwoman,
@@ -347,111 +347,213 @@ Speech_CHAR_DEADSHOT_Shooting_idles_06,Deadshot,
 Speech_CHAR_DEADSHOT_Shooting_idles_07,Deadshot,
 Speech_CHAR_DEADSHOT_Shooting_idles_08,Deadshot,
 Speech_CHAR_FREEZE_BMsmashSculpt_01,Mr. Freeze,
+Speech_CHAR_FREEZE_BMsmashSculpt_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_BMsmashSculpt_02,Mr. Freeze,
+Speech_CHAR_FREEZE_BMsmashSculpt_02#2,Mr. Freeze,
 Speech_CHAR_FREEZE_BMsmashSculpt_03,Mr. Freeze,
+Speech_CHAR_FREEZE_BMsmashSculpt_03#2,Mr. Freeze,
 Speech_CHAR_FREEZE_BMsmashSculpt_04,Mr. Freeze,
+Speech_CHAR_FREEZE_BMsmashSculpt_04#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Destroy_Generic_01,Mr. Freeze,
+Speech_CHAR_FREEZE_Destroy_Generic_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Destroy_Generic_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_Destroy_Generic_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Destroy_Generic_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_Destroy_Generic_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Destroy_Generic_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_Destroy_Generic_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Destroy_Generic_01_5,Mr. Freeze,
+Speech_CHAR_FREEZE_Destroy_Generic_01_5#2,Mr. Freeze,
 Speech_CHAR_FREEZE_DisableDetectiveMode_01,Mr. Freeze,
+Speech_CHAR_FREEZE_DisableDetectiveMode_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_DisableDetectiveMode_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_DisableDetectiveMode_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_DisableDetectiveMode_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_DisableDetectiveMode_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_DisableGlideKick_01,Mr. Freeze,
+Speech_CHAR_FREEZE_DisableGlideKick_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_DisableGlideKick_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_DisableGlideKick_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FailedSilentTakedown_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FailedSilentTakedown_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FailedSilentTakedown_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_FailedSilentTakedown_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FailedWeaponJamming_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FailedWeaponJamming_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FailedWeaponJamming_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_FailedWeaponJamming_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FailedWeaponJamming_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_FailedWeaponJamming_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FailedWeaponJamming_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_FailedWeaponJamming_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FightIntro_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FightIntro_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FightIntro_02,Mr. Freeze,
+Speech_CHAR_FREEZE_FightIntro_02#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FindFootprintTrail_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FindFootprintTrail_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FindFootprintTrail_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_FindFootprintTrail_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FindFootprintTrail_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_FindFootprintTrail_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FindFootprintTrail_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_FindFootprintTrail_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireFreezeBeam_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FireFreezeBeam_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireFreezeBeam_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_FireFreezeBeam_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireFreezeBeam_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_FireFreezeBeam_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireGrenadeBlind_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FireGrenadeBlind_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireGrenadeBlind_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_FireGrenadeBlind_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireGrenadeBlind_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_FireGrenadeBlind_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireGrenadeBlind_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_FireGrenadeBlind_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireGrenadeDirect_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FireGrenadeDirect_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireGrenadeDirect_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_FireGrenadeDirect_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireSeekers_01,Mr. Freeze,
+Speech_CHAR_FREEZE_FireSeekers_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FireSeekers_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_FireSeekers_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_FreezeHeadOn_CHAR_BATMAN_Freeze_01,Batman,
 Speech_CHAR_FREEZE_FreezeRepeatTactic_CHAR_BATMAN_Freeze_02,Batman,
 Speech_CHAR_FREEZE_FreezeRepeatTactic_CHAR_BATMAN_Freeze_03,Batman,
 Speech_CHAR_FREEZE_FreezeSightedWarning_CHAR_BATMAN_Freeze_06,Batman,
 Speech_CHAR_FREEZE_FreezeSmashedSculpture_00,Mr. Freeze,
+Speech_CHAR_FREEZE_FreezeSmashedSculpture_00#2,Mr. Freeze,
 Speech_CHAR_FREEZE_HearBM_01,Mr. Freeze,
+Speech_CHAR_FREEZE_HearBM_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_HearBM_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_HearBM_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_HearBM_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_HearBM_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_HearBM_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_HearBM_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_HearLineLauncher_01,Mr. Freeze,
+Speech_CHAR_FREEZE_HearLineLauncher_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_HearLineLauncher_02,Mr. Freeze,
+Speech_CHAR_FREEZE_HearLineLauncher_02#2,Mr. Freeze,
 Speech_CHAR_FREEZE_HearLineLauncher_03,Mr. Freeze,
+Speech_CHAR_FREEZE_HearLineLauncher_03#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeutraliseWindow_01,Mr. Freeze,
+Speech_CHAR_FREEZE_NeutraliseWindow_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeutraliseWindow_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_NeutraliseWindow_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01_5,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01_5#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01_6,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01_6#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01_7,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01_7#2,Mr. Freeze,
 Speech_CHAR_FREEZE_Neutralize_Generic_01_8,Mr. Freeze,
+Speech_CHAR_FREEZE_Neutralize_Generic_01_8#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_01,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_02,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_02#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_03,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_03#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_04,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_04#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_NoticedWalkingInCircles_01,Mr. Freeze,
+Speech_CHAR_FREEZE_NoticedWalkingInCircles_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_ReachedEndOfTrail_01,Mr. Freeze,
+Speech_CHAR_FREEZE_ReachedEndOfTrail_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_ReachedEndOfTrail_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_ReachedEndOfTrail_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_RecogniseSound_01,Mr. Freeze,
+Speech_CHAR_FREEZE_RecogniseSound_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_RecogniseSound_02,Mr. Freeze,
+Speech_CHAR_FREEZE_RecogniseSound_02#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerDestroyed_01,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerDestroyed_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerDestroyed_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerDestroyed_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerDestroyed_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerDestroyed_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerDestroyed_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerDestroyed_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerFindsBatman_01,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerFindsBatman_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerFindsBatman_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerFindsBatman_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerFindsBatman_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerFindsBatman_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SeekerFindsBatman_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_SeekerFindsBatman_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SpotBM_01,Mr. Freeze,
+Speech_CHAR_FREEZE_SpotBM_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SpotBM_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_SpotBM_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SpotBM_02,Mr. Freeze,
+Speech_CHAR_FREEZE_SpotBM_02#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SpotBM_03,Mr. Freeze,
+Speech_CHAR_FREEZE_SpotBM_03#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SpotBM_04,Mr. Freeze,
+Speech_CHAR_FREEZE_SpotBM_04#2,Mr. Freeze,
 Speech_CHAR_FREEZE_SpotBM_05,Mr. Freeze,
+Speech_CHAR_FREEZE_SpotBM_05#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01_5,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01_5#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01_6,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01_6#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01_7,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01_7#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TakeDownReaction_01_8,Mr. Freeze,
+Speech_CHAR_FREEZE_TakeDownReaction_01_8#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithoutVisual_01,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithoutVisual_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithoutVisual_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithoutVisual_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithoutVisual_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithoutVisual_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithoutVisual_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithoutVisual_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithVisual_01,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithVisual_01#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithVisual_01_2,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithVisual_01_2#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithVisual_01_3,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithVisual_01_3#2,Mr. Freeze,
 Speech_CHAR_FREEZE_TauntWithVisual_01_4,Mr. Freeze,
+Speech_CHAR_FREEZE_TauntWithVisual_01_4#2,Mr. Freeze,
 Speech_CHAR_FREEZE_WeaponJammingReaction_01,Mr. Freeze,
+Speech_CHAR_FREEZE_WeaponJammingReaction_01#2,Mr. Freeze,
 Speech_CHAR_HARLEY_End_01,Harley Quinn,
 Speech_CHAR_HARLEY_End_02,Harley Quinn,
 Speech_CHAR_HARLEY_Harley_heads_01,Harley Quinn,
@@ -500,7 +602,7 @@ Speech_CHAR_JOKER_APPROACH_STEEL_PA_02,Joker,
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_03,Joker,
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_04,Joker,
 Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,Joker,
-Speech_CHAR_JOKER_CH5_working_with_freeze_01,Joker,
+Speech_CHAR_JOKER_CH5_working_with_freeze_01#2,Joker,
 Speech_CHAR_JOKER_CH5_working_with_freeze_02,Joker,
 Speech_CHAR_JOKER_CH5_working_with_freeze_03,Joker,
 Speech_CHAR_JOKER_CH6_SteelMill_noentry_01,Joker,
@@ -513,7 +615,7 @@ Speech_CHAR_JOKER_Come_to_theatre_04,Joker,
 Speech_CHAR_JOKER_Come_to_theatre_05,Joker,
 Speech_CHAR_JOKER_Come_to_theatre_06,Joker,
 Speech_CHAR_JOKER_Come_to_theatre_08,Joker,
-Speech_CHAR_JOKER_Leaving_to_Movie,Joker,ITA
+Speech_CHAR_JOKER_Leaving_to_Movie_01,Joker,
 Speech_CHAR_JOKER_Prank_Killing_01,Joker,
 Speech_CHAR_JOKER_Prank_Killing_02,Joker,
 Speech_CHAR_JOKER_Prank_Killing_03,Joker,
@@ -526,14 +628,14 @@ Speech_CHAR_RAS_Demon_trials_06,Ra's al Ghul,
 Speech_CHAR_RAS_Demon_trials_07,Ra's al Ghul,
 Speech_CHAR_RAS_Demon_trials_08,Ra's al Ghul,
 Speech_CHAR_RAS_Demon_trials_09,Ra's al Ghul,
-Speech_CHAR_RAS_Laugh,Ra's al Ghul,ITA
+Speech_CHAR_RAS_Laugh_01,Ra's al Ghul,
 Speech_CHAR_RAS_No_detective_01,Ra's al Ghul,
 Speech_CHAR_RAS_No_detective_02,Ra's al Ghul,
 Speech_CHAR_RAS_No_detective_03,Ra's al Ghul,
-Speech_CHAR_STRANGE_CH0_Curfew_1,Hugo Strange,ITA
-Speech_CHAR_STRANGE_CH0_Curfew_2,Hugo Strange,ITA
-Speech_CHAR_STRANGE_CH0_Curfew_3,Hugo Strange,ITA
-Speech_CHAR_STRANGE_CH0_Curfew_4,Hugo Strange,ITA
+Speech_CHAR_STRANGE_CH0_Curfew_1,Hugo Strange,
+Speech_CHAR_STRANGE_CH0_Curfew_2,Hugo Strange,
+Speech_CHAR_STRANGE_CH0_Curfew_3,Hugo Strange,
+Speech_CHAR_STRANGE_CH0_Curfew_4,Hugo Strange,
 Speech_CHAR_STRANGE_Ch5_Strange_to_ARK__1,Hugo Strange,
 Speech_CHAR_STRANGE_Ch5_Strange_to_ARK__2,Hugo Strange,
 Speech_CHAR_STRANGE_CH6_P10_1_CH6_P6_1_01,Hugo Strange,
@@ -553,6 +655,8 @@ Speech_CHAR_STRANGE_PA_looping_StrangeLoop_04,Hugo Strange,
 Speech_CHAR_STRANGE_PA_looping_StrangeLoop_05,Hugo Strange,
 Speech_CHAR_STRANGE_PA_looping_StrangeLoop_06,Hugo Strange,
 Speech_CHAR_STRANGE_PA_looping_StrangeLoop_07,Hugo Strange,
+Speech_CHAR_STRANGE_PROTOCOL_count#10,Hugo Strange,
+Speech_CHAR_STRANGE_PROTOCOL_count#11,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_01,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_02,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_04,Hugo Strange,
@@ -560,18 +664,16 @@ Speech_CHAR_STRANGE_PROTOCOL_count_05,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_06,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_07,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_09,Hugo Strange,
-Speech_CHAR_STRANGE_PROTOCOL_count_1,Hugo Strange,ITA
 Speech_CHAR_STRANGE_PROTOCOL_count_10,Hugo Strange,
-Speech_CHAR_STRANGE_PROTOCOL_count_10,Hugo Strange,ITA
-Speech_CHAR_STRANGE_PROTOCOL_count_11,Hugo Strange,
-Speech_CHAR_STRANGE_PROTOCOL_count_11,Hugo Strange,ITA
 Speech_CHAR_STRANGE_PROTOCOL_count_11b,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_12,Hugo Strange,
 Speech_CHAR_STRANGE_PROTOCOL_count_13,Hugo Strange,
-Speech_CHAR_STRANGE_PROTOCOL_count_15,Hugo Strange,ITA
-Speech_CHAR_STRANGE_PROTOCOL_count_17,Hugo Strange,ITA
-Speech_CHAR_STRANGE_PROTOCOL_count_2,Hugo Strange,ITA
-Speech_CHAR_STRANGE_PROTOCOL_count_3,Hugo Strange,ITA
+Speech_CHAR_STRANGE_PROTOCOL_count_14,Hugo Strange,
+Speech_CHAR_STRANGE_PROTOCOL_count_17,Hugo Strange,
+Speech_CHAR_STRANGE_PROTOCOL_count_19,Hugo Strange,
+Speech_CHAR_STRANGE_PROTOCOL_count_4,Hugo Strange,
+Speech_CHAR_STRANGE_PROTOCOL_count_6,Hugo Strange,
+Speech_CHAR_STRANGE_PROTOCOL_count_7,Hugo Strange,
 Speech_CHAR_ZSASZ_Batman_located_Zsasz_01,Batman,
 Speech_CHAR_ZSASZ_Batman_located_Zsasz_02,Batman,
 Speech_CHAR_ZSASZ_Batman_located_Zsasz_03,Batman,
@@ -641,7 +743,7 @@ Speech_CHURCH_B1_CH2_BM_free_01,Batman,
 Speech_CHURCH_B1_CH2_BM_GOTO_TOWER_01s,Batman,
 Speech_CHURCH_B1_CH2_BM_GOTO_TOWER_02,Batman,
 Speech_CHURCH_B1_CH2_BM_Sniper_01,Batman,
-Speech_CHURCH_B1_CH2_BM_Sniper_2,Batman,ITA
+Speech_CHURCH_B1_CH2_BM_Sniper_1,Batman,
 Speech_CHURCH_B1_CH2_HQ_INTRO2_02,Harley Quinn,
 Speech_CHURCH_B1_CH2_HQ_INTRO2_03,Harley Quinn,
 Speech_CHURCH_B1_CH2_HQ_INTRO2_05,Harley Quinn,
@@ -671,7 +773,7 @@ Speech_CHURCH_B1_Pred_tutorial_04,Batman,
 Speech_CHURCH_B1_Pred_tutorial_06,Batman,
 Speech_CHURCH_B1_Pred_tutorial_07,Batman,
 Speech_CHURCH_B1_Pred_tutorial_08,Batman,
-Speech_CHURCH_B1_Pred_tutorial_5,Batman,ITA
+Speech_CHURCH_B1_Pred_tutorial_8,Batman,
 Speech_CHURCH_B1_RIDDLER_FIRST_RIDDLE_INTRO_01,Riddler,
 Speech_CHURCH_B1_RIDDLER_FIRST_RIDDLE_INTRO_02,Batman,
 Speech_CHURCH_B1_RIDDLER_FIRST_RIDDLE_INTRO_03,Riddler,
@@ -690,134 +792,134 @@ Speech_CHURCH_B1_Riddlerguard_intro_02,Batman,
 Speech_CHURCH_B1_Riddlerguard_intro_04,Batman,
 Speech_CHURCH_B1_Riddlerguard_intro_06,Batman,
 Speech_CINEMATIC_CH1_CATWOMAN_SAVED_01,Two-Face,
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_1,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_10,Two-Face,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_11,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_12,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_13,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_14,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_15,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_16,Joker,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_17,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_18,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_19,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_20,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_21,Unknown,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_22,Batman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_23,Two-Face,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_24,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_25,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_26,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_27,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_28,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_29,Batman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_3,Batman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_30,Two-Face,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_31,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_5,Batman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_6,Joker,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_7,Two-Face,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_8,Catwoman,ITA
-Speech_CINEMATIC_CH1_CATWOMAN_SAVED_9,Batman,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_1,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_10,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_11,Batman,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_12,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_13,Batman,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_14,Batman,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_15,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_16,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_17,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_18,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_2,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_3,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_4,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_5,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_6,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_7,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_8,Penguin,ITA
-Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_9,Penguin,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_1,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_10,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_11,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_12,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_13,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_14,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_15,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_16,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_17,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_18,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_19,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_2,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_21,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_22,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_23,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_24,Talia al Ghul,
-Speech_CINEMATIC_CH4_MEET_TALIA_24,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_3,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_4,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_5,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_6,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_7,Talia al Ghul,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_8,Batman,ITA
-Speech_CINEMATIC_CH4_MEET_TALIA_9,Talia al Ghul,ITA
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_1,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_10,Two-Face,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_11,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_12,Two-Face,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_14,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_15,Joker,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_16,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_17,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_18,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_19,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_2,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_20,Unknown,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_21,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_22,Batman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_23,Two-Face,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_24,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_25,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_26,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_27,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_28,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_29,Batman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_30,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_31,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_4,Catwoman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_5,Batman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_6,Batman,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_7,Joker,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_8,Two-Face,
+Speech_CINEMATIC_CH1_CATWOMAN_SAVED_9,Batman,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN#19,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_1,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_10,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_11,Batman,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_12,Batman,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_13,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_14,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_15,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_16,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_17,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_18,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_2,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_3,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_4,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_5,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_6,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_7,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_8,Penguin,
+Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_9,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA#1,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA#24,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_10,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_11,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_12,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_13,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_14,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA_15,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA_16,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_17,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_18,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA_19,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_2,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA_20,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_21,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_22,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_23,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA_3,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA_4,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_5,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_6,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_7,Batman,
+Speech_CINEMATIC_CH4_MEET_TALIA_8,Talia al Ghul,
+Speech_CINEMATIC_CH4_MEET_TALIA_9,Batman,
 Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_08,Joker,
-Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_2,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_10,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_11,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_12,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_13,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_14,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_15,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_16,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_17,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_19,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_2,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_20,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_21,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_22,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_23,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_24,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_25,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_26,Talia al Ghul,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_27,Talia al Ghul,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_28,Harley Quinn,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_29,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_3,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_30,Talia al Ghul,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_31,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_32,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_33,Talia al Ghul,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_34,Talia al Ghul,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_35,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_36,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_4,Talia al Ghul,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_5,Batman,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_6,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_7,Talia al Ghul,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_8,Joker,ITA
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_9,Joker,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_1,Unknown,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_10,Unknown,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_11,Unknown,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_13,Batman,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_14,Batman,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_15,Vicki Vale,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_17,Batman,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_2,Batman,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_20,Unknown,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_21,Hugo Strange,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_24,Batman,ITA
+Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_2,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER#22,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER#33,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_10,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_11,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_12,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_13,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_14,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_15,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_16,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_17,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_19,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_2,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_20,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_21,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_23,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_24,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_25,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_26,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_27,Talia al Ghul,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_28,Talia al Ghul,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_29,Harley Quinn,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_3,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_30,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_31,Talia al Ghul,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_32,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_34,Talia al Ghul,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_35,Talia al Ghul,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_36,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_4,Talia al Ghul,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_5,Batman,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_6,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_7,Talia al Ghul,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_8,Joker,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_9,Joker,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_00,Batman,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_01,Unknown,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_02,Batman,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_03,Unknown,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_04,Vicki Vale,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_05,Vicki Vale,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_06,Batman,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_06a,Batman,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_07,Hugo Strange,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_08,Batman,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_09,Unknown,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_10,Unknown,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_10a,Batman,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_11,Unknown,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_12,Unknown,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_22,Batman,
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_28,Unknown,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_29,Hugo Strange,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_3,Unknown,ITA
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_30,Hugo Strange,
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_31,Hugo Strange,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_4,Batman,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_6,Batman,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_7,Vicki Vale,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_8,Unknown,ITA
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_9,Unknown,ITA
 Speech_COMBAT_BARKS_BANE_Hit_batman_01,Bane,
 Speech_COMBAT_BARKS_BANE_Hit_batman_02,Bane,
 Speech_COMBAT_BARKS_BANE_Hit_batman_03,Bane,
@@ -914,38 +1016,38 @@ Speech_COURT_B1_CH2_TF_Shoot_Shoot,Two-Face,
 Speech_COURT_B1_CH2_TF_Shoot_Shoot_2,Two-Face,
 Speech_COURT_B1_CH2_TF_Shoot_Shoot_3,Two-Face,
 Speech_COURT_B1_CH2_TF_Shoot_Shoot_4,Two-Face,
-Speech_DLC_DLCComb_1_10,Joker,ITA
-Speech_DLC_DLCComb_1_102,Joker,ITA
-Speech_DLC_DLCComb_1_104,Joker,ITA
-Speech_DLC_DLCComb_1_14,Joker,ITA
-Speech_DLC_DLCComb_1_15,Joker,ITA
-Speech_DLC_DLCComb_1_24,Joker,ITA
-Speech_DLC_DLCComb_1_25,Joker,ITA
-Speech_DLC_DLCComb_1_3,Joker,ITA
-Speech_DLC_DLCComb_1_35,Joker,ITA
-Speech_DLC_DLCComb_1_37,Joker,ITA
-Speech_DLC_DLCComb_1_39,Joker,ITA
-Speech_DLC_DLCComb_1_4,Joker,ITA
-Speech_DLC_DLCComb_1_40,Joker,ITA
-Speech_DLC_DLCComb_1_41,Joker,ITA
-Speech_DLC_DLCComb_1_46,Joker,ITA
-Speech_DLC_DLCComb_1_47,Joker,ITA
-Speech_DLC_DLCComb_1_50,Joker,ITA
-Speech_DLC_DLCComb_1_51,Joker,ITA
-Speech_DLC_DLCComb_1_52,Joker,ITA
-Speech_DLC_DLCComb_1_55,Joker,ITA
-Speech_DLC_DLCComb_1_57,Joker,ITA
-Speech_DLC_DLCComb_1_59,Joker,ITA
-Speech_DLC_DLCComb_1_61,Joker,ITA
-Speech_DLC_DLCComb_1_63,Joker,ITA
-Speech_DLC_DLCComb_1_65,Joker,ITA
-Speech_DLC_DLCComb_1_68,Joker,ITA
-Speech_DLC_DLCComb_1_73,Joker,ITA
-Speech_DLC_DLCComb_1_74,Joker,ITA
-Speech_DLC_DLCComb_1_79,Joker,ITA
-Speech_DLC_DLCComb_1_84,Joker,ITA
-Speech_DLC_DLCComb_1_86,Joker,ITA
-Speech_DLC_DLCComb_1_98,Joker,ITA
+Speech_DLC_DLCComb_1_1,Joker,
+Speech_DLC_DLCComb_1_100,Joker,
+Speech_DLC_DLCComb_1_102,Joker,
+Speech_DLC_DLCComb_1_14,Joker,
+Speech_DLC_DLCComb_1_27,Joker,
+Speech_DLC_DLCComb_1_29,Joker,
+Speech_DLC_DLCComb_1_33,Joker,
+Speech_DLC_DLCComb_1_34,Joker,
+Speech_DLC_DLCComb_1_38,Joker,
+Speech_DLC_DLCComb_1_43,Joker,
+Speech_DLC_DLCComb_1_44,Joker,
+Speech_DLC_DLCComb_1_46,Joker,
+Speech_DLC_DLCComb_1_47,Joker,
+Speech_DLC_DLCComb_1_52,Joker,
+Speech_DLC_DLCComb_1_53,Joker,
+Speech_DLC_DLCComb_1_54,Joker,
+Speech_DLC_DLCComb_1_60,Joker,
+Speech_DLC_DLCComb_1_63,Joker,
+Speech_DLC_DLCComb_1_68,Joker,
+Speech_DLC_DLCComb_1_69,Joker,
+Speech_DLC_DLCComb_1_7,Joker,
+Speech_DLC_DLCComb_1_70,Joker,
+Speech_DLC_DLCComb_1_72,Joker,
+Speech_DLC_DLCComb_1_75,Joker,
+Speech_DLC_DLCComb_1_79,Joker,
+Speech_DLC_DLCComb_1_8,Joker,
+Speech_DLC_DLCComb_1_83,Joker,
+Speech_DLC_DLCComb_1_84,Joker,
+Speech_DLC_DLCComb_1_85,Joker,
+Speech_DLC_DLCComb_1_94,Joker,
+Speech_DLC_DLCComb_1_95,Joker,
+Speech_DLC_DLCComb_1_96,Joker,
 Speech_DLC_DLCComb_1_Add_guns_01,Joker,
 Speech_DLC_DLCComb_1_Add_guns_02,Joker,
 Speech_DLC_DLCComb_1_Add_guns_03,Joker,
@@ -1035,12 +1137,12 @@ Speech_DLC_DLCComb_1_Winner_bat_03,Joker,
 Speech_DLC_DLCComb_1_Winner_cat_01,Joker,
 Speech_DLC_DLCComb_1_Winner_cat_02,Joker,
 Speech_DLC_DLCComb_1_Winner_cat_03,Joker,
-Speech_DLC_DLCComb_2_1,Penguin,ITA
-Speech_DLC_DLCComb_2_10,Penguin,ITA
-Speech_DLC_DLCComb_2_2,Penguin,ITA
-Speech_DLC_DLCComb_2_5,Penguin,ITA
-Speech_DLC_DLCComb_2_6,Penguin,ITA
-Speech_DLC_DLCComb_2_7,Penguin,ITA
+Speech_DLC_DLCComb_2_12,Penguin,
+Speech_DLC_DLCComb_2_13,Penguin,
+Speech_DLC_DLCComb_2_14,Penguin,
+Speech_DLC_DLCComb_2_2,Penguin,
+Speech_DLC_DLCComb_2_5,Penguin,
+Speech_DLC_DLCComb_2_7,Penguin,
 Speech_DLC_DLCComb_2_INTRO_01,Penguin,
 Speech_DLC_DLCComb_2_INTRO_02,Penguin,
 Speech_DLC_DLCComb_2_INTRO_cast_BAT_01,Penguin,
@@ -1063,9 +1165,8 @@ Speech_DLC_DLCComb_2_INTRO_FIGHT_03,Penguin,
 Speech_DLC_DLCComb_2_INTRO_pre_cast_01,Penguin,
 Speech_DLC_DLCComb_2_INTRO_pre_cast_02,Penguin,
 Speech_DLC_DLCComb_2_INTRO_pre_cast_03,Penguin,
-Speech_EMOTE_Batman_24,Batman,ITA
-Speech_EMOTE_Batman_25,Batman,ITA
-Speech_EMOTE_Batman_32,Batman,ITA
+Speech_EMOTE_Batman_15,Batman,
+Speech_EMOTE_Batman_21,Batman,
 Speech_EMOTE_Batman_Climb_01,Batman,
 Speech_EMOTE_Batman_Climb_02,Batman,
 Speech_EMOTE_Batman_Climb_03,Batman,
@@ -1087,6 +1188,7 @@ Speech_EMOTE_Batman_Hurt_Collapse_02,Batman,
 Speech_EMOTE_Batman_Hurt_Light_01,Batman,
 Speech_EMOTE_Batman_Hurt_Light_02,Batman,
 Speech_EMOTE_Batman_Hurt_Light_03,Batman,
+Speech_EMOTE_Batman_Hurt_Med_01,Batman,
 Speech_EMOTE_Batman_Hurt_Med_02,Batman,
 Speech_EMOTE_Batman_Hurt_Med_03,Batman,
 Speech_EMOTE_Batman_Hurt_Strong_01,Batman,
@@ -1104,159 +1206,159 @@ Speech_EMOTE_Batman_Pull_01,Batman,
 Speech_EMOTE_Batman_Pull_02,Batman,
 Speech_EMOTE_Batman_Pull_03,Batman,
 Speech_EMOTE_Batman_Pull_04,Batman,
-Speech_EMOTE_CAT_1,Catwoman,ITA
-Speech_EMOTE_CAT_10,Catwoman,ITA
-Speech_EMOTE_CAT_11,Catwoman,ITA
-Speech_EMOTE_CAT_12,Catwoman,ITA
-Speech_EMOTE_CAT_13,Catwoman,ITA
-Speech_EMOTE_CAT_14,Catwoman,ITA
-Speech_EMOTE_CAT_16,Catwoman,ITA
-Speech_EMOTE_CAT_17,Catwoman,ITA
-Speech_EMOTE_CAT_18,Catwoman,ITA
-Speech_EMOTE_CAT_19,Catwoman,ITA
-Speech_EMOTE_CAT_2,Catwoman,ITA
-Speech_EMOTE_CAT_20,Catwoman,ITA
-Speech_EMOTE_CAT_22,Catwoman,ITA
-Speech_EMOTE_CAT_23,Catwoman,ITA
-Speech_EMOTE_CAT_24,Catwoman,ITA
-Speech_EMOTE_CAT_25,Catwoman,ITA
-Speech_EMOTE_CAT_26,Catwoman,ITA
-Speech_EMOTE_CAT_28,Catwoman,ITA
-Speech_EMOTE_CAT_29,Catwoman,ITA
-Speech_EMOTE_CAT_3,Catwoman,ITA
-Speech_EMOTE_CAT_30,Catwoman,ITA
-Speech_EMOTE_CAT_31,Catwoman,ITA
-Speech_EMOTE_CAT_32,Catwoman,ITA
-Speech_EMOTE_CAT_33,Catwoman,ITA
-Speech_EMOTE_CAT_34,Catwoman,ITA
-Speech_EMOTE_CAT_35,Catwoman,ITA
-Speech_EMOTE_CAT_36,Catwoman,ITA
-Speech_EMOTE_CAT_37,Catwoman,ITA
-Speech_EMOTE_CAT_38,Catwoman,ITA
-Speech_EMOTE_CAT_39,Catwoman,ITA
-Speech_EMOTE_CAT_4,Catwoman,ITA
-Speech_EMOTE_CAT_40,Catwoman,ITA
-Speech_EMOTE_CAT_41,Catwoman,ITA
-Speech_EMOTE_CAT_42,Catwoman,ITA
-Speech_EMOTE_CAT_43,Catwoman,ITA
-Speech_EMOTE_CAT_45,Catwoman,ITA
-Speech_EMOTE_CAT_46,Catwoman,ITA
-Speech_EMOTE_CAT_47,Catwoman,ITA
-Speech_EMOTE_CAT_49,Catwoman,ITA
-Speech_EMOTE_CAT_5,Catwoman,ITA
-Speech_EMOTE_CAT_50,Catwoman,ITA
-Speech_EMOTE_CAT_51,Catwoman,ITA
-Speech_EMOTE_CAT_52,Catwoman,ITA
-Speech_EMOTE_CAT_53,Catwoman,ITA
-Speech_EMOTE_CAT_54,Catwoman,ITA
-Speech_EMOTE_CAT_55,Catwoman,ITA
-Speech_EMOTE_CAT_56,Catwoman,ITA
-Speech_EMOTE_CAT_57,Catwoman,ITA
-Speech_EMOTE_CAT_58,Catwoman,ITA
-Speech_EMOTE_CAT_59,Catwoman,ITA
-Speech_EMOTE_CAT_6,Catwoman,ITA
-Speech_EMOTE_CAT_7,Catwoman,ITA
-Speech_EMOTE_CAT_8,Catwoman,ITA
-Speech_EMOTE_CAT_9,Catwoman,ITA
+Speech_EMOTE_CAT_1,Catwoman,
+Speech_EMOTE_CAT_10,Catwoman,
+Speech_EMOTE_CAT_11,Catwoman,
+Speech_EMOTE_CAT_14,Catwoman,
+Speech_EMOTE_CAT_17,Catwoman,
+Speech_EMOTE_CAT_18,Catwoman,
+Speech_EMOTE_CAT_2,Catwoman,
+Speech_EMOTE_CAT_21,Catwoman,
+Speech_EMOTE_CAT_22,Catwoman,
+Speech_EMOTE_CAT_23,Catwoman,
+Speech_EMOTE_CAT_24,Catwoman,
+Speech_EMOTE_CAT_27,Catwoman,
+Speech_EMOTE_CAT_28,Catwoman,
+Speech_EMOTE_CAT_29,Catwoman,
+Speech_EMOTE_CAT_31,Catwoman,
+Speech_EMOTE_CAT_32,Catwoman,
+Speech_EMOTE_CAT_34,Catwoman,
+Speech_EMOTE_CAT_35,Catwoman,
+Speech_EMOTE_CAT_36,Catwoman,
+Speech_EMOTE_CAT_43,Catwoman,
+Speech_EMOTE_CAT_44,Catwoman,
+Speech_EMOTE_CAT_46,Catwoman,
+Speech_EMOTE_CAT_50,Catwoman,
+Speech_EMOTE_CAT_51,Catwoman,
+Speech_EMOTE_CAT_52,Catwoman,
+Speech_EMOTE_CAT_53,Catwoman,
+Speech_EMOTE_CAT_56,Catwoman,
+Speech_EMOTE_CAT_59,Catwoman,
+Speech_EMOTE_CAT_7,Catwoman,
+Speech_EMOTE_CAT_Climb_01,Catwoman,
+Speech_EMOTE_CAT_Climb_02,Catwoman,
+Speech_EMOTE_CAT_Climb_03,Catwoman,
+Speech_EMOTE_CAT_Climb_04,Catwoman,
 Speech_EMOTE_CAT_Cough_01,Catwoman,
 Speech_EMOTE_CAT_Cough_02,Catwoman,
 Speech_EMOTE_CAT_Cough_03,Catwoman,
 Speech_EMOTE_CAT_Cough_04,Catwoman,
 Speech_EMOTE_CAT_Cough_05,Catwoman,
-Speech_FORENSICS_Cold_2,Batman,ITA
-Speech_FORENSICS_Cold_3,Batman,ITA
-Speech_FORENSICS_Cold_4,Batman,ITA
-Speech_FORENSICS_Cold_5,Batman,ITA
+Speech_EMOTE_CAT_Exert_Light_01,Catwoman,
+Speech_EMOTE_CAT_Exert_Light_02,Catwoman,
+Speech_EMOTE_CAT_Exert_Light_03,Catwoman,
+Speech_EMOTE_CAT_Exert_Light_04,Catwoman,
+Speech_EMOTE_CAT_Fall_01,Catwoman,
+Speech_EMOTE_CAT_Fall_02,Catwoman,
+Speech_EMOTE_CAT_Hurt_Collapse_01,Catwoman,
+Speech_EMOTE_CAT_Hurt_Collapse_02,Catwoman,
+Speech_EMOTE_CAT_Hurt_Collapse_03,Catwoman,
+Speech_EMOTE_CAT_Hurt_Collapse_04,Catwoman,
+Speech_EMOTE_CAT_Hurt_Light_01,Catwoman,
+Speech_EMOTE_CAT_Hurt_Light_02,Catwoman,
+Speech_EMOTE_CAT_Hurt_Light_03,Catwoman,
+Speech_EMOTE_CAT_Hurt_Light_04,Catwoman,
+Speech_EMOTE_CAT_Hurt_Med_01,Catwoman,
+Speech_EMOTE_CAT_Hurt_Med_02,Catwoman,
+Speech_EMOTE_CAT_Hurt_Med_03,Catwoman,
+Speech_EMOTE_CAT_Hurt_Med_04,Catwoman,
+Speech_EMOTE_CAT_Hurt_Strong_01,Catwoman,
+Speech_EMOTE_CAT_Hurt_Strong_02,Catwoman,
+Speech_EMOTE_CAT_Hurt_Strong_03,Catwoman,
+Speech_FORENSICS_Cold_2,Batman,
+Speech_FORENSICS_Cold_3,Batman,
+Speech_FORENSICS_Cold_4,Batman,
+Speech_FORENSICS_Cold_5,Batman,
 Speech_FORENSICS_Cold_Done,Batman,
-Speech_GAME_OVER_Deadshot_1,Deadshot,ITA
-Speech_GAME_OVER_Deadshot_2,Deadshot,ITA
-Speech_GAME_OVER_Deadshot_3,Deadshot,ITA
-Speech_GAME_OVER_Harley_2,Harley Quinn,ITA
-Speech_GAME_OVER_Harley_3,Harley Quinn,ITA
-Speech_GAME_OVER_Harley_4,Harley Quinn,ITA
-Speech_GAME_OVER_Harley_5,Harley Quinn,ITA
+Speech_GAME_OVER_Deadshot_01,Deadshot,
+Speech_GAME_OVER_Deadshot_02,Deadshot,
+Speech_GAME_OVER_Deadshot_03,Deadshot,
+Speech_GAME_OVER_Harley_Dead,Harley Quinn,
 Speech_GAME_OVER_Harley_Dead2,Harley Quinn,
-Speech_GAME_OVER_Hugo_Strange_1,Hugo Strange,ITA
-Speech_GAME_OVER_Hugo_Strange_2,Hugo Strange,ITA
-Speech_GAME_OVER_Hugo_Strange_3,Hugo Strange,ITA
-Speech_GAME_OVER_Hugo_Strange_4,Hugo Strange,ITA
-Speech_GAME_OVER_Hugo_Strange_5,Hugo Strange,ITA
-Speech_GAME_OVER_Hugo_Strange_6,Hugo Strange,ITA
-Speech_GAME_OVER_Hugo_Strange_7,Hugo Strange,ITA
-Speech_GAME_OVER_Hugo_Strange_8,Hugo Strange,ITA
-Speech_GAME_OVER_Joker_1,Joker,ITA
-Speech_GAME_OVER_Joker_10,Joker,ITA
-Speech_GAME_OVER_Joker_11,Joker,ITA
-Speech_GAME_OVER_Joker_12,Joker,ITA
-Speech_GAME_OVER_Joker_13,Joker,ITA
-Speech_GAME_OVER_Joker_14,Joker,ITA
-Speech_GAME_OVER_Joker_15,Joker,ITA
-Speech_GAME_OVER_Joker_16,Joker,ITA
-Speech_GAME_OVER_Joker_17,Joker,ITA
-Speech_GAME_OVER_Joker_2,Joker,ITA
-Speech_GAME_OVER_Joker_3,Joker,ITA
-Speech_GAME_OVER_Joker_4,Joker,ITA
-Speech_GAME_OVER_Joker_5,Joker,ITA
-Speech_GAME_OVER_Joker_7,Joker,ITA
-Speech_GAME_OVER_Joker_8,Joker,ITA
-Speech_GAME_OVER_Joker_9,Joker,ITA
+Speech_GAME_OVER_Harley_Dead3,Harley Quinn,
+Speech_GAME_OVER_Harley_Dead_J,Harley Quinn,
+Speech_GAME_OVER_Harley_Dead_J2,Harley Quinn,
+Speech_GAME_OVER_Hugo_Strange_01,Hugo Strange,
+Speech_GAME_OVER_Hugo_Strange_02,Hugo Strange,
+Speech_GAME_OVER_Hugo_Strange_03,Hugo Strange,
+Speech_GAME_OVER_Hugo_Strange_05,Hugo Strange,
+Speech_GAME_OVER_Hugo_Strange_06,Hugo Strange,
+Speech_GAME_OVER_Hugo_Strange_07,Hugo Strange,
+Speech_GAME_OVER_Hugo_Strange_08,Hugo Strange,
+Speech_GAME_OVER_Hugo_Strange_3,Hugo Strange,
+Speech_GAME_OVER_Joker_1,Joker,
+Speech_GAME_OVER_Joker_10,Joker,
+Speech_GAME_OVER_Joker_12,Joker,
+Speech_GAME_OVER_Joker_14,Joker,
+Speech_GAME_OVER_Joker_16,Joker,
+Speech_GAME_OVER_Joker_2,Joker,
+Speech_GAME_OVER_Joker_7,Joker,
+Speech_GAME_OVER_Joker_8,Joker,
+Speech_GAME_OVER_Joker_DEAD_02,Joker,
+Speech_GAME_OVER_Joker_DEAD_03,Joker,
+Speech_GAME_OVER_Joker_DEAD_05,Joker,
+Speech_GAME_OVER_Joker_DEAD_07,Joker,
+Speech_GAME_OVER_Joker_DEAD_09,Joker,
+Speech_GAME_OVER_Joker_DEAD_12,Joker,
 Speech_GAME_OVER_Joker_DEAD_13,Joker,
-Speech_GAME_OVER_MadHatter_1,Mad Hatter,ITA
-Speech_GAME_OVER_MadHatter_2,Mad Hatter,ITA
-Speech_GAME_OVER_Mr_Freeze_1,Mr. Freeze,ITA
-Speech_GAME_OVER_Mr_Freeze_2,Mr. Freeze,ITA
-Speech_GAME_OVER_Penguin_1,Penguin,ITA
-Speech_GAME_OVER_Penguin_2,Penguin,ITA
-Speech_GAME_OVER_Penguin_3,Penguin,ITA
-Speech_GAME_OVER_Penguin_4,Penguin,ITA
-Speech_GAME_OVER_Penguin_5,Penguin,ITA
-Speech_GAME_OVER_Poison_Ivy_1,Poison Ivy,ITA
-Speech_GAME_OVER_Poison_Ivy_2,Poison Ivy,ITA
-Speech_GAME_OVER_Poison_Ivy_3,Poison Ivy,ITA
-Speech_GAME_OVER_Poison_Ivy_4,Poison Ivy,ITA
-Speech_GAME_OVER_Ras_al_Ghul_1,Ra's al Ghul,ITA
-Speech_GAME_OVER_Ras_al_Ghul_2,Ra's al Ghul,ITA
-Speech_GAME_OVER_Ras_al_Ghul_3,Ra's al Ghul,ITA
-Speech_GAME_OVER_Ras_al_Ghul_4,Ra's al Ghul,ITA
-Speech_GAME_OVER_Ras_al_Ghul_5,Ra's al Ghul,ITA
-Speech_GAME_OVER_Riddler_1,Riddler,ITA
-Speech_GAME_OVER_Riddler_10,Riddler,ITA
-Speech_GAME_OVER_Riddler_11,Riddler,ITA
-Speech_GAME_OVER_Riddler_12,Riddler,ITA
-Speech_GAME_OVER_Riddler_2,Riddler,ITA
-Speech_GAME_OVER_Riddler_3,Riddler,ITA
-Speech_GAME_OVER_Riddler_4,Riddler,ITA
-Speech_GAME_OVER_Riddler_5,Riddler,ITA
-Speech_GAME_OVER_Riddler_6,Riddler,ITA
-Speech_GAME_OVER_Riddler_7,Riddler,ITA
-Speech_GAME_OVER_Riddler_8,Riddler,ITA
-Speech_GAME_OVER_Riddler_9,Riddler,ITA
-Speech_GAME_OVER_Talia_al_Ghul_2,Talia al Ghul,ITA
-Speech_GAME_OVER_Talia_al_Ghul_3,Talia al Ghul,ITA
+Speech_GAME_OVER_Joker_DEAD_14,Joker,
+Speech_GAME_OVER_Joker_DEAD_15,Joker,
+Speech_GAME_OVER_MadHatter_BATMAN_03,Mad Hatter,
+Speech_GAME_OVER_MadHatter_BATMAN_04,Mad Hatter,
+Speech_GAME_OVER_Mr_Freeze_1,Mr. Freeze,
+Speech_GAME_OVER_Mr_Freeze_Dead,Mr. Freeze,
+Speech_GAME_OVER_Penguin_1,Penguin,
+Speech_GAME_OVER_Penguin_Dead,Penguin,
+Speech_GAME_OVER_Penguin_Dead_2,Penguin,
+Speech_GAME_OVER_Penguin_Dead_3,Penguin,
+Speech_GAME_OVER_Penguin_Dead_4,Penguin,
+Speech_GAME_OVER_Poison_Ivy_2,Poison Ivy,
+Speech_GAME_OVER_Poison_Ivy_CAT_08,Poison Ivy,
+Speech_GAME_OVER_Poison_Ivy_CAT_09,Poison Ivy,
+Speech_GAME_OVER_Poison_Ivy_CAT_10,Poison Ivy,
+Speech_GAME_OVER_Ras_al_Ghul_2,Ra's al Ghul,
+Speech_GAME_OVER_Ras_al_Ghul_5,Ra's al Ghul,
+Speech_GAME_OVER_Ras_al_Ghul_Dead,Ra's al Ghul,
+Speech_GAME_OVER_Ras_al_Ghul_Dead_2,Ra's al Ghul,
+Speech_GAME_OVER_Ras_al_Ghul_Dead_3,Ra's al Ghul,
+Speech_GAME_OVER_Riddler_1,Riddler,
+Speech_GAME_OVER_Riddler_2,Riddler,
+Speech_GAME_OVER_Riddler_3,Riddler,
+Speech_GAME_OVER_Riddler_5,Riddler,
+Speech_GAME_OVER_Riddler_8,Riddler,
+Speech_GAME_OVER_Riddler_9,Riddler,
+Speech_GAME_OVER_Riddler_Cups1,Riddler,
+Speech_GAME_OVER_Riddler_Cups2,Riddler,
+Speech_GAME_OVER_Riddler_Dead1,Riddler,
+Speech_GAME_OVER_Riddler_Dead2,Riddler,
+Speech_GAME_OVER_Riddler_Dead3,Riddler,
+Speech_GAME_OVER_Riddler_DeadRoller,Riddler,
+Speech_GAME_OVER_Talia_al_Ghul_3,Talia al Ghul,
 Speech_GAME_OVER_Talia_al_Ghul_Dead_Demon,Talia al Ghul,
-Speech_GAME_OVER_Two_Face_1,Two-Face,ITA
-Speech_GAME_OVER_Two_Face_2,Two-Face,ITA
-Speech_GAME_OVER_Two_Face_3,Two-Face,ITA
-Speech_GAME_OVER_Two_Face_4,Two-Face,ITA
-Speech_GAME_OVER_Two_Face_5,Two-Face,ITA
-Speech_GAME_OVER_Two_Face_6,Two-Face,ITA
-Speech_GAME_OVER_Two_Face_9,Two-Face,ITA
+Speech_GAME_OVER_Talia_al_Ghul_Dead_Demon_3,Talia al Ghul,
+Speech_GAME_OVER_Two_Face_01,Two-Face,
+Speech_GAME_OVER_Two_Face_2,Two-Face,
+Speech_GAME_OVER_Two_Face_3,Two-Face,
+Speech_GAME_OVER_Two_Face_Pre_Cat_01,Two-Face,
 Speech_GAME_OVER_Two_Face_Question,Two-Face,
+Speech_GAME_OVER_Two_Face_Reply_Bat_1,Two-Face,
 Speech_GAME_OVER_Two_Face_Reply_Bat_2,Two-Face,
-Speech_GAME_OVER_Zsasz_1,Victor Zsasz,ITA
-Speech_GAME_OVER_Zsasz_2,Victor Zsasz,ITA
-Speech_GAME_OVER_Zsasz_3,Victor Zsasz,ITA
-Speech_GAME_OVER_Zsasz_4,Victor Zsasz,ITA
-Speech_GAME_OVER_Zsasz_5,Victor Zsasz,ITA
+Speech_GAME_OVER_Two_Face_Reply_Cat_1,Two-Face,
+Speech_GAME_OVER_Two_Face_Reply_Cat_2,Two-Face,
+Speech_GAME_OVER_Zsasz_01,Victor Zsasz,
+Speech_GAME_OVER_Zsasz_04,Victor Zsasz,
+Speech_GAME_OVER_Zsasz_05,Victor Zsasz,
+Speech_GAME_OVER_Zsasz_1,Victor Zsasz,
+Speech_GAME_OVER_Zsasz_4,Victor Zsasz,
 Speech_GCPD_BM_Bombs_91,Batman,
 Speech_GCPD_BM_hackradio_thought_01,Batman,
 Speech_GCPD_BM_need_to_find_new_route_01,Batman,
 Speech_GCPD_Boss_intro_01,Batman,
 Speech_GCPD_Boss_intro_02,Oracle,
 Speech_GCPD_Cackle_04,Penguin,
-Speech_GCPD_Cackle_1,Penguin,ITA
-Speech_GCPD_Cackle_2,Penguin,ITA
-Speech_GCPD_Cackle_4,Penguin,ITA
+Speech_GCPD_Cackle_2,Penguin,
+Speech_GCPD_Cackle_3,Penguin,
+Speech_GCPD_Cackle_4,Penguin,
 Speech_GCPD_CH3_BM_ALF_Codes_01,Batman,
 Speech_GCPD_CH3_BM_ALF_Codes_02,Alfred,
 Speech_GCPD_CH3_BM_ALF_Codes_03,Batman,
@@ -1279,8 +1381,8 @@ Speech_GCPD_Joker_laugh_02,Joker,
 Speech_GCPD_Radio_intro_01,Penguin,
 Speech_GCPD_Radio_intro_02,Penguin,
 Speech_GCPD_Radio_intro_03,Penguin,
+Speech_INTERROGATION_Cat_01_01,Catwoman,
 Speech_INTERROGATION_Cat_01_02b,Catwoman,
-Speech_INTERROGATION_Cat_01_2,Catwoman,ITA
 Speech_INTERROGATION_Cat_01_3_Cat_01_03,Catwoman,
 Speech_INTERROGATION_CH5_MAYOR_01_02,Batman,
 Speech_INTERROGATION_CH5_MAYOR_01_04,Batman,
@@ -1301,7 +1403,7 @@ Speech_INTERROGATION_Riddler_04_03,Batman,
 Speech_INTERROGATION_Riddler_05_01,Batman,
 Speech_INTERROGATION_Riddler_05_03,Batman,
 Speech_INTERROGATION_Riddler_06_01,Batman,
-Speech_INTERROGATION_Riddler_06_2,Unknown,ITA
+Speech_INTERROGATION_Riddler_06_03,Unknown,
 Speech_INTERROGATION_Riddler_07_01,Batman,
 Speech_INTERROGATION_Riddler_07_03,Batman,
 Speech_INTERROGATION_Riddler_08_01,Batman,
@@ -1534,16 +1636,16 @@ Speech_MUSEUM_S1_CH5_plus_post_door_chat_02,Batman,
 Speech_MUSEUM_S1_CH5_plus_post_door_chat_04,Batman,
 Speech_MUSEUM_S1_CH9_post_door_chat_02,Batman,
 Speech_MUSEUM_S1_CH9_post_door_chat_07,Batman,
-Speech_New_game_Alfred,Alfred,ITA
+Speech_New_game_Alfred,Alfred,
 Speech_New_game_Quick_01,Batman,
 Speech_New_game_Quick_02,Batman,
 Speech_New_game_Quick_03,Batman,
-Speech_New_help_Enter_court_1,Alfred,ITA
-Speech_New_help_Enter_court_2,Batman,ITA
+Speech_New_help_Enter_court_1,Batman,
+Speech_New_help_Enter_court_2,Alfred,
 Speech_New_help_Spot_amored_Spot_armored_01,Batman,
 Speech_New_help_Spot_jammer_01,Batman,
 Speech_New_help_Spot_minelayer_02,Batman,
-Speech_New_help_Spot_minelayer_2,Batman,ITA
+Speech_New_help_Spot_minelayer_2,Batman,
 Speech_New_help_Spot_shield_01,Batman,
 Speech_New_help_Spot_sniper_01,Batman,
 Speech_New_help_Spot_taser_01,Batman,
@@ -1645,8 +1747,8 @@ Speech_PRED_J_CH6_ending_01,Joker,
 Speech_PRED_J_CH6_ending_02,Joker,
 Speech_PRED_J_CH6_ending_03,Joker,
 Speech_PRED_J_CH6_Steel_ext_end_01,Joker,
-Speech_PRED_MAYOR_AUTOMATED_24,Hugo Strange,ITA
-Speech_PRED_MAYOR_AUTOMATED_7,Hugo Strange,ITA
+Speech_PRED_MAYOR_AUTOMATED_11,Hugo Strange,
+Speech_PRED_MAYOR_AUTOMATED_24,Hugo Strange,
 Speech_PRED_MAYOR_AUTOMATED_AnnounceBottom,Hugo Strange,
 Speech_PRED_MAYOR_AUTOMATED_AnnounceCentre_Male,Hugo Strange,
 Speech_PRED_MAYOR_AUTOMATED_AnnounceControlRoom_2,Hugo Strange,
@@ -1843,10 +1945,10 @@ Speech_PRED_STRANGE_Taunts_all_taken_down_02,Hugo Strange,
 Speech_PRED_STRANGE_Taunts_all_taken_down_03,Hugo Strange,
 Speech_PRED_STRANGE_Taunts_all_taken_down_04,Hugo Strange,
 Speech_PRED_STRANGE_Taunts_all_taken_down_06,Hugo Strange,
-Speech_RADIO_SCAN_CH1_VV_1,Vicki Vale,ITA
-Speech_RADIO_SCAN_CH1_VV_2,Vicki Vale,ITA
-Speech_RADIO_SCAN_CH1_VV_3,Vicki Vale,ITA
-Speech_RADIO_SCAN_CH1_VV_4,Vicki Vale,ITA
+Speech_RADIO_SCAN_CH1_VV_01,Vicki Vale,
+Speech_RADIO_SCAN_CH1_VV_02,Vicki Vale,
+Speech_RADIO_SCAN_CH1_VV_03,Vicki Vale,
+Speech_RADIO_SCAN_CH1_VV_05,Vicki Vale,
 Speech_RADIO_SCAN_CH3_PENG_1Jammer_down_01,Penguin,
 Speech_RADIO_SCAN_CH3_PENG_1Jammer_down_03,Penguin,
 Speech_RADIO_SCAN_CH3_Peng_to_thugs_01,Penguin,
@@ -1862,7 +1964,7 @@ Speech_RADIO_SCAN_CH6_VV_BM_Comment_04,Vicki Vale,
 Speech_RADIO_SCAN_CH6_VV_BM_Losing_lose,Vicki Vale,
 Speech_RADIO_SCAN_CH6_VV_BM_Losing_lose_2,Vicki Vale,
 Speech_RADIO_SCAN_CH6_VV_BM_Losing_lose_3,Vicki Vale,
-Speech_RADIO_SCAN_CH6_VV_BM_Winning_1,Vicki Vale,ITA
+Speech_RADIO_SCAN_CH6_VV_BM_Winning_1,Vicki Vale,
 Speech_RADIO_SCAN_CH6_VV_BM_Winning_NorthEast,Vicki Vale,
 Speech_RADIO_SCAN_CH6_VV_BM_Winning_SouthEast,Vicki Vale,
 Speech_RADIO_SCAN_CH6_VV_SniperIdles_1,Vicki Vale,
@@ -1948,26 +2050,26 @@ Speech_RIDDLER_Enigma_Solved_5_Solved_05,Riddler,
 Speech_RIDDLER_Keith_01,Riddler,
 Speech_RIDDLER_Keith_02,Riddler,
 Speech_RIDDLER_Poz_rec_temp_05,Riddler,
-Speech_RIDDLER_Poz_rec_temp_1,Riddler,ITA
-Speech_RIDDLER_Poz_rec_temp_2,Riddler,ITA
-Speech_RIDDLER_Poz_rec_temp_4,Riddler,ITA
-Speech_RIDDLER_Poz_rec_temp_5,Riddler,ITA
+Speech_RIDDLER_Poz_rec_temp_1,Riddler,
+Speech_RIDDLER_Poz_rec_temp_2,Riddler,
+Speech_RIDDLER_Poz_rec_temp_3,Riddler,
+Speech_RIDDLER_Poz_rec_temp_4,Riddler,
 Speech_RIDDLER_R1_BM_enter_room_01,Riddler,
 Speech_RIDDLER_R1_Fail_door_Fail_open_door_01,Riddler,
 Speech_RIDDLER_R1_Fail_door_Fail_open_door_01_2,Riddler,
 Speech_RIDDLER_R1_Guard_Rescue_06,Batman,
 Speech_RIDDLER_R1_Hit_switch1_Poz_rec_temp_09,Riddler,
 Speech_RIDDLER_R1_Hit_switch2_Poz_rec_temp_03,Riddler,
-Speech_RIDDLER_R1_IDLES_1,Riddler,ITA
+Speech_RIDDLER_R1_IDLES_1,Riddler,
 Speech_RIDDLER_R1_IDLES_IDLES_01_18,Riddler,
 Speech_RIDDLER_R1_IDLES_IDLES_01_2,Riddler,
 Speech_RIDDLER_R1_IDLES_IDLES_01_8,Riddler,
+Speech_RIDDLER_R1_intro_01,Riddler,
 Speech_RIDDLER_R1_intro_02,Batman,
 Speech_RIDDLER_R1_intro_03,Riddler,
 Speech_RIDDLER_R1_intro_04,Riddler,
 Speech_RIDDLER_R1_intro_05,Batman,
 Speech_RIDDLER_R1_intro_06,Riddler,
-Speech_RIDDLER_R1_intro_3,Riddler,ITA
 Speech_RIDDLER_R1_post_complete_taunt_01,Riddler,
 Speech_RIDDLER_R1_Shocking_BM_01,Riddler,
 Speech_RIDDLER_R1_Shocking_BM_02,Riddler,
@@ -1977,8 +2079,8 @@ Speech_RIDDLER_R1_switch_taunts_03,Riddler,
 Speech_RIDDLER_R2_hit_correct_switch_01,Riddler,
 Speech_RIDDLER_R2_intro_01,Riddler,
 Speech_RIDDLER_R2_intro_02,Riddler,
-Speech_RIDDLER_R2_intro_3,Riddler,ITA
-Speech_RIDDLER_R2_intro_4,Riddler,ITA
+Speech_RIDDLER_R2_intro_2,Riddler,
+Speech_RIDDLER_R2_intro_3,Riddler,
 Speech_RIDDLER_R2_post_complete_taunt_01,Riddler,
 Speech_RIDDLER_R2_Saved_conv_01,Batman,
 Speech_RIDDLER_R2_Saved_conv_03,Batman,
@@ -2062,10 +2164,10 @@ Speech_RIDDLER_R6_Riddler_blocking_03,Riddler,
 Speech_RIDDLER_R6_Riddler_blocking_04,Riddler,
 Speech_RIDDLER_R6_Riddler_button_02,Riddler,
 Speech_RIDDLER_R6_Riddler_button_05,Riddler,
-Speech_RIDDLER_R6_Riddler_button_1,Riddler,ITA
-Speech_RIDDLER_R6_Riddler_button_2,Riddler,ITA
-Speech_RIDDLER_R6_Riddler_button_3,Riddler,ITA
-Speech_RIDDLER_R6_Riddler_button_5,Riddler,ITA
+Speech_RIDDLER_R6_Riddler_button_1,Riddler,
+Speech_RIDDLER_R6_Riddler_button_3,Riddler,
+Speech_RIDDLER_R6_Riddler_button_4,Riddler,
+Speech_RIDDLER_R6_Riddler_button_5,Riddler,
 Speech_RIDDLER_R6_Riddler_idles_chain_02,Riddler,
 Speech_RIDDLER_R6_Riddler_idles_chain_04,Riddler,
 Speech_RIDDLER_R6_Riddler_idles_chain_05,Riddler,
@@ -2087,11 +2189,11 @@ Speech_RIDDLER_R_Count_down_01,Riddler,
 Speech_RIDDLER_R_Count_down_02,Riddler,
 Speech_RIDDLER_R_Count_down_03,Riddler,
 Speech_RIDDLER_R_Count_down_04,Riddler,
-Speech_RIDDLER_R_Switch_3,Riddler,ITA
+Speech_RIDDLER_R_Switch_3,Riddler,
 Speech_RIDDLER_R_Switch_OFF,Riddler,
 Speech_RIDDLER_R_Switch_OFF_2,Riddler,
 Speech_RIDDLER_R_Tick_01,Riddler,
-Speech_RIDDLER_R_Tick_2,Riddler,ITA
+Speech_RIDDLER_R_Tick_1,Riddler,
 Speech_RIDDLER_Secrets_Found_first_01,Riddler,
 Speech_RIDDLES_CAMEO_DONOTUSE_01,Riddler,
 Speech_RIDDLES_CAMEO_DONOTUSE_02,Riddler,
@@ -2155,6 +2257,7 @@ Speech_RIDDLES_CAMEO_DONOTUSE_59,Riddler,
 Speech_RIDDLES_CAMEO_DONOTUSE_60,Riddler,
 Speech_RIDDLES_CAMEO_DONOTUSE_61,Riddler,
 Speech_RIDDLES_CAMEO_DONOTUSE_62,Riddler,
+Speech_SEQUENCE_CAT_GOTO_IVY_01,Catwoman,
 Speech_SEQUENCE_CAT_GOTO_IVY_02,Poison Ivy,
 Speech_SEQUENCE_CAT_GOTO_IVY_04,Catwoman,
 Speech_SEQUENCE_CAT_GOTO_IVY_05,Poison Ivy,
@@ -2162,41 +2265,40 @@ Speech_SEQUENCE_CAT_GOTO_IVY_06,Catwoman,
 Speech_SEQUENCE_CAT_GOTO_IVY_07,Catwoman,
 Speech_SEQUENCE_CAT_GOTO_IVY_10,Catwoman,
 Speech_SEQUENCE_CAT_GOTO_IVY_11,Catwoman,
-Speech_SEQUENCE_CAT_GOTO_IVY_5,Catwoman,ITA
+Speech_SEQUENCE_CAT_IVY_1_01,Catwoman,
 Speech_SEQUENCE_CAT_IVY_1_02,Poison Ivy,
 Speech_SEQUENCE_CAT_IVY_1_03,Catwoman,
 Speech_SEQUENCE_CAT_IVY_1_04,Poison Ivy,
-Speech_SEQUENCE_CAT_IVY_1_1,Catwoman,ITA
+Speech_SEQUENCE_CAT_IVY_2_02,Catwoman,
 Speech_SEQUENCE_CAT_IVY_2_03,Poison Ivy,
 Speech_SEQUENCE_CAT_IVY_2_04,Catwoman,
 Speech_SEQUENCE_CAT_IVY_2_05,Poison Ivy,
 Speech_SEQUENCE_CAT_IVY_2_08,Poison Ivy,
 Speech_SEQUENCE_CAT_IVY_2_09,Catwoman,
-Speech_SEQUENCE_CAT_IVY_2_1,Catwoman,ITA
 Speech_SEQUENCE_CAT_IVY_2_10,Poison Ivy,
-Speech_SEQUENCE_CAT_IVY_2_3,Catwoman,ITA
+Speech_SEQUENCE_CAT_IVY_2_6,Catwoman,
 Speech_SEQUENCE_CATmeetBAT_01,Catwoman,
 Speech_SEQUENCE_CATmeetBAT_01_3,Catwoman,
 Speech_SEQUENCE_CATmeetBAT_02,Batman,
 Speech_SEQUENCE_CATmeetBAT_03,Catwoman,
 Speech_SEQUENCE_CATmeetBAT_03_2,Catwoman,
-Speech_SEQUENCE_CATmeetBAT_10,Catwoman,ITA
-Speech_SEQUENCE_CATmeetBAT_2,Batman,ITA
-Speech_SEQUENCE_CATmeetBAT_3,Catwoman,ITA
-Speech_SEQUENCE_CATmeetBAT_8,Catwoman,ITA
-Speech_SEQUENCE_CATmeetBAT_9,Catwoman,ITA
+Speech_SEQUENCE_CATmeetBAT_2,Catwoman,
+Speech_SEQUENCE_CATmeetBAT_5,Catwoman,
+Speech_SEQUENCE_CATmeetBAT_7,Catwoman,
+Speech_SEQUENCE_CATmeetBAT_8,Catwoman,
+Speech_SEQUENCE_CATmeetBAT_9,Batman,
 Speech_SEQUENCE_CATsaveBAT_01,Catwoman,
 Speech_SEQUENCE_CATsaveBAT_03,Catwoman,
 Speech_SEQUENCE_CATsaveBAT_04,Batman,
 Speech_SEQUENCE_CATsaveBAT_05alt,Catwoman,
 Speech_SEQUENCE_CATsaveBAT_06,Catwoman,
-Speech_SEQUENCE_CATsaveBAT_4,Catwoman,ITA
-Speech_SEQUENCE_CATsaveBAT_5,Batman,ITA
-Speech_SEQUENCE_CH0_CATWOMAN_INTRO_1,Catwoman,ITA
-Speech_SEQUENCE_CH0_CATWOMAN_INTRO_2,Catwoman,ITA
+Speech_SEQUENCE_CATsaveBAT_1,Batman,
+Speech_SEQUENCE_CATsaveBAT_7,Catwoman,
+Speech_SEQUENCE_CH0_CATWOMAN_INTRO_1,Catwoman,
+Speech_SEQUENCE_CH0_CATWOMAN_INTRO_2,Catwoman,
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_01,Catwoman,
+Speech_SEQUENCE_CH2_HARLEY_OFFICE_01,Harley Quinn,
 Speech_SEQUENCE_CH2_HARLEY_OFFICE_02,Harley Quinn,
-Speech_SEQUENCE_CH2_HARLEY_OFFICE_2,Harley Quinn,ITA
 Speech_SEQUENCE_CH2_RESCUE_DOC_01,Batman,
 Speech_SEQUENCE_CH2_RESCUE_DOC_03,Batman,
 Speech_SEQUENCE_CH2_RESCUE_DOC_06,Batman,
@@ -2207,6 +2309,7 @@ Speech_SEQUENCE_CH2_RESCUE_DOC_13,Batman,
 Speech_SEQUENCE_CH2_RESCUE_DOC_15,Batman,
 Speech_SEQUENCE_CH2_RESCUE_DOC_16,Batman,
 Speech_SEQUENCE_CH2_RESCUE_DOC_18,Batman,
+Speech_SEQUENCE_CH3_BM_WAKES_INTRO_01,Batman,
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_02,Batman,
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_03,Joker,
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_04,Batman,
@@ -2215,7 +2318,6 @@ Speech_SEQUENCE_CH3_BM_WAKES_INTRO_06,Batman,
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_07,Joker,
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_08,Batman,
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_09,Joker,
-Speech_SEQUENCE_CH3_BM_WAKES_INTRO_4,Batman,ITA
 Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_02,Batman,
 Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_04,Batman,
 Speech_SEQUENCE_CH3_MUSEUM_A1_GUARD_SAVED_02,Batman,
@@ -2260,21 +2362,21 @@ Speech_SEQUENCE_CH4_UNDER_B1_TALIA_DRINK_07,Talia al Ghul,
 Speech_SEQUENCE_CH4_UNDER_B1_TALIA_DRINK_08,Batman,
 Speech_SEQUENCE_CH4_UNDER_B1_TALIA_DRINK_09,Talia al Ghul,
 Speech_SEQUENCE_CH7_UNDER_A3_INTRO_03,Hugo Strange,
+Speech_SEQUENCE_RIDDLER_CAPTURE_01,Riddler,
 Speech_SEQUENCE_RIDDLER_CAPTURE_02,Riddler,
 Speech_SEQUENCE_RIDDLER_CAPTURE_03,Batman,
 Speech_SEQUENCE_RIDDLER_CAPTURE_05,Riddler,
 Speech_SEQUENCE_RIDDLER_CAPTURE_07,Riddler,
 Speech_SEQUENCE_RIDDLER_CAPTURE_09,Batman,
-Speech_SEQUENCE_RIDDLER_CAPTURE_5,Riddler,ITA
 Speech_SEQUENCE_TWOFACE_END2_01,Two-Face,
 Speech_SEQUENCE_TWOFACE_END2_04,Catwoman,
 Speech_SEQUENCE_TWOFACE_END2_05,Two-Face,
+Speech_SEQUENCE_TWOFACE_END2_06,Catwoman,
 Speech_SEQUENCE_TWOFACE_END2_07,Catwoman,
 Speech_SEQUENCE_TWOFACE_END2_08,Two-Face,
 Speech_SEQUENCE_TWOFACE_END2_09,Catwoman,
 Speech_SEQUENCE_TWOFACE_END2_09a,Unknown,
 Speech_SEQUENCE_TWOFACE_END2_10,Catwoman,
-Speech_SEQUENCE_TWOFACE_END2_5,Catwoman,ITA
 Speech_SEQUENCE_TWOFACE_END_01,Two-Face,
 Speech_SEQUENCE_TWOFACE_END_02,Catwoman,
 Speech_SEQUENCE_TWOFACE_END_03,Catwoman,
@@ -2353,7 +2455,7 @@ Speech_SIDE_BANE_Pre_tyger_conv_05,Bane,
 Speech_SIDE_BANE_STOP_01,Bane,
 Speech_SIDE_BANE_STOP_02,Bane,
 Speech_SIDE_BANE_STOP_03,Bane,
-Speech_SIDE_BANE_STOP_2,Batman,ITA
+Speech_SIDE_BANE_STOP_1,Batman,
 Speech_SIDE_CAT_Batdown_02,Hugo Strange,
 Speech_SIDE_CAT_Batman_Joker_spotted_02,Hugo Strange,
 Speech_SIDE_CAT_Batman_Joker_spotted_04,Hugo Strange,
@@ -2586,7 +2688,7 @@ Speech_SIDE_HUSH_VIC2_BOTH_SCANNED_POST_06,Batman,
 Speech_SIDE_HUSH_VIC2_BOTH_SCANNED_POST_07,Oracle,
 Speech_SIDE_HUSH_VIC2_SCANFACE_01,Batman,
 Speech_SIDE_HUSH_VIC2_SCANPRINT_01,Batman,
-Speech_SIDE_HUSH_VIC2_SCANPRINT_2,Oracle,ITA
+Speech_SIDE_HUSH_VIC2_SCANPRINT_1,Oracle,
 Speech_SIDE_HUSH_VIC3_BOTHSCANNED_01,Batman,
 Speech_SIDE_HUSH_VIC3_SCANBLEACH_01,Batman,
 Speech_SIDE_HUSH_VIC3_SCANFACE_01,Batman,
@@ -2618,11 +2720,11 @@ Speech_SIDE_MADHATTER_INTRO1_04,Mad Hatter,
 Speech_SIDE_MADHATTER_INTRO1_05,Batman,
 Speech_SIDE_MADHATTER_INTRO1_06,Mad Hatter,
 Speech_SIDE_MADHATTER_INTRO2_01,Mad Hatter,
-Speech_SIDE_MADHATTER_INTRO2_2,Batman,ITA
+Speech_SIDE_MADHATTER_INTRO2_1,Batman,
 Speech_SIDE_MADHATTER_INTRO3_01,Mad Hatter,
-Speech_SIDE_MADHATTER_INTRO3_2,Batman,ITA
+Speech_SIDE_MADHATTER_INTRO3_1,Batman,
 Speech_SIDE_MADHATTER_INTRO4_01,Mad Hatter,
-Speech_SIDE_MADHATTER_INTRO4_2,Batman,ITA
+Speech_SIDE_MADHATTER_INTRO4_1,Batman,
 Speech_SIDE_MADHATTER_MY_SOLDIER_01,Mad Hatter,
 Speech_SIDE_MADHATTER_MY_SOLDIER_02,Mad Hatter,
 Speech_SIDE_MADHATTER_MY_SOLDIER_03,Mad Hatter,
@@ -2840,10 +2942,10 @@ Speech_SIDE_STORY_Zsasz_idles_String_137,Victor Zsasz,
 Speech_SIDE_STORY_Zsasz_idles_String_138,Victor Zsasz,
 Speech_SIDE_STORY_Zsasz_idles_String_139,Victor Zsasz,
 Speech_SIDE_STORY_Zsasz_intro_03,Victor Zsasz,
-Speech_SIDE_STORY_Zsasz_intro_2,Victor Zsasz,ITA
+Speech_SIDE_STORY_Zsasz_intro_2,Victor Zsasz,
 Speech_SIDE_STORY_ZSASZ_SEEBM_01,Victor Zsasz,
+Speech_SIDE_STORY_Zsasz_Z_Caught_01,Victor Zsasz,
 Speech_SIDE_STORY_Zsasz_Z_Caught_02,Victor Zsasz,
-Speech_SIDE_STORY_Zsasz_Z_Caught_2,Victor Zsasz,ITA
 Speech_STEEL_A1_CH2_BM_Doc_Trap_02,Batman,
 Speech_STEEL_A1_CH2_BM_Doc_Trap_04,Batman,
 Speech_STEEL_A1_CH2_BM_Go_J_01,Batman,
@@ -2852,11 +2954,11 @@ Speech_STEEL_A1_CH2_HQ_DoorWeld_01,Harley Quinn,
 Speech_STEEL_A1_CH2_HQ_DoorWeld_02,Harley Quinn,
 Speech_STEEL_A1_CH2_Rescue_early_02,Batman,
 Speech_STEEL_A1_CH2_Rescue_early_02_2,Batman,
-Speech_STEEL_B1_Ch2_BM_ALF_find_Control_1,Alfred,ITA
-Speech_STEEL_B1_Ch2_BM_ALF_find_Control_2,Alfred,ITA
-Speech_STEEL_B1_Ch2_BM_ALF_find_Control_3,Batman,ITA
-Speech_STEEL_B1_Ch2_BM_ALF_find_Control_4,Batman,ITA
-Speech_STEEL_B1_Ch2_BM_ALF_find_Control_5,Alfred,ITA
+Speech_STEEL_B1_Ch2_BM_ALF_find_Control_1,Batman,
+Speech_STEEL_B1_Ch2_BM_ALF_find_Control_2,Alfred,
+Speech_STEEL_B1_Ch2_BM_ALF_find_Control_3,Alfred,
+Speech_STEEL_B1_Ch2_BM_ALF_find_Control_4,Alfred,
+Speech_STEEL_B1_Ch2_BM_ALF_find_Control_5,Batman,
 Speech_STEEL_B1_CH2_FinalFight_HQ_tears_CH_FinalFight_HQ_tears_01,Harley Quinn,
 Speech_STEEL_B1_CH2_Finalfight_HQ_tears_idles_CH2_Final_fight_HQ_tears_idles_01,Harley Quinn,
 Speech_STEEL_B1_CH2_Finalfight_HQ_tears_idles_CH2_Final_fight_HQ_tears_idles_02,Harley Quinn,
@@ -2874,8 +2976,8 @@ Speech_STEEL_B1_CH2_HQ_Intro_01,Harley Quinn,
 Speech_STEEL_B1_CH2_HQ_Intro_03,Harley Quinn,
 Speech_STEEL_B1_CH2_HQ_Lieu_Fight_01,Harley Quinn,
 Speech_STEEL_B1_CH2_HQ_Lieu_Fight_02,Harley Quinn,
-Speech_STEEL_B1_CH2_HQ_Lieu_Fight_1,Harley Quinn,ITA
-Speech_STEEL_B1_CH2_HQ_Lieu_Fight_2,Harley Quinn,ITA
+Speech_STEEL_B1_CH2_HQ_Lieu_Fight_1,Harley Quinn,
+Speech_STEEL_B1_CH2_HQ_Lieu_Fight_3,Harley Quinn,
 Speech_STEEL_B1_CH2_HQ_Muffled_Conversation_01,Harley Quinn,
 Speech_STEEL_B1_CH2_HQ_Muffled_Conversation_02,Joker,
 Speech_STEEL_B1_CH2_HQ_Stop_Execution_01,Harley Quinn,
@@ -2919,16 +3021,16 @@ Speech_STEEL_C2_CH6_harleyungagged_1,Harley Quinn,
 Speech_STEEL_C2_CH6_harleyungagged_1_2,Harley Quinn,
 Speech_STEEL_C2_CH6_harleyungagged_1_3,Harley Quinn,
 Speech_STEEL_C2_CH6_HQ_end_gag_01,Harley Quinn,
-Speech_STEEL_C3_CH3_HQ_Power_Off_3,Harley Quinn,ITA
-Speech_STEEL_C3_CH3_HQ_Power_Off_4,Harley Quinn,ITA
-Speech_STEEL_C3_CH3_HQ_Power_Off_5,Harley Quinn,ITA
+Speech_STEEL_C3_CH3_HQ_Power_Off_1,Harley Quinn,
+Speech_STEEL_C3_CH3_HQ_Power_Off_3,Harley Quinn,
+Speech_STEEL_C3_CH3_HQ_Power_Off_5,Harley Quinn,
 Speech_STEEL_C3_CH3_post_seq_BM_ALF_01,Alfred,
 Speech_STEEL_C3_CH3_post_seq_BM_ALF_02,Batman,
 Speech_STEEL_C3_CH3_post_seq_BM_ALF_03,Alfred,
 Speech_STEEL_C3_CH3_post_seq_BM_ALF_04,Batman,
 Speech_STEEL_C3_CH3_post_seq_BM_ALF_05,Batman,
-Speech_STEEL_C4_CH2_BM_Water_1,Batman,ITA
-Speech_STEEL_C4_CH2_BM_Water_2,Batman,ITA
+Speech_STEEL_C4_CH2_BM_Water_1,Batman,
+Speech_STEEL_C4_CH2_BM_Water_2,Batman,
 Speech_STEEL_C4_CH6_BM_Platform_01,Batman,
 Speech_STEEL_C4_CH6_BM_Platform_02,Batman,
 Speech_STEEL_C4_OR_INT_COUNCIL_1_13,Oracle,
@@ -2946,10 +3048,10 @@ Speech_STEEL_C5_OR_INT_COUNCIL_2_STEEL_C4_OR_INT_COUNCIL_2_03,Oracle,
 Speech_STEEL_C5_OR_INT_COUNCIL_2_STEEL_C4_OR_INT_COUNCIL_2_04,Batman,
 Speech_STEEL_C5_OR_INT_COUNCIL_2_STEEL_C4_OR_INT_COUNCIL_2_05,Hugo Strange,
 Speech_STEEL_C5_OR_INT_COUNCIL_2_STEEL_C4_OR_INT_COUNCIL_2_06,Oracle,
-Speech_STREETS_A1_CH0_BM_ALF_1,Alfred,ITA
-Speech_STREETS_A1_CH0_BM_ALF_2,Alfred,ITA
-Speech_STREETS_A1_CH0_BM_ALF_3,Batman,ITA
-Speech_STREETS_A1_CH0_BM_ALF_4,Batman,ITA
+Speech_STREETS_A1_CH0_BM_ALF_1,Batman,
+Speech_STREETS_A1_CH0_BM_ALF_2,Alfred,
+Speech_STREETS_A1_CH0_BM_ALF_3,Alfred,
+Speech_STREETS_A1_CH0_BM_ALF_4,Batman,
 Speech_STREETS_A1_CH1_BM_CourtLocked_01,Batman,
 Speech_STREETS_A1_CH1_BM_Sneak_01,Batman,
 Speech_STREETS_A1_CH2_BM_ALF_Church_01,Batman,
@@ -2973,8 +3075,8 @@ Speech_STREETS_A1_SZ4_CH1_S_Hobo_Bm_conv1_02_2,Batman,
 Speech_STREETS_A1_SZ4_CH1_S_Hobo_Bm_conv1_04,Batman,
 Speech_STREETS_A1_SZ4_CH1_S_Hobo_Bm_conv1_06,Batman,
 Speech_STREETS_A1_SZ4_CH1_S_Hobo_Bm_conv1_08,Batman,
-Speech_STREETS_A2_CH2_BM_Defended_1,Batman,ITA
-Speech_STREETS_A2_CH2_BM_Defended_2,Batman,ITA
+Speech_STREETS_A2_CH2_BM_Defended_1,Batman,
+Speech_STREETS_A2_CH2_BM_Defended_2,Batman,
 Speech_STREETS_A2_CH3_Penguin_gloat_01,Penguin,
 Speech_STREETS_A2_CH3_Penguin_gloat_02,Penguin,
 Speech_STREETS_A2_CH3_Penguin_gloat_03,Penguin,
@@ -3010,14 +3112,14 @@ Speech_STREETS_A3_CollectGrapnelBoost_01,Alfred,
 Speech_STREETS_A3_CollectGrapnelBoost_02,Batman,
 Speech_STREETS_A3_CollectGrapnelBoost_03,Alfred,
 Speech_STREETS_A3_CollectGrapnelBoost_04,Batman,
-Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_1,Alfred,ITA
-Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_2,Alfred,ITA
-Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_3,Batman,ITA
-Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_4,Batman,ITA
+Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_1,Alfred,
+Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_2,Batman,
+Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_3,Batman,
+Speech_STREETS_A4_CH3_BM_ALF_restablish_comms_4,Alfred,
 Speech_STREETS_A4_CH4_BM_Trail_underground_02,Batman,
 Speech_STREETS_A4_CH4_BM_Trail_underground_03,Oracle,
 Speech_STREETS_A4_CH4_D4_post_thought_01,Batman,
-Speech_STREETS_A5_CH3_PenguinTaunt,Penguin,ITA
+Speech_STREETS_A5_CH3_PenguinTaunt,Penguin,
 Speech_STREETS_A5_CH4_BM_ALF_UPDATE_CH4_Radio_interfered_01,Batman,
 Speech_STREETS_A5_CH4_BM_ALF_UPDATE_CH4_Radio_interfered_02,Alfred,
 Speech_STREETS_A5_CH4_BM_ALF_UPDATE_CH4_Radio_interfered_03,Batman,
@@ -3046,22 +3148,22 @@ Speech_STREETS_A5_CH8_BM_OR_Catchup_05,Oracle,
 Speech_STREETS_A5_CH8_BM_OR_Catchup_06,Batman,
 Speech_STREETS_A5_CH8_BM_OR_Catchup_07,Joker,
 Speech_STREETS_A5_CH8_BM_OR_Catchup_08,Batman,
-Speech_TV_CH2_JK_belfry_1,Joker,ITA
-Speech_TV_CH2_JK_belfry_2,Joker,ITA
-Speech_TV_CH2_JK_belfry_3,Joker,ITA
-Speech_TV_CH2_JK_belfry_4,Joker,ITA
-Speech_TV_CH2_JK_belfry_5,Joker,ITA
+Speech_TV_CH2_JK_belfry_1,Joker,
+Speech_TV_CH2_JK_belfry_2,Joker,
+Speech_TV_CH2_JK_belfry_3,Joker,
+Speech_TV_CH2_JK_belfry_4,Joker,
+Speech_TV_CH2_JK_belfry_5,Joker,
 Speech_TV_CH7_Under_C4_fightover_UNDER_C4_CH7_X_Fightover_01,Hugo Strange,
 Speech_TV_CH7_Under_C4_fightover_UNDER_C4_CH7_X_Fightover_02,Hugo Strange,
-Speech_TV_CH7_UNDER_C4_STRANGE_1,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_2,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_3,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_4,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_5,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_6,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_7,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_8,Hugo Strange,ITA
-Speech_TV_CH7_UNDER_C4_STRANGE_9,Hugo Strange,ITA
+Speech_TV_CH7_UNDER_C4_STRANGE_1,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_10,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_2,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_4,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_5,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_6,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_7,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_8,Hugo Strange,
+Speech_TV_CH7_UNDER_C4_STRANGE_9,Hugo Strange,
 Speech_TV_CH7_UNDER_C4_STRANGE_SEQUENCE_CH7_UNDER_C4_STRANGE_10,Hugo Strange,
 Speech_UNDER_A1_CH4_BM_close_doc_in_pred_BM_response_01,Batman,
 Speech_UNDER_A1_CH4_BM_close_doc_in_pred_BM_response_02,Batman,
@@ -3100,8 +3202,8 @@ Speech_UNDER_A1_CH7_Doc_Execute_06,Batman,
 Speech_UNDER_A1_CH7_elev_STRANGE_01,Hugo Strange,
 Speech_UNDER_A1_CH7_elev_STRANGE_02,Hugo Strange,
 Speech_UNDER_A1_CH7_elev_STRANGE_03,Hugo Strange,
-Speech_UNDER_B1_CH4_TALIA_NONE_1,Talia al Ghul,ITA
-Speech_UNDER_B1_CH4_TALIA_NONE_2,Talia al Ghul,ITA
+Speech_UNDER_B1_CH4_TALIA_NONE_1,Talia al Ghul,
+Speech_UNDER_B1_CH4_TALIA_NONE_2,Talia al Ghul,
 Speech_UNDER_B1_CH4_TALIA_WALK_02,Talia al Ghul,
 Speech_UNDER_B1_CH4_TALIA_WALK_03,Talia al Ghul,
 Speech_UNDER_B1_CH4_TALIA_WALK_04,Batman,
@@ -3121,11 +3223,11 @@ Speech_UNDER_C1_CH4_BM_OR_stealguns_01,Batman,
 Speech_UNDER_C1_CH4_BM_OR_stealguns_02,Oracle,
 Speech_UNDER_C1_CH4_BM_OR_stealguns_03,Batman,
 Speech_UNDER_C1_Ch4_BM_Weapons_01,Batman,
+Speech_UNDER_C2_CH4_BM_DoorSealed_01,Batman,
 Speech_UNDER_C2_CH4_BM_DoorSealed_02,Batman,
 Speech_UNDER_C2_CH4_BM_DoorSealed_03,Batman,
 Speech_UNDER_C2_CH4_BM_DoorSealed_04,Batman,
 Speech_UNDER_C2_CH4_BM_DoorSealed_05,Batman,
-Speech_UNDER_C2_CH4_BM_DoorSealed_5,Batman,ITA
 Speech_UNDER_C2_CH4_BM_watches_video_01,Batman,
 Speech_UNDER_C2_CH4_BM_watches_video_02,Batman,
 Speech_UNDER_C2_CH4_MG_corrupt_01,Batman,
@@ -3192,10 +3294,10 @@ Speech_UNDER_S1_EMOTE_Hit_light_05,Ra's al Ghul,
 Speech_UNDER_S1_EMOTE_Hit_light_06,Ra's al Ghul,
 Speech_UNDER_S1_EMOTE_Hit_light_08,Ra's al Ghul,
 Speech_UNDER_S1_EMOTE_Hit_light_09,Ra's al Ghul,
+Speech_UNDER_S1_EMOTE_Hit_light_1,Ra's al Ghul,
 Speech_UNDER_S1_EMOTE_Hit_light_10,Ra's al Ghul,
-Speech_UNDER_S1_EMOTE_Hit_light_2,Ra's al Ghul,ITA
-Speech_UNDER_S1_EMOTE_Hit_light_3,Ra's al Ghul,ITA
-Speech_UNDER_S1_EMOTE_Hit_light_9,Ra's al Ghul,ITA
+Speech_UNDER_S1_EMOTE_Hit_light_2,Ra's al Ghul,
+Speech_UNDER_S1_EMOTE_Hit_light_3,Ra's al Ghul,
 Speech_UNDER_S1_EMOTE_SHORT_roar_01,Ra's al Ghul,
 Speech_UNDER_S1_EMOTE_SHORT_roar_02,Ra's al Ghul,
 Speech_UNDER_S1_EMOTE_SHORT_roar_03,Ra's al Ghul,

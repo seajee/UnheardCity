@@ -56,7 +56,7 @@ def type_search(w, text):
 def test_browse_search_filter(win):
     w, root, _ = win
     assert w.model.rowCount() == len(w.ws.catalog.sounds)
-    type_search(w, "radio scanner 2")
+    type_search(w, "synth radio 02")
     assert w.proxy.rowCount() == 1
     type_search(w, "")
     w.cmb_group.setCurrentText("Music")
@@ -69,10 +69,10 @@ def test_browse_search_filter(win):
 def test_replace_apply_revert_byte_identical(win, tmp_path):
     w, root, originals = win
     before = files(root)
-    type_search(w, "CHR_RadioScanner_2")
-    assert w.select_name("CHR_RadioScanner_2")
+    type_search(w, "Speech_Synth_Radio_02")
+    assert w.select_name("Speech_Synth_Radio_02")
     ed = w.editor
-    assert ed.sound.name == "CHR_RadioScanner_2" and ed.orig is not None
+    assert ed.sound.name == "Speech_Synth_Radio_02" and ed.orig is not None
     wav = str(tmp_path / "new.wav")
     x, sr = synth.tone(1.0, 44100, 990)
     audio.save_wav(wav, x, sr)
@@ -129,7 +129,7 @@ def test_subtitles_tab_edit_and_link(win):
     key = p.current.key
     assert w.ws.texts.state(key) == "modified" and p.model.modified[key] == "Scan two."
     p.go_to_sound.emit(p.current.sound)                             # "Go to the sound"
-    assert w.tabs.currentIndex() == 0 and w.editor.sound.name == "CHR_RadioScanner_2"
+    assert w.tabs.currentIndex() == 0 and w.editor.sound.name == "Speech_Synth_Radio_02"
     box = w.editor.subtitle
     assert [e.text() for e in box.edits] == ["Scan two.", "Second part."]
     box.edits[1].setText("Part two.")
@@ -151,7 +151,7 @@ def test_one_language_for_everything(win):
     w.tabs.setCurrentWidget(w.subs)
     assert w.subs.lang == "RUS" and "RUS" in w.subs.lbl_lang.text()
     w.tabs.setCurrentIndex(0)
-    w.select_name("CHR_RadioScanner_2")
+    w.select_name("Speech_Synth_Radio_02")
     assert [e.text() for e in w.editor.subtitle.edits] == ["Строка два"]
     w.tabs.setCurrentWidget(w.menu)
     assert w.menu.lang is None and w.menu.model.rowCount() == 0   # no RUS menu files in the synthetic game
@@ -251,7 +251,7 @@ def test_notes_tags_favorites(win):
 
 def test_mod_export_import(win, tmp_path):
     w, root, _ = win
-    w.select_name("CHR_RadioScanner_2")
+    w.select_name("Speech_Synth_Radio_02")
     x, sr = synth.tone(1.0, 24000, 1200)
     w.editor.set_source(x, sr, "tone")
     w.editor.apply()

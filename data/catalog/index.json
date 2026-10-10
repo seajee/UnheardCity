@@ -4,9 +4,10 @@
   "fingerprint": "2464-93ff67901d8eb43b",
   "sounds": 10816,
   "groups": {
-   "Speech": 10816
+   "Speech": 10815,
+   "Ambience": 1
   },
-  "with_character": 2911
+  "with_character": 3366
  },
  "ESN": {
   "wad": "BmGame/CookedPCConsole/Spanish(Spain)/0E07A43D_LOC_ESN.wad",
@@ -16,7 +17,7 @@
    "Speech": 10815,
    "Ambience": 1
   },
-  "with_character": 2911
+  "with_character": 3366
  },
  "FRA": {
   "wad": "BmGame/CookedPCConsole/French(France)/134795B3_LOC_FRA.wad",
@@ -26,7 +27,7 @@
    "Speech": 10815,
    "Ambience": 1
   },
-  "with_character": 2909
+  "with_character": 3366
  },
  "INT": {
   "wad": "BmGame/CookedPCConsole/English(US)/28CCF006_LOC_INT.wad",
@@ -36,7 +37,7 @@
    "Speech": 10815,
    "Ambience": 1
   },
-  "with_character": 2909
+  "with_character": 3366
  },
  "ITA": {
   "wad": "BmGame/CookedPCConsole/Italian/49D84887_LOC_ITA.wad",
@@ -97,19 +98,34 @@
   },
   "speech_lines": 9035,
   "linked": {
-   "DEU": 9537,
-   "ESM": 9360,
-   "ESN": 9375,
-   "FRA": 9430,
-   "INT": 9265,
-   "ITA": 9243,
-   "JPN": 8904,
-   "KOR": 9116,
-   "POL": 9238,
-   "POR": 9335,
-   "RUS": 9352
+   "DEU": 9632,
+   "ESM": 9470,
+   "ESN": 9462,
+   "FRA": 9534,
+   "INT": 9373,
+   "ITA": 9346,
+   "JPN": 9011,
+   "KOR": 9223,
+   "POL": 9346,
+   "POR": 9444,
+   "RUS": 9463
   },
   "copies": 168688,
+  "issues": []
+ },
+ "LINES": {
+  "languages": [
+   "DEU",
+   "ESN",
+   "FRA",
+   "INT",
+   "ITA"
+  ],
+  "recordings": 61510,
+  "lines": 12434,
+  "lines_in_every_language": 12434,
+  "lines_missing_a_language": {},
+  "without_line": [],
   "issues": []
  },
  "_info": "unmodified game files"

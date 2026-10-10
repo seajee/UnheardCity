@@ -276,7 +276,7 @@ Speech_CHAR_CATWOMAN_CW2_Round1_over_01,0,"You done, Red?",14,a,INT:8CB187A5:0
 Speech_CHAR_CATWOMAN_CW2_Round2_over_01,0,"Are we done yet, Ivy? I just want to talk. That's all.",54,a,INT:69E8E988:2
 Speech_CHAR_CATWOMAN_CW2_Round2_over_02,0,"If you're still breathing, it's not over.",41,a,INT:69E8E988:1
 Speech_CHAR_CATWOMAN_CW2_Round2_over_03,0,She's consistent. I'll give her that.,37,a,INT:69E8E988:0
-Speech_CHAR_CATWOMAN_CW2_intro_mono_01,0,Sounds like the detective will be busy with the Joker for a while. Good.,72,a,
+Speech_CHAR_CATWOMAN_CW2_intro_mono_01,0,Sounds like the detective will be busy with the Joker for a while. Good.,72,a,INT:74238BCD:5
 Speech_CHAR_CATWOMAN_CW2_intro_mono_02,0,Gives this kitten some time to play.,36,a,INT:74238BCD:1
 Speech_CHAR_CATWOMAN_CW2_intro_mono_03,0,"So, what next? Help tall, brooding, and handsome, or help myself to all the loot Professor Strange has locked up in that vault of his?",134,a,INT:74238BCD:0
 Speech_CHAR_CATWOMAN_CW2_intro_mono_04,0,"I know, difficult choice, right?",32,a,INT:74238BCD:4
@@ -300,7 +300,7 @@ Speech_CHAR_CATWOMAN_CW3_remind_save_Bat_02,0,"C'mon, Selina. You've got to save
 Speech_CHAR_CATWOMAN_CW3_remind_save_Bat_03,0,"You'll never forgive yourself, Selina. Save Batman then get out of here.",72,a,INT:9458B603:1
 Speech_CHAR_CATWOMAN_CW3_save_Bat_01,0,"Is a girl's work never done? Hold on, handsome, I'm coming to save you.",71,a,INT:C3EA5419:1
 Speech_CHAR_CATWOMAN_CW3_save_Bat_02,0,"Do I have to do everything around here? Don't die, Batman, I'm coming to save you.",82,a,INT:C3EA5419:0
-Speech_CHAR_CATWOMAN_CW3_vault_mono_01,0,"OK, there's the vault. Looks like a standard 3 card security protocol.",70,a,
+Speech_CHAR_CATWOMAN_CW3_vault_mono_01,0,"OK, there's the vault. Looks like a standard 3 card security protocol.",70,a,INT:0A84BFF4:1
 Speech_CHAR_CATWOMAN_CW3_vault_mono_02,0,"Really, you'd think these people would have learned by now.",59,a,INT:0A84BFF4:2
 Speech_CHAR_CATWOMAN_CW3_vault_mono_03,0,"Hopefully, the keys are down there, deep in the pockets of those TYGER guards.",78,a,INT:0A84BFF4:0
 Speech_CHAR_CATWOMAN_CW3_vault_mono_04,0,I'll need to be quick and stay out of sight. One wrong move and the failsafes will trigger and that vault will locked down: permanently.,136,a,INT:0A84BFF4:3
@@ -355,111 +355,111 @@ Speech_CHAR_DEADSHOT_Shooting_idles_05,0,I'll put a bullet through your head and
 Speech_CHAR_DEADSHOT_Shooting_idles_06,0,"It's just business, Batman. Nothing personal.",45,a,INT:D359CC65:3
 Speech_CHAR_DEADSHOT_Shooting_idles_07,0,"Hurry up and die, Batman. I've got a reporter to kill.",54,a,INT:D359CC65:4
 Speech_CHAR_DEADSHOT_Shooting_idles_08,0,You're just making this worse.,30,a,INT:D359CC65:0
-Speech_CHAR_FREEZE_BMsmashSculpt_01,0,No! You will suffer for that!,29,a,INT:9865F5C1:7
-Speech_CHAR_FREEZE_BMsmashSculpt_02,0,Nora! No.,9,a,INT:9865F5C1:2
-Speech_CHAR_FREEZE_BMsmashSculpt_03,0,"That was not wise, Batman.",26,a,INT:9865F5C1:3
-Speech_CHAR_FREEZE_BMsmashSculpt_04,0,You are just making this worse. I will not allow you to defile my wife's memory.,80,a,INT:9865F5C1:5
-Speech_CHAR_FREEZE_Destroy_Generic_01,0,These will not help you again.,30,a,INT:C3AA98E1:5
-Speech_CHAR_FREEZE_Destroy_Generic_01_2,0,I will not allow you to use these against me.,45,a,INT:C3AA98E1:3
-Speech_CHAR_FREEZE_Destroy_Generic_01_3,0,I can destroy these with ease.,30,a,INT:C3AA98E1:1
-Speech_CHAR_FREEZE_Destroy_Generic_01_4,0,Pathetic. I can destroy anything you would use against me.,58,a,INT:C3AA98E1:0
-Speech_CHAR_FREEZE_Destroy_Generic_01_5,0,These things are nothing.,25,a,INT:C3AA98E1:8
-Speech_CHAR_FREEZE_DisableDetectiveMode_01,0,Your toys will not help you.,28,a,INT:587C8B1F:4
-Speech_CHAR_FREEZE_DisableDetectiveMode_01_2,0,Your detective mode is useless against me.,42,a,INT:587C8B1F:2
-Speech_CHAR_FREEZE_DisableDetectiveMode_01_3,0,Technology will not help you. I can disable it within seconds.,62,a,INT:587C8B1F:3
-Speech_CHAR_FREEZE_DisableGlideKick_01,0,"Your aerial advantage has ended, Batman.",40,a,INT:21E3EA26:0
-Speech_CHAR_FREEZE_DisableGlideKick_01_2,0,The sky is no longer yours.,27,a,INT:21E3EA26:1
-Speech_CHAR_FREEZE_FailedSilentTakedown_01,0,There is no way you can get close to me now.,44,a,INT:BD0E37EE:2
-Speech_CHAR_FREEZE_FailedSilentTakedown_01_2,0,"You cannot sneak up on me, Batman.",34,a,INT:BD0E37EE:0
-Speech_CHAR_FREEZE_FailedWeaponJamming_01,0,I told you I would not allow you to use my weapons against me.,62,a,INT:3309CDE7:6
-Speech_CHAR_FREEZE_FailedWeaponJamming_01_2,0,"Try all you like, Batman. The weapon override will work no more.",64,a,INT:3309CDE7:0
-Speech_CHAR_FREEZE_FailedWeaponJamming_01_3,0,"You must think I am stupid, Batman. That will not work against me again.",72,a,INT:3309CDE7:2
-Speech_CHAR_FREEZE_FailedWeaponJamming_01_4,0,I allowed you to use the override system to stop Penguin. You are a fool to think I would not stop you using it against me.,123,a,INT:3309CDE7:3
-Speech_CHAR_FREEZE_FightIntro_01,0,"You are in my world now, Batman.",32,a,INT:2182ABB3:2
-Speech_CHAR_FREEZE_FightIntro_02,0,"If you will not help me, you will die here.",43,a,INT:2182ABB3:0
-Speech_CHAR_FREEZE_FindFootprintTrail_01,0,"I can see where you have been, Batman.",38,a,INT:384B35AD:7
-Speech_CHAR_FREEZE_FindFootprintTrail_01_2,0,The heat of your footprints betrays you.,40,a,INT:384B35AD:6
-Speech_CHAR_FREEZE_FindFootprintTrail_01_3,0,Your movements are all too easy to track.,41,a,INT:384B35AD:2
-Speech_CHAR_FREEZE_FindFootprintTrail_01_4,0,I can see your footprints. You cannot hide.,43,a,INT:384B35AD:4
-Speech_CHAR_FREEZE_FireFreezeBeam_01,0,I will turn your blood to ice!,30,a,INT:9DFE9E2F:5
-Speech_CHAR_FREEZE_FireFreezeBeam_01_2,0,Freeze!,7,a,INT:9DFE9E2F:1
-Speech_CHAR_FREEZE_FireFreezeBeam_01_3,0,Feel the cold!,14,a,INT:9DFE9E2F:0
-Speech_CHAR_FREEZE_FireGrenadeBlind_01,0,I will flush you out!,21,a,INT:9481715C:5
-Speech_CHAR_FREEZE_FireGrenadeBlind_01_2,0,You cannot hide from me!,24,a,INT:9481715C:0
-Speech_CHAR_FREEZE_FireGrenadeBlind_01_3,0,You are not safe. I will find you.,34,a,INT:9481715C:3
-Speech_CHAR_FREEZE_FireGrenadeBlind_01_4,0,"There is nowhere to hide, Batman!",33,a,INT:9481715C:4
-Speech_CHAR_FREEZE_FireGrenadeDirect_01,0,"Do not think you can defeat me from a distance, Batman.",55,a,INT:80C79F54:0
-Speech_CHAR_FREEZE_FireGrenadeDirect_01_2,0,Come closer! Fight me like a man.,33,a,INT:80C79F54:1
-Speech_CHAR_FREEZE_FireSeekers_01,0,Your body heat will betray you.,31,a,INT:D7F72011:1
-Speech_CHAR_FREEZE_FireSeekers_01_2,0,"You cannot hide in the cold, Batman. This world is mine.",56,a,INT:D7F72011:3
+Speech_CHAR_FREEZE_BMsmashSculpt_01,0,No! You will suffer for that!,29,a,INT:9865F5C1:7;INT:9865F5C1:6
+Speech_CHAR_FREEZE_BMsmashSculpt_02,0,Nora! No.,9,a,INT:9865F5C1:2;INT:9865F5C1:4
+Speech_CHAR_FREEZE_BMsmashSculpt_03,0,"That was not wise, Batman.",26,a,INT:9865F5C1:3;INT:9865F5C1:1
+Speech_CHAR_FREEZE_BMsmashSculpt_04,0,You are just making this worse. I will not allow you to defile my wife's memory.,80,a,INT:9865F5C1:5;INT:9865F5C1:0
+Speech_CHAR_FREEZE_Destroy_Generic_01,0,These will not help you again.,30,a,INT:C3AA98E1:5;INT:C3AA98E1:9
+Speech_CHAR_FREEZE_Destroy_Generic_01_2,0,I will not allow you to use these against me.,45,a,INT:C3AA98E1:3;INT:C3AA98E1:6
+Speech_CHAR_FREEZE_Destroy_Generic_01_3,0,I can destroy these with ease.,30,a,INT:C3AA98E1:1;INT:C3AA98E1:4
+Speech_CHAR_FREEZE_Destroy_Generic_01_4,0,Pathetic. I can destroy anything you would use against me.,58,a,INT:C3AA98E1:0;INT:C3AA98E1:7
+Speech_CHAR_FREEZE_Destroy_Generic_01_5,0,These things are nothing.,25,a,INT:C3AA98E1:8;INT:C3AA98E1:2
+Speech_CHAR_FREEZE_DisableDetectiveMode_01,0,Your toys will not help you.,28,a,INT:587C8B1F:4;INT:587C8B1F:1
+Speech_CHAR_FREEZE_DisableDetectiveMode_01_2,0,Your detective mode is useless against me.,42,a,INT:587C8B1F:2;INT:587C8B1F:0
+Speech_CHAR_FREEZE_DisableDetectiveMode_01_3,0,Technology will not help you. I can disable it within seconds.,62,a,INT:587C8B1F:3;INT:587C8B1F:5
+Speech_CHAR_FREEZE_DisableGlideKick_01,0,"Your aerial advantage has ended, Batman.",40,a,INT:21E3EA26:0;INT:21E3EA26:3
+Speech_CHAR_FREEZE_DisableGlideKick_01_2,0,The sky is no longer yours.,27,a,INT:21E3EA26:1;INT:21E3EA26:2
+Speech_CHAR_FREEZE_FailedSilentTakedown_01,0,There is no way you can get close to me now.,44,a,INT:BD0E37EE:2;INT:BD0E37EE:3
+Speech_CHAR_FREEZE_FailedSilentTakedown_01_2,0,"You cannot sneak up on me, Batman.",34,a,INT:BD0E37EE:0;INT:BD0E37EE:1
+Speech_CHAR_FREEZE_FailedWeaponJamming_01,0,I told you I would not allow you to use my weapons against me.,62,a,INT:3309CDE7:6;INT:3309CDE7:4
+Speech_CHAR_FREEZE_FailedWeaponJamming_01_2,0,"Try all you like, Batman. The weapon override will work no more.",64,a,INT:3309CDE7:0;INT:3309CDE7:1
+Speech_CHAR_FREEZE_FailedWeaponJamming_01_3,0,"You must think I am stupid, Batman. That will not work against me again.",72,a,INT:3309CDE7:2;INT:3309CDE7:7
+Speech_CHAR_FREEZE_FailedWeaponJamming_01_4,0,I allowed you to use the override system to stop Penguin. You are a fool to think I would not stop you using it against me.,123,a,INT:3309CDE7:3;INT:3309CDE7:5
+Speech_CHAR_FREEZE_FightIntro_01,0,"You are in my world now, Batman.",32,a,INT:2182ABB3:2;INT:2182ABB3:3
+Speech_CHAR_FREEZE_FightIntro_02,0,"If you will not help me, you will die here.",43,a,INT:2182ABB3:0;INT:2182ABB3:1
+Speech_CHAR_FREEZE_FindFootprintTrail_01,0,"I can see where you have been, Batman.",38,a,INT:384B35AD:7;INT:384B35AD:5
+Speech_CHAR_FREEZE_FindFootprintTrail_01_2,0,The heat of your footprints betrays you.,40,a,INT:384B35AD:6;INT:384B35AD:3
+Speech_CHAR_FREEZE_FindFootprintTrail_01_3,0,Your movements are all too easy to track.,41,a,INT:384B35AD:2;INT:384B35AD:1
+Speech_CHAR_FREEZE_FindFootprintTrail_01_4,0,I can see your footprints. You cannot hide.,43,a,INT:384B35AD:4;INT:384B35AD:0
+Speech_CHAR_FREEZE_FireFreezeBeam_01,0,I will turn your blood to ice!,30,a,INT:9DFE9E2F:5;INT:9DFE9E2F:2
+Speech_CHAR_FREEZE_FireFreezeBeam_01_2,0,Freeze!,7,a,INT:9DFE9E2F:1;INT:9DFE9E2F:3
+Speech_CHAR_FREEZE_FireFreezeBeam_01_3,0,Feel the cold!,14,a,INT:9DFE9E2F:0;INT:9DFE9E2F:4
+Speech_CHAR_FREEZE_FireGrenadeBlind_01,0,I will flush you out!,21,a,INT:9481715C:5;INT:9481715C:6
+Speech_CHAR_FREEZE_FireGrenadeBlind_01_2,0,You cannot hide from me!,24,a,INT:9481715C:0;INT:9481715C:2
+Speech_CHAR_FREEZE_FireGrenadeBlind_01_3,0,You are not safe. I will find you.,34,a,INT:9481715C:3;INT:9481715C:1
+Speech_CHAR_FREEZE_FireGrenadeBlind_01_4,0,"There is nowhere to hide, Batman!",33,a,INT:9481715C:4;INT:9481715C:7
+Speech_CHAR_FREEZE_FireGrenadeDirect_01,0,"Do not think you can defeat me from a distance, Batman.",55,a,INT:80C79F54:0;INT:80C79F54:3
+Speech_CHAR_FREEZE_FireGrenadeDirect_01_2,0,Come closer! Fight me like a man.,33,a,INT:80C79F54:1;INT:80C79F54:2
+Speech_CHAR_FREEZE_FireSeekers_01,0,Your body heat will betray you.,31,a,INT:D7F72011:1;INT:D7F72011:0
+Speech_CHAR_FREEZE_FireSeekers_01_2,0,"You cannot hide in the cold, Batman. This world is mine.",56,a,INT:D7F72011:3;INT:D7F72011:2
 Speech_CHAR_FREEZE_FreezeHeadOn_CHAR_BATMAN_Freeze_01,0,Attacking Freeze head on is suicide.,36,a,INT:9594F4C3
 Speech_CHAR_FREEZE_FreezeRepeatTactic_CHAR_BATMAN_Freeze_02,0,Freeze is too smart to fall for the same attack twice.,54,a,INT:3CA0D6D7:1
 Speech_CHAR_FREEZE_FreezeRepeatTactic_CHAR_BATMAN_Freeze_03,0,I need to keep changing my tactics. Surprise attacks are the only way to take Freeze down.,90,a,INT:3CA0D6D7:0
 Speech_CHAR_FREEZE_FreezeSightedWarning_CHAR_BATMAN_Freeze_06,0,I can't allow Freeze to see me. He's too dangerous.,51,a,INT:7681177A
-Speech_CHAR_FREEZE_FreezeSmashedSculpture_00,0,No! Nora! I will end you for making me do that.,47,a,INT:F59ACD2A:0
-Speech_CHAR_FREEZE_HearBM_01,0,"I hear you, Batman!",19,a,INT:6D102CB4:4
-Speech_CHAR_FREEZE_HearBM_01_2,0,I believed you to be quiet. I was wrong.,40,a,INT:6D102CB4:6
-Speech_CHAR_FREEZE_HearBM_01_3,0,You should make less noise.,27,a,INT:6D102CB4:5
-Speech_CHAR_FREEZE_HearBM_01_4,0,"You are too noisy, Batman. You will regret that mistake.",56,a,INT:6D102CB4:7
-Speech_CHAR_FREEZE_HearLineLauncher_01,0,I recognize that sound. I know what you are trying to do.,57,a,INT:B518EF51:4
-Speech_CHAR_FREEZE_HearLineLauncher_02,0,That sound again.,17,a,INT:B518EF51:5
-Speech_CHAR_FREEZE_HearLineLauncher_03,0,I can hear what you're doing.,29,a,INT:B518EF51:1
-Speech_CHAR_FREEZE_NeutraliseWindow_01,0,No more climbing through windows for you.,41,a,INT:2A3903A9:1
-Speech_CHAR_FREEZE_NeutraliseWindow_01_2,0,This window is now closed.,26,a,INT:2A3903A9:0
-Speech_CHAR_FREEZE_Neutralize_Generic_01,0,"Do not underestimate me, Batman. You will not do that again.",60,a,INT:7CEC7884:15
-Speech_CHAR_FREEZE_Neutralize_Generic_01_2,0,I will not allow you to do that again!,38,a,INT:7CEC7884:4
-Speech_CHAR_FREEZE_Neutralize_Generic_01_3,0,"I understand your strategies, Batman. I will defeat them all.",61,a,INT:7CEC7884:3
-Speech_CHAR_FREEZE_Neutralize_Generic_01_4,0,"This is my world, Batman. You can do nothing to me that I cannot better.",72,a,INT:7CEC7884:13
-Speech_CHAR_FREEZE_Neutralize_Generic_01_5,0,"This is not going to work a second time, Batman.",48,a,INT:7CEC7884:10
-Speech_CHAR_FREEZE_Neutralize_Generic_01_6,0,I will not succumb to that strategy a second time.,50,a,INT:7CEC7884:1
-Speech_CHAR_FREEZE_Neutralize_Generic_01_7,0,That strategy ends here.,24,a,INT:7CEC7884:2
-Speech_CHAR_FREEZE_Neutralize_Generic_01_8,0,That was the last time you use that against me.,47,a,INT:7CEC7884:11
-Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01,0,That will not happen again.,27,a,INT:A07FB11E:5
-Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_2,0,"I learn from my mistakes, Batman. Do you?",41,a,INT:A07FB11E:3
-Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_3,0,I can evolve my strategies. Can you?,36,a,INT:A07FB11E:1
-Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_01,0,I wondered what was making that sound. Now I know.,50,a,INT:B0BC64B5:3
-Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_02,0,You should invest in gadgets that do not give away your position.,65,a,INT:B0BC64B5:4
-Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_03,0,"If you continue to rely upon your gadgets, I will destroy you sooner than I thought.",84,a,INT:B0BC64B5:2
-Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_04,0,I was foolish to not recognize that sound before. I will not make the same mistake again.,89,a,INT:B0BC64B5:0
-Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01,0,Magnets? They will not help you.,32,a,INT:0FA638D2:0
-Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01_2,0,So you wish to use magnets against me? I do not think so.,57,a,INT:0FA638D2:1
-Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01,0,That is the last time that will work on me.,43,a,INT:3B85BAF4:2
-Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01_2,0,That strategy will never work again.,36,a,INT:3B85BAF4:0
-Speech_CHAR_FREEZE_NoticedWalkingInCircles_01,0,I do not have time for children's games.,40,a,INT:BCD67842:0
-Speech_CHAR_FREEZE_ReachedEndOfTrail_01,0,Where are you?,14,a,INT:89B01293:2
-Speech_CHAR_FREEZE_ReachedEndOfTrail_01_2,0,Where have you gone?,20,a,INT:89B01293:1
-Speech_CHAR_FREEZE_RecogniseSound_01,0,What is that noise?,19,a,INT:21CFA6AB:1
-Speech_CHAR_FREEZE_RecogniseSound_02,0,What is that sound?,19,a,INT:21CFA6AB:0
-Speech_CHAR_FREEZE_SeekerDestroyed_01,0,Thank you for showing me your location.,39,a,INT:46DF4E93:0
-Speech_CHAR_FREEZE_SeekerDestroyed_01_2,0,"Now, I have your position.",26,a,INT:46DF4E93:5
-Speech_CHAR_FREEZE_SeekerDestroyed_01_3,0,Your actions betray your position.,34,a,INT:46DF4E93:3
-Speech_CHAR_FREEZE_SeekerDestroyed_01_4,0,Every action you take reveals your location.,44,a,INT:46DF4E93:6
-Speech_CHAR_FREEZE_SeekerFindsBatman_01,0,You are mine.,13,a,INT:D7CBBAC9:0
-Speech_CHAR_FREEZE_SeekerFindsBatman_01_2,0,I have you now.,15,a,INT:D7CBBAC9:6
-Speech_CHAR_FREEZE_SeekerFindsBatman_01_3,0,"I warned you, Batman. you cannot hide from me.",46,a,INT:D7CBBAC9:3
-Speech_CHAR_FREEZE_SeekerFindsBatman_01_4,0,"Did you feel that, Batman. It was nothing. Next time I will destroy you.",72,a,INT:D7CBBAC9:1
-Speech_CHAR_FREEZE_SpotBM_01,0,"I see you, Batman.",18,a,INT:B91C22C4:8
-Speech_CHAR_FREEZE_SpotBM_01_2,0,There you are!,14,a,INT:B91C22C4:2
-Speech_CHAR_FREEZE_SpotBM_02,0,I can see you. Prepare to die.,30,a,INT:B91C22C4:0
-Speech_CHAR_FREEZE_SpotBM_03,0,"I see you, Batman.",18,a,INT:B91C22C4:10
-Speech_CHAR_FREEZE_SpotBM_04,0,"I have you now, Batman.",23,a,INT:B91C22C4:9
-Speech_CHAR_FREEZE_SpotBM_05,0,I see you.,10,a,INT:B91C22C4:7
-Speech_CHAR_FREEZE_TakeDownReaction_01,0,NO!,3,a,INT:4E976537:11
-Speech_CHAR_FREEZE_TakeDownReaction_01_2,0,What? How?,10,a,INT:4E976537:7
-Speech_CHAR_FREEZE_TakeDownReaction_01_3,0,No!,3,a,INT:4E976537:6
-Speech_CHAR_FREEZE_TakeDownReaction_01_4,0,Get off me!,11,a,INT:4E976537:15
-Speech_CHAR_FREEZE_TakeDownReaction_01_6,0,No!,3,a,INT:4E976537:1
-Speech_CHAR_FREEZE_TakeDownReaction_01_7,0,Where did you...?,17,a,INT:4E976537:13
-Speech_CHAR_FREEZE_TakeDownReaction_01_8,0,NO!,3,a,INT:4E976537:0
-Speech_CHAR_FREEZE_TauntWithVisual_01,0,I know where you are!,21,a,INT:63BBAD19:2
-Speech_CHAR_FREEZE_TauntWithVisual_01_2,0,"You will not escape from me, Batman.",36,a,INT:63BBAD19:3
-Speech_CHAR_FREEZE_TauntWithVisual_01_3,0,I will end you and find Nora myself.,36,a,INT:63BBAD19:0
-Speech_CHAR_FREEZE_TauntWithVisual_01_4,0,You should have agreed to find my wife. Now this place will be your tomb.,73,a,INT:63BBAD19:6
-Speech_CHAR_FREEZE_TauntWithoutVisual_01,0,"Hide if you wish, Batman. I will find you and end you.",54,a,INT:76CAE1A7:6
-Speech_CHAR_FREEZE_TauntWithoutVisual_01_2,0,"You cannot hide forever, Batman.",32,a,INT:76CAE1A7:5
-Speech_CHAR_FREEZE_TauntWithoutVisual_01_3,0,The clown will pay for taking my wife.,38,a,INT:76CAE1A7:2
-Speech_CHAR_FREEZE_TauntWithoutVisual_01_4,0,This room will be your tomb.,28,a,INT:76CAE1A7:3
-Speech_CHAR_FREEZE_WeaponJammingReaction_01,0,I see you are attempting to use my weapons against me. Do you really think I will allow that?,93,a,INT:4CAA1FCB:0
+Speech_CHAR_FREEZE_FreezeSmashedSculpture_00,0,No! Nora! I will end you for making me do that.,47,a,INT:F59ACD2A:0;INT:F59ACD2A:1
+Speech_CHAR_FREEZE_HearBM_01,0,"I hear you, Batman!",19,a,INT:6D102CB4:4;INT:6D102CB4:0
+Speech_CHAR_FREEZE_HearBM_01_2,0,I believed you to be quiet. I was wrong.,40,a,INT:6D102CB4:6;INT:6D102CB4:2
+Speech_CHAR_FREEZE_HearBM_01_3,0,You should make less noise.,27,a,INT:6D102CB4:5;INT:6D102CB4:3
+Speech_CHAR_FREEZE_HearBM_01_4,0,"You are too noisy, Batman. You will regret that mistake.",56,a,INT:6D102CB4:7;INT:6D102CB4:1
+Speech_CHAR_FREEZE_HearLineLauncher_01,0,I recognize that sound. I know what you are trying to do.,57,a,INT:B518EF51:4;INT:B518EF51:3
+Speech_CHAR_FREEZE_HearLineLauncher_02,0,That sound again.,17,a,INT:B518EF51:5;INT:B518EF51:2
+Speech_CHAR_FREEZE_HearLineLauncher_03,0,I can hear what you're doing.,29,a,INT:B518EF51:1;INT:B518EF51:0
+Speech_CHAR_FREEZE_NeutraliseWindow_01,0,No more climbing through windows for you.,41,a,INT:2A3903A9:1;INT:2A3903A9:3
+Speech_CHAR_FREEZE_NeutraliseWindow_01_2,0,This window is now closed.,26,a,INT:2A3903A9:0;INT:2A3903A9:2
+Speech_CHAR_FREEZE_Neutralize_Generic_01,0,"Do not underestimate me, Batman. You will not do that again.",60,a,INT:7CEC7884:15;INT:7CEC7884:8
+Speech_CHAR_FREEZE_Neutralize_Generic_01_2,0,I will not allow you to do that again!,38,a,INT:7CEC7884:4;INT:7CEC7884:9
+Speech_CHAR_FREEZE_Neutralize_Generic_01_3,0,"I understand your strategies, Batman. I will defeat them all.",61,a,INT:7CEC7884:3;INT:7CEC7884:14
+Speech_CHAR_FREEZE_Neutralize_Generic_01_4,0,"This is my world, Batman. You can do nothing to me that I cannot better.",72,a,INT:7CEC7884:13;INT:7CEC7884:5
+Speech_CHAR_FREEZE_Neutralize_Generic_01_5,0,"This is not going to work a second time, Batman.",48,a,INT:7CEC7884:10;INT:7CEC7884:0
+Speech_CHAR_FREEZE_Neutralize_Generic_01_6,0,I will not succumb to that strategy a second time.,50,a,INT:7CEC7884:1;INT:7CEC7884:7
+Speech_CHAR_FREEZE_Neutralize_Generic_01_7,0,That strategy ends here.,24,a,INT:7CEC7884:2;INT:7CEC7884:12
+Speech_CHAR_FREEZE_Neutralize_Generic_01_8,0,That was the last time you use that against me.,47,a,INT:7CEC7884:11;INT:7CEC7884:6
+Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01,0,That will not happen again.,27,a,INT:A07FB11E:5;INT:A07FB11E:4
+Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_2,0,"I learn from my mistakes, Batman. Do you?",41,a,INT:A07FB11E:3;INT:A07FB11E:2
+Speech_CHAR_FREEZE_NeverAgainTauntGeneric_01_3,0,I can evolve my strategies. Can you?,36,a,INT:A07FB11E:1;INT:A07FB11E:0
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_01,0,I wondered what was making that sound. Now I know.,50,a,INT:B0BC64B5:3;INT:B0BC64B5:7
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_02,0,You should invest in gadgets that do not give away your position.,65,a,INT:B0BC64B5:4;INT:B0BC64B5:1
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_03,0,"If you continue to rely upon your gadgets, I will destroy you sooner than I thought.",84,a,INT:B0BC64B5:2;INT:B0BC64B5:6
+Speech_CHAR_FREEZE_NeverAgainTauntLineLauncher_04,0,I was foolish to not recognize that sound before. I will not make the same mistake again.,89,a,INT:B0BC64B5:0;INT:B0BC64B5:5
+Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01,0,Magnets? They will not help you.,32,a,INT:0FA638D2:0;INT:0FA638D2:3
+Speech_CHAR_FREEZE_NeverAgainTauntMagblast_01_2,0,So you wish to use magnets against me? I do not think so.,57,a,INT:0FA638D2:1;INT:0FA638D2:2
+Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01,0,That is the last time that will work on me.,43,a,INT:3B85BAF4:2;INT:3B85BAF4:3
+Speech_CHAR_FREEZE_NeverAgainTauntSilentTD_01_2,0,That strategy will never work again.,36,a,INT:3B85BAF4:0;INT:3B85BAF4:1
+Speech_CHAR_FREEZE_NoticedWalkingInCircles_01,0,I do not have time for children's games.,40,a,INT:BCD67842:0;INT:BCD67842:1
+Speech_CHAR_FREEZE_ReachedEndOfTrail_01,0,Where are you?,14,a,INT:89B01293:2;INT:89B01293:0
+Speech_CHAR_FREEZE_ReachedEndOfTrail_01_2,0,Where have you gone?,20,a,INT:89B01293:1;INT:89B01293:3
+Speech_CHAR_FREEZE_RecogniseSound_01,0,What is that noise?,19,a,INT:21CFA6AB:1;INT:21CFA6AB:2
+Speech_CHAR_FREEZE_RecogniseSound_02,0,What is that sound?,19,a,INT:21CFA6AB:0;INT:21CFA6AB:3
+Speech_CHAR_FREEZE_SeekerDestroyed_01,0,Thank you for showing me your location.,39,a,INT:46DF4E93:0;INT:46DF4E93:2
+Speech_CHAR_FREEZE_SeekerDestroyed_01_2,0,"Now, I have your position.",26,a,INT:46DF4E93:5;INT:46DF4E93:7
+Speech_CHAR_FREEZE_SeekerDestroyed_01_3,0,Your actions betray your position.,34,a,INT:46DF4E93:3;INT:46DF4E93:4
+Speech_CHAR_FREEZE_SeekerDestroyed_01_4,0,Every action you take reveals your location.,44,a,INT:46DF4E93:6;INT:46DF4E93:1
+Speech_CHAR_FREEZE_SeekerFindsBatman_01,0,You are mine.,13,a,INT:D7CBBAC9:0;INT:D7CBBAC9:4
+Speech_CHAR_FREEZE_SeekerFindsBatman_01_2,0,I have you now.,15,a,INT:D7CBBAC9:6;INT:D7CBBAC9:7
+Speech_CHAR_FREEZE_SeekerFindsBatman_01_3,0,"I warned you, Batman. you cannot hide from me.",46,a,INT:D7CBBAC9:3;INT:D7CBBAC9:5
+Speech_CHAR_FREEZE_SeekerFindsBatman_01_4,0,"Did you feel that, Batman. It was nothing. Next time I will destroy you.",72,a,INT:D7CBBAC9:1;INT:D7CBBAC9:2
+Speech_CHAR_FREEZE_SpotBM_01,0,"I see you, Batman.",18,a,INT:B91C22C4:8;INT:B91C22C4:11
+Speech_CHAR_FREEZE_SpotBM_01_2,0,There you are!,14,a,INT:B91C22C4:2;INT:B91C22C4:4
+Speech_CHAR_FREEZE_SpotBM_02,0,I can see you. Prepare to die.,30,a,INT:B91C22C4:0;INT:B91C22C4:1
+Speech_CHAR_FREEZE_SpotBM_03,0,"I see you, Batman.",18,a,INT:B91C22C4:10;INT:B91C22C4:3
+Speech_CHAR_FREEZE_SpotBM_04,0,"I have you now, Batman.",23,a,INT:B91C22C4:9;INT:B91C22C4:5
+Speech_CHAR_FREEZE_SpotBM_05,0,I see you.,10,a,INT:B91C22C4:7;INT:B91C22C4:6
+Speech_CHAR_FREEZE_TakeDownReaction_01,0,NO!,3,a,INT:4E976537:11;INT:4E976537:3
+Speech_CHAR_FREEZE_TakeDownReaction_01_2,0,What? How?,10,a,INT:4E976537:7;INT:4E976537:2
+Speech_CHAR_FREEZE_TakeDownReaction_01_3,0,No!,3,a,INT:4E976537:6;INT:4E976537:14
+Speech_CHAR_FREEZE_TakeDownReaction_01_4,0,Get off me!,11,a,INT:4E976537:15;INT:4E976537:8
+Speech_CHAR_FREEZE_TakeDownReaction_01_6,0,No!,3,a,INT:4E976537:1;INT:4E976537:10
+Speech_CHAR_FREEZE_TakeDownReaction_01_7,0,Where did you...?,17,a,INT:4E976537:13;INT:4E976537:12
+Speech_CHAR_FREEZE_TakeDownReaction_01_8,0,NO!,3,a,INT:4E976537:0;INT:4E976537:5
+Speech_CHAR_FREEZE_TauntWithVisual_01,0,I know where you are!,21,a,INT:63BBAD19:2;INT:63BBAD19:5
+Speech_CHAR_FREEZE_TauntWithVisual_01_2,0,"You will not escape from me, Batman.",36,a,INT:63BBAD19:3;INT:63BBAD19:1
+Speech_CHAR_FREEZE_TauntWithVisual_01_3,0,I will end you and find Nora myself.,36,a,INT:63BBAD19:0;INT:63BBAD19:4
+Speech_CHAR_FREEZE_TauntWithVisual_01_4,0,You should have agreed to find my wife. Now this place will be your tomb.,73,a,INT:63BBAD19:6;INT:63BBAD19:7
+Speech_CHAR_FREEZE_TauntWithoutVisual_01,0,"Hide if you wish, Batman. I will find you and end you.",54,a,INT:76CAE1A7:6;INT:76CAE1A7:7
+Speech_CHAR_FREEZE_TauntWithoutVisual_01_2,0,"You cannot hide forever, Batman.",32,a,INT:76CAE1A7:5;INT:76CAE1A7:0
+Speech_CHAR_FREEZE_TauntWithoutVisual_01_3,0,The clown will pay for taking my wife.,38,a,INT:76CAE1A7:2;INT:76CAE1A7:4
+Speech_CHAR_FREEZE_TauntWithoutVisual_01_4,0,This room will be your tomb.,28,a,INT:76CAE1A7:3;INT:76CAE1A7:1
+Speech_CHAR_FREEZE_WeaponJammingReaction_01,0,I see you are attempting to use my weapons against me. Do you really think I will allow that?,93,a,INT:4CAA1FCB:0;INT:4CAA1FCB:1
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_CH1_GEN_CH1_2_CH1_GEN_CH1_2,0,I remember this place back before they built a wall round it. Sucked then too.,78,a,INT:5441E8C2
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_CH1_GEN_CH1_3_CH1_GEN_CH1_3,0,"Who the hell is that Strange guy, anyway?",41,a,INT:5441E8C3
 Speech_CHAR_GENTHUG01_ALL_Bucket_CHAR_GENTHUG01_CH1_GEN_CH1_4_CH1_GEN_CH1_4,0,Arkham City? Same old crap.,27,a,INT:5441E8C4
@@ -518,7 +518,7 @@ Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_4_CH2_J_01_4,0,"Joker
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH2_J_01_CH2_J_01,0,Joker's making his move. 'Bout time.,36,a,INT:BBF3CFA1
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH3_J_01_2_CH3_J_01_2,0,We're dead. Joker's only hope is some psycho killer snowman locked away in icebox. We're so dead.,97,a,INT:1AD2A3D9
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH3_J_01_3_CH3_J_01_3,0,"Oh man, Mr. Freeze screwed over the boss. Not good.",51,a,INT:1AD2A3D8
-Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH3_J_01_4_CH3_J_01_4,0,Harley's plan is that we shake down every goon in this place till we find Freeze. Sounds good to me.,100,a,
+Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH3_J_01_4_CH3_J_01_4,0,Harley's plan is that we shake down every goon in this place till we find Freeze. Sounds good to me.,100,a,INT:1AD2A3DF
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH3_J_01_CH3_J_01,0,We need to find Freeze. Harley says it's the Joker's only chance.,65,a,INT:3D3E6E52
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH4_J_01_2_CH4_J_01_2,0,"Penguin's blowing up parts of the city, trying to trap us all.",62,a,INT:A8B40F70
 Speech_CHAR_GENTHUG01_JOKER_Bucket_CHAR_GENTHUG01_CH4_J_01_3_CH4_J_01_3,0,Joker will have a plan. He always has a plan.,45,a,INT:A8B40F71
@@ -623,7 +623,7 @@ Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_21_TEMP_21,0,They're using 
 Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_22_TEMP_22,0,The Steel Mill's burning. Where are they gonna hit next?,56,a,INT:0F26481E
 Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_23_TEMP_23,0,"What the hell's going on here? I thought the choppers were watching us, not trying to kill us.",94,a,INT:0F26481F
 Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_24_TEMP_24,0,The clown's dead. Never thought I'd see this day.,49,a,INT:0F264818
-Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_25_TEMP_25,0,That bitch Catwoman got all the loot. How come no one told me about it?,71,a,INT:7AA98D77:1
+Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_25_TEMP_25,0,That bitch Catwoman got all the loot. How come no one told me about it?,71,a,INT:0F264819
 Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_26_TEMP_26,0,Joker's not dead. No way.,25,a,INT:0F26481A
 Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_27_TEMP_27,0,Joker's just playin' Batman. He's not dead. He can't be. Not Joker.,67,a,INT:0F26481B
 Speech_CHAR_GENTHUG02_ALL_Bucket_CHAR_GENTHUG02_TEMP_28_TEMP_28,0,Two Joker's? How do we know there ain't a third?,48,a,INT:0F264814
@@ -1453,7 +1453,7 @@ Speech_CHAR_JOKER_APPROACH_STEEL_PA_05,2,"he nearly always manages to not tear a
 Speech_CHAR_JOKER_AnswerMachine_One_A_01,0,You have one missed call. Call received three hours go.,55,a,INT:C57972AB
 Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,0,"Welcome, inmates. You are now taking your first, tentative steps towards a better world.",88,a,BANK:3EF85836
 Speech_CHAR_JOKER_Approach_steel_intro_APPROACH_STEEL_PA_01,1,"A world of fun, mischief and best of all, a world where the only person you need to answer to is yours truly.",109,a,BANK:3EF85836
-Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"What are you doing, Bats? I thought we were friends, working together and all that.",83,a,BANK:0DA87E61
+Speech_CHAR_JOKER_CH5_working_with_freeze_01,0,"What are you doing, Bats? I thought we were friends, working together and all that.",83,a,BANK:0DA87E61;INT:20CDB23A:0
 Speech_CHAR_JOKER_CH5_working_with_freeze_02,0,"From where I'm lying, desperately clutching at what's left of my life, it seems like you've betrayed me and started working with the walking ice-box.",149,a,INT:20CDB23A:2
 Speech_CHAR_JOKER_CH5_working_with_freeze_03,0,Well two can play at that game. Try and get back to that double-crossing snowman in the G.C.P.D. without my guys blowing your pointy head off. I double dare you.,161,a,INT:20CDB23A:1
 Speech_CHAR_JOKER_CH6_SteelMill_noentry_01,0,"Hey, Bats, it's me. While you were saving Ms. Vale, I took the liberty of beefing up security at my Steel Mill.",111,a,INT:6FC47FDE:0
@@ -1468,13 +1468,13 @@ Speech_CHAR_JOKER_Come_to_theatre_05,0,"This is the big opening night, Batman. W
 Speech_CHAR_JOKER_Come_to_theatre_06,0,"Where are you, Batman? I've got your premiere ticket right here in my pocket. It's right here, next to the gaffer tape and the pliers.",134,a,INT:F6D0E24F:0
 Speech_CHAR_JOKER_Come_to_theatre_08,0,"Why are you taking so long, Batman? Oh, hold on. I get it. You want me to off this annoying woman, right?",105,a,INT:F6D0E24F:6
 Speech_CHAR_JOKER_Come_to_theatre_08,1,"I mean, she does go on a bit with all that I am the great blah, blah, mystical mumbo jumbo. I tell you what. I'll do it. But you owe me, OK?",140,a,INT:F6D0E24F:6
-Speech_CHAR_JOKER_Leaving_to_Movie_01,0,I'll see you soon! BYEEEE!,26,a,
-Speech_CHAR_JOKER_Prank_Killing_01,0,"Hey, Bats. I've been thinking. It's probably quite difficult for you to fight your way through Arkham City in your current state.",129,a,BANK:0DA87E61
-Speech_CHAR_JOKER_Prank_Killing_01,1,"I don't think you need me to remind you that you're dying, right? The solution is simple, really. Stop fighting these idiots. Try a different tactic. Kill them.",160,a,BANK:0DA87E61
-Speech_CHAR_JOKER_Prank_Killing_02,0,"Hi, Bats. Now don't go all silent on me. There's nothing to be embarrassed about. You just need to get over this non-killing thing.",131,a,BANK:0DA87E61
-Speech_CHAR_JOKER_Prank_Killing_02,1,"Let's face it, killing is so much easier than putting all that effort into keeping them alive, isn't it?",104,a,BANK:0DA87E61
-Speech_CHAR_JOKER_Prank_Killing_03,0,"Kill someone already. Kill, kill, kill, kill, kill, kill! I can see it in your eyes. The anger, the frustration, the hints of repressed sexual tension.",151,a,BANK:0DA87E61
-Speech_CHAR_JOKER_Prank_Killing_03,1,"Oh, hang on, is that just when you see me?",42,a,BANK:0DA87E61
+Speech_CHAR_JOKER_Leaving_to_Movie_01,0,I'll see you soon! BYEEEE!,26,a,INT:4E566F2C
+Speech_CHAR_JOKER_Prank_Killing_01,0,"Hey, Bats. I've been thinking. It's probably quite difficult for you to fight your way through Arkham City in your current state.",129,a,BANK:0DA87E61;INT:3F57927C:2
+Speech_CHAR_JOKER_Prank_Killing_01,1,"I don't think you need me to remind you that you're dying, right? The solution is simple, really. Stop fighting these idiots. Try a different tactic. Kill them.",160,a,BANK:0DA87E61;INT:3F57927C:2
+Speech_CHAR_JOKER_Prank_Killing_02,0,"Hi, Bats. Now don't go all silent on me. There's nothing to be embarrassed about. You just need to get over this non-killing thing.",131,a,BANK:0DA87E61;INT:3F57927C:1
+Speech_CHAR_JOKER_Prank_Killing_02,1,"Let's face it, killing is so much easier than putting all that effort into keeping them alive, isn't it?",104,a,BANK:0DA87E61;INT:3F57927C:1
+Speech_CHAR_JOKER_Prank_Killing_03,0,"Kill someone already. Kill, kill, kill, kill, kill, kill! I can see it in your eyes. The anger, the frustration, the hints of repressed sexual tension.",151,a,BANK:0DA87E61;INT:3F57927C:0
+Speech_CHAR_JOKER_Prank_Killing_03,1,"Oh, hang on, is that just when you see me?",42,a,BANK:0DA87E61;INT:3F57927C:0
 Speech_CHAR_RAS_Demon_trials_01,0,"Welcome, Detective. I am the great Rā's al Ghūl. Before you lies your first Demon Trial.",88,w,INT:208541FB:3
 Speech_CHAR_RAS_Demon_trials_02,0,Simply drink from the chalice. It is that simple.,49,a,INT:208541FB:7
 Speech_CHAR_RAS_Demon_trials_03,0,"Good. Feel the Blood of the Demon course through your veins, restoring your health and twisting your will.",106,a,INT:208541FB:2
@@ -1859,7 +1859,7 @@ Speech_CH_ZERO_CH0_ENCRYPTION_CARD2_03,0,Affirmative. Target is being held by De
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD2_04,0,Stand down. Let Two-Face have his fun.,38,a,INT:E10F1433:1
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD2_05,0,Understood.,11,a,INT:E10F1433:4
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_01,0,That doesn't sound good.,24,a,INT:E10F1432:2
-Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_02,0,No it does not. Mister Dent's predilection for all things binary may not bode well for Miss Kyle.,97,a,
+Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_02,0,No it does not. Mister Dent's predilection for all things binary may not bode well for Miss Kyle.,97,a,INT:E10F1432:1
 Speech_CH_ZERO_CH0_ENCRYPTION_CARD3_03,0,"If there is one person in Arkham City who knows what's really going on, it's her.",81,a,INT:E10F1432:0
 Speech_CH_ZERO_CH0_FindCatwoman_01,0,I need to find Catwoman now.,28,a,INT:339771EE
 Speech_CH_ZERO_CH0_GetinLane_String_162,0,You! Line A!,12,a,INT:AAF2B500:7
@@ -1987,26 +1987,26 @@ Speech_CINEMATIC_CH1_CATWOMAN_SAVED_01,0,Objection!,10,a,INT:7572263F:12
 Speech_CINEMATIC_CH3_MEET_THE_PENGUIN_19,0,"Come on out, lads. It's initiation time!",40,a,BANK:25F1B5ED
 Speech_CINEMATIC_CH4_MEET_TALIA_24,0,Then let the trials commence.,29,a,INT:B8C699A7:0
 Speech_CINEMATIC_CH6_BATMAN_CONFRONTS_JOKER_08,0,Seconds out!,12,a,INT:7B4F0FA6:0
-Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_33,0,"Oh, lighten up, Bats. The final act's just starting and it's a doozy!",69,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_01,0,"Wake up, Mr. Wayne. We have much to discuss.",44,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_02,0,Strange? You won't get away with this...,40,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_03,0,I already have...,17,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_04,0,This is Vicki Vale reporting live from Arkham City; the controversial super-prison built right here in the heart of Gotham.,123,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_05,0,"In a few moments, Bruce Wayne will be live on stage to explain his sudden interest in Gotham politics. The infamous playboy millionaire has never been one to...",160,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_06,0,"It's billionaire, Vicki. Millionaires are so last year.",55,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_07,0,"I assume that you thought yourself untouchable. Well, as you can see, no one is untouchable.",92,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_08,0,"Thank you! Thank you, Gotham.",29,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_09,0,"Imprisoned behind these walls, gang leaders are fighting a bloody war in the middle of our once great city.",107,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_10,0,Every inmate from Arkham Asylum and Blackgate Prison has been relocated to this facility. How can this be safe for the people of Gotham?,136,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_11,0,Shut Arkham City down. It's out of control.,43,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_12,0,"Shut it down? By the end of tonight, I will be a hero, just like you... BATMAN!",79,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_22,0,"Today, I'm starting the campaign to close Arkham City and make Gotham safe again.",81,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_23,0,"Remember, Wayne is the priority target.",39,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_24,0,Surround him!,13,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_25,0,"Hands in the air, Wayne!",24,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_27,0,We have Wayne.,14,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_28,0,Target secured.,15,a,
-Speech_CINEMATIC_SPECIAL_NEW_INTRO_29,0,"If it had been up to me, you would already be dead, but he wants you alive, for now.",84,a,
+Speech_CINEMATIC_CH8_TALIA_KILLS_THE_WRONG_JOKER_33,0,"Oh, lighten up, Bats. The final act's just starting and it's a doozy!",69,a,INT:E6100C3F:21
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_01,0,"Wake up, Mr. Wayne. We have much to discuss.",44,a,INT:A7DCFDF1:9
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_02,0,Strange? You won't get away with this...,40,a,INT:A7DCFDF1:1
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_03,0,I already have...,17,a,INT:A7DCFDF1:11
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_04,0,This is Vicki Vale reporting live from Arkham City; the controversial super-prison built right here in the heart of Gotham.,123,a,INT:A7DCFDF1:5
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_05,0,"In a few moments, Bruce Wayne will be live on stage to explain his sudden interest in Gotham politics. The infamous playboy millionaire has never been one to...",160,a,INT:A7DCFDF1:14
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_06,0,"It's billionaire, Vicki. Millionaires are so last year.",55,a,INT:A7DCFDF1:12
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_07,0,"I assume that you thought yourself untouchable. Well, as you can see, no one is untouchable.",92,a,INT:A7DCFDF1:19
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_08,0,"Thank you! Thank you, Gotham.",29,a,INT:A7DCFDF1:13
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_09,0,"Imprisoned behind these walls, gang leaders are fighting a bloody war in the middle of our once great city.",107,a,INT:A7DCFDF1:7
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_10,0,Every inmate from Arkham Asylum and Blackgate Prison has been relocated to this facility. How can this be safe for the people of Gotham?,136,a,INT:A7DCFDF1:6
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_11,0,Shut Arkham City down. It's out of control.,43,a,INT:A7DCFDF1:18
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_12,0,"Shut it down? By the end of tonight, I will be a hero, just like you... BATMAN!",79,a,INT:A7DCFDF1:2
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_22,0,"Today, I'm starting the campaign to close Arkham City and make Gotham safe again.",81,a,INT:A7DCFDF1:16
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_23,0,"Remember, Wayne is the priority target.",39,a,INT:A7DCFDF1:20
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_24,0,Surround him!,13,a,INT:A7DCFDF1:15
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_25,0,"Hands in the air, Wayne!",24,a,INT:A7DCFDF1:21
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_27,0,We have Wayne.,14,a,INT:A7DCFDF1:17
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_28,0,Target secured.,15,a,INT:A7DCFDF1:0
+Speech_CINEMATIC_SPECIAL_NEW_INTRO_29,0,"If it had been up to me, you would already be dead, but he wants you alive, for now.",84,a,INT:A7DCFDF1:10
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_30,0,"I feel I should thank you. Capturing Bruce Wayne is so much easier than Batman. And now that we have you, Protocol Ten is ready to begin.",137,a,INT:A7DCFDF1:8
 Speech_CINEMATIC_SPECIAL_NEW_INTRO_31,0,"It will be my legacy, a monument to your failure and if you try to stop me, I guarantee everyone will know your secret.",119,a,INT:A7DCFDF1:23
 Speech_COMBAT_BARKS_1_ITS_SetA_BAT_02,0,Batman! He's here!,18,a,BANK:180A0B2F
@@ -2343,66 +2343,66 @@ Speech_DLC_DLCComb_2_INTRO_pre_cast_03,0,Shall we see who's going home in a whee
 Speech_FORENSICS_Cold_Correct_FORENSICS_Cold_Correct,0,I'm definitely heading towards the coldest point.,49,a,BANK:07520AF7
 Speech_FORENSICS_Cold_Correct__2,0,Freeze's lab must be this way.,30,a,BANK:08C5E154
 Speech_FORENSICS_Cold_Done,0,The old GCPD building? Freeze must be using one of the old forensic labs. I've got to get in there.,99,a,INT:E662EA8D:0
-Speech_GAME_OVER_Black_Mask_ALL_01,0,What? Did you think you could beat me? Me?!,43,a,
-Speech_GAME_OVER_Black_Mask_ALL_02,0,No one goes up against Black Mask and lives.,44,a,
-Speech_GAME_OVER_Black_Mask_ALL_03,0,"First you fall, then Gotham.",28,a,
-Speech_GAME_OVER_Clayface_BATMAN_01,0,It was the performance of a lifetime.,37,a,
-Speech_GAME_OVER_Clayface_BATMAN_02,0,"Next, I will become you, Batman.",32,a,
-Speech_GAME_OVER_Deadshot_01,0,"I never fail to kill my target. You better run, Batman. You're next.",68,a,
-Speech_GAME_OVER_Deadshot_02,0,"You're next on my list, Batman. Run if you like. Deadshot always hits his target.",81,a,
-Speech_GAME_OVER_Deadshot_03,0,The world's greatest detective dies at the hands of the world's greatest assassin.,82,a,
-Speech_GAME_OVER_Harley_Dead,0,Stupid little dead bat. Who's gonna save you now?,49,a,
+Speech_GAME_OVER_Black_Mask_ALL_01,0,What? Did you think you could beat me? Me?!,43,a,INT:A15755F4:3
+Speech_GAME_OVER_Black_Mask_ALL_02,0,No one goes up against Black Mask and lives.,44,a,INT:A15755F4:1
+Speech_GAME_OVER_Black_Mask_ALL_03,0,"First you fall, then Gotham.",28,a,INT:A15755F4:2
+Speech_GAME_OVER_Clayface_BATMAN_01,0,It was the performance of a lifetime.,37,a,INT:E2E144B8:1
+Speech_GAME_OVER_Clayface_BATMAN_02,0,"Next, I will become you, Batman.",32,a,INT:E2E144B8:0
+Speech_GAME_OVER_Deadshot_01,0,"I never fail to kill my target. You better run, Batman. You're next.",68,a,INT:6FD6C7CA:1
+Speech_GAME_OVER_Deadshot_02,0,"You're next on my list, Batman. Run if you like. Deadshot always hits his target.",81,a,INT:6FD6C7CA:0
+Speech_GAME_OVER_Deadshot_03,0,The world's greatest detective dies at the hands of the world's greatest assassin.,82,a,INT:6FD6C7CA:2
+Speech_GAME_OVER_Harley_Dead,0,Stupid little dead bat. Who's gonna save you now?,49,a,INT:62C6E9D1:2
 Speech_GAME_OVER_Harley_Dead2,0,"Nana, nana, nah, nah.",21,a,INT:62C6E9D1:1
-Speech_GAME_OVER_Harley_Dead3,0,I knew it! You're nothing but a lightweight loser!,50,a,
-Speech_GAME_OVER_Harley_Dead_J,0,"If you're dead, who's gonna save poor Mister J?",47,a,
-Speech_GAME_OVER_Harley_Dead_J2,0,"You were supposed to save Mister J, Bat-Brain.",46,a,
-Speech_GAME_OVER_Hugo_Strange_01,0,So you failed to live up to his expectations. How predictable.,62,a,
-Speech_GAME_OVER_Hugo_Strange_02,0,"I knew I was better than you, Wayne. Now you have proved it.",60,a,
-Speech_GAME_OVER_Hugo_Strange_03,0,"Arkham City has become your tomb, Wayne.",40,a,
-Speech_GAME_OVER_Hugo_Strange_05,0,"So, the great Batman has fallen. Good.",38,a,
-Speech_GAME_OVER_Hugo_Strange_06,0,"Escape from Arkham City is impossible, Catwoman.",48,a,
-Speech_GAME_OVER_Hugo_Strange_07,0,"I will enjoy dissecting your brain, Miss. Kyle.",47,a,
-Speech_GAME_OVER_Hugo_Strange_08,0,Your thieving ends now.,23,a,
-Speech_GAME_OVER_Joker_DEAD_02,0,Aren't you supposed to be up on your feet and tryin' to stop me?,64,a,
-Speech_GAME_OVER_Joker_DEAD_03,0,"Get up, Bats. Hey, you ain't lookin' so good.",45,a,
-Speech_GAME_OVER_Joker_DEAD_05,0,I figured you'd have a little more fight in you. Guess I figured wrong.,71,a,
-Speech_GAME_OVER_Joker_DEAD_07,0,"Oh, Bats. If only you knew what I have planned. You'd just die!",63,a,
-Speech_GAME_OVER_Joker_DEAD_09,0,"Oh, Bats. I really figured you'd last longer than that.",55,a,
-Speech_GAME_OVER_Joker_DEAD_12,0,"It's OK to die, Bats. I'll be here to protect Gotham. I'll do a real good job.",78,a,
-Speech_GAME_OVER_MadHatter_BATMAN_03,0,"When you wake up, you will be mine.",35,a,
-Speech_GAME_OVER_MadHatter_BATMAN_04,0,"You're late, Batman. Late, late, late.",38,a,
-Speech_GAME_OVER_Mr_Freeze_Dead,0,"Death is cold, Batman.",22,a,
+Speech_GAME_OVER_Harley_Dead3,0,I knew it! You're nothing but a lightweight loser!,50,a,INT:62C6E9D1:0
+Speech_GAME_OVER_Harley_Dead_J,0,"If you're dead, who's gonna save poor Mister J?",47,a,INT:62C6E9D1:3
+Speech_GAME_OVER_Harley_Dead_J2,0,"You were supposed to save Mister J, Bat-Brain.",46,a,INT:62C6E9D1:4
+Speech_GAME_OVER_Hugo_Strange_01,0,So you failed to live up to his expectations. How predictable.,62,a,INT:2B151272:6
+Speech_GAME_OVER_Hugo_Strange_02,0,"I knew I was better than you, Wayne. Now you have proved it.",60,a,INT:2B151272:0
+Speech_GAME_OVER_Hugo_Strange_03,0,"Arkham City has become your tomb, Wayne.",40,a,INT:2B151272:7
+Speech_GAME_OVER_Hugo_Strange_05,0,"So, the great Batman has fallen. Good.",38,a,INT:2B151272:5
+Speech_GAME_OVER_Hugo_Strange_06,0,"Escape from Arkham City is impossible, Catwoman.",48,a,INT:2B151272:1
+Speech_GAME_OVER_Hugo_Strange_07,0,"I will enjoy dissecting your brain, Miss. Kyle.",47,a,INT:2B151272:4
+Speech_GAME_OVER_Hugo_Strange_08,0,Your thieving ends now.,23,a,INT:2B151272:3
+Speech_GAME_OVER_Joker_DEAD_02,0,Aren't you supposed to be up on your feet and tryin' to stop me?,64,a,INT:DC2FDC3D:16
+Speech_GAME_OVER_Joker_DEAD_03,0,"Get up, Bats. Hey, you ain't lookin' so good.",45,a,INT:DC2FDC3D:4
+Speech_GAME_OVER_Joker_DEAD_05,0,I figured you'd have a little more fight in you. Guess I figured wrong.,71,a,INT:DC2FDC3D:2
+Speech_GAME_OVER_Joker_DEAD_07,0,"Oh, Bats. If only you knew what I have planned. You'd just die!",63,a,INT:DC2FDC3D:12
+Speech_GAME_OVER_Joker_DEAD_09,0,"Oh, Bats. I really figured you'd last longer than that.",55,a,INT:DC2FDC3D:5
+Speech_GAME_OVER_Joker_DEAD_12,0,"It's OK to die, Bats. I'll be here to protect Gotham. I'll do a real good job.",78,a,INT:DC2FDC3D:14
+Speech_GAME_OVER_MadHatter_BATMAN_03,0,"When you wake up, you will be mine.",35,a,INT:264A6C22:0
+Speech_GAME_OVER_MadHatter_BATMAN_04,0,"You're late, Batman. Late, late, late.",38,a,INT:264A6C22:1
+Speech_GAME_OVER_Mr_Freeze_Dead,0,"Death is cold, Batman.",22,a,INT:B28DF201:1
 Speech_GAME_OVER_Mr_Freeze_FREEZE_new,0,I will turn your blood to ice!,30,a,BANK:1AC4F6B4
-Speech_GAME_OVER_Penguin_Dead,0,Havin' a little lie down are you? Enjoy it! It's your last.,59,a,
-Speech_GAME_OVER_Penguin_Dead_2,0,Someone cut the mask off his face. No need to be gentle!,56,a,
-Speech_GAME_OVER_Penguin_Dead_3,0,Anyone want a slightly used Batsuit? I'm sure the blood'll wash off.,68,a,
-Speech_GAME_OVER_Penguin_Dead_4,0,And there was me thinking it was going to be difficult. Get him out of here!,76,a,
-Speech_GAME_OVER_Poison_Ivy_CAT_08,0,"You should not have come here, Selina.",38,a,
-Speech_GAME_OVER_Poison_Ivy_CAT_09,0,And another arrogant human dies.,32,a,
-Speech_GAME_OVER_Poison_Ivy_CAT_10,0,"You ruined everything, Selina.",30,a,
-Speech_GAME_OVER_Ras_al_Ghul_Dead,0,"It appears I chose unwisely, Detective.",39,a,
-Speech_GAME_OVER_Ras_al_Ghul_Dead_2,0,And the hunt for my successor goes on.,38,a,
-Speech_GAME_OVER_Ras_al_Ghul_Dead_3,0,"You disappoint me, Detective.",29,a,
-Speech_GAME_OVER_Riddler_Cups1,0,"You picked wrong, Dark Knight!",30,a,
-Speech_GAME_OVER_Riddler_Cups2,0,"Question: What do you call someone who prevented a guard from turning into minced meat? Answer: Not you, Batman.",112,a,
-Speech_GAME_OVER_Riddler_Dead1,0,"This is hardly a surprise, I always knew I was better than you.",63,a,
-Speech_GAME_OVER_Riddler_Dead2,0,"Well, well. So the shaved monkey has failed. How utterly, utterly expected.",75,a,
-Speech_GAME_OVER_Riddler_Dead3,0,"What's wrong? Has your primitive brain given up and accepted that I, the Riddler, am better than you?",101,a,
-Speech_GAME_OVER_Riddler_DeadRoller,0,"Riddle me this. What lies on the ground, is full of holes and gives off a slight burning smell?",95,a,
-Speech_GAME_OVER_Solomon_Grundy_Dead,0,Grundy will kill you!,21,a,
-Speech_GAME_OVER_Solomon_Grundy_Dead_3,0,Grundy must hurt the Bat!,25,a,
-Speech_GAME_OVER_Talia_al_Ghul_Dead_Demon,0,My father was wrong about you.,30,a,
-Speech_GAME_OVER_Talia_al_Ghul_Dead_Demon_3,0,"Pity, I thought you and I were destined to be together.",55,a,
-Speech_GAME_OVER_Two_Face_01,0,"What's up, Batman? In two minds about saving the kitty? Let me help you out. Kill her!",86,a,
-Speech_GAME_OVER_Two_Face_Pre_Cat_01,0,And the judgment is.... Death!,30,a,
+Speech_GAME_OVER_Penguin_Dead,0,Havin' a little lie down are you? Enjoy it! It's your last.,59,a,INT:C2840890:2
+Speech_GAME_OVER_Penguin_Dead_2,0,Someone cut the mask off his face. No need to be gentle!,56,a,INT:C2840890:1
+Speech_GAME_OVER_Penguin_Dead_3,0,Anyone want a slightly used Batsuit? I'm sure the blood'll wash off.,68,a,INT:C2840890:4
+Speech_GAME_OVER_Penguin_Dead_4,0,And there was me thinking it was going to be difficult. Get him out of here!,76,a,INT:C2840890:3
+Speech_GAME_OVER_Poison_Ivy_CAT_08,0,"You should not have come here, Selina.",38,a,INT:87D22927:0
+Speech_GAME_OVER_Poison_Ivy_CAT_09,0,And another arrogant human dies.,32,a,INT:87D22927:2
+Speech_GAME_OVER_Poison_Ivy_CAT_10,0,"You ruined everything, Selina.",30,a,INT:87D22927:3
+Speech_GAME_OVER_Ras_al_Ghul_Dead,0,"It appears I chose unwisely, Detective.",39,a,INT:7941C4DB:2
+Speech_GAME_OVER_Ras_al_Ghul_Dead_2,0,And the hunt for my successor goes on.,38,a,INT:7941C4DB:3
+Speech_GAME_OVER_Ras_al_Ghul_Dead_3,0,"You disappoint me, Detective.",29,a,INT:7941C4DB:0
+Speech_GAME_OVER_Riddler_Cups1,0,"You picked wrong, Dark Knight!",30,a,INT:AC02A8F8:3
+Speech_GAME_OVER_Riddler_Cups2,0,"Question: What do you call someone who prevented a guard from turning into minced meat? Answer: Not you, Batman.",112,a,INT:AC02A8F8:6
+Speech_GAME_OVER_Riddler_Dead1,0,"This is hardly a surprise, I always knew I was better than you.",63,a,INT:AC02A8F8:11
+Speech_GAME_OVER_Riddler_Dead2,0,"Well, well. So the shaved monkey has failed. How utterly, utterly expected.",75,a,INT:AC02A8F8:10
+Speech_GAME_OVER_Riddler_Dead3,0,"What's wrong? Has your primitive brain given up and accepted that I, the Riddler, am better than you?",101,a,INT:AC02A8F8:5
+Speech_GAME_OVER_Riddler_DeadRoller,0,"Riddle me this. What lies on the ground, is full of holes and gives off a slight burning smell?",95,a,INT:AC02A8F8:9
+Speech_GAME_OVER_Solomon_Grundy_Dead,0,Grundy will kill you!,21,a,INT:DAED33AB:1
+Speech_GAME_OVER_Solomon_Grundy_Dead_3,0,Grundy must hurt the Bat!,25,a,INT:DAED33AB:2
+Speech_GAME_OVER_Talia_al_Ghul_Dead_Demon,0,My father was wrong about you.,30,a,INT:AA3C718C:0
+Speech_GAME_OVER_Talia_al_Ghul_Dead_Demon_3,0,"Pity, I thought you and I were destined to be together.",55,a,INT:AA3C718C:1
+Speech_GAME_OVER_Two_Face_01,0,"What's up, Batman? In two minds about saving the kitty? Let me help you out. Kill her!",86,a,INT:D06A9E7A:8
+Speech_GAME_OVER_Two_Face_Pre_Cat_01,0,And the judgment is.... Death!,30,a,INT:D06A9E7A:6
 Speech_GAME_OVER_Two_Face_Question,0,Heads or tails?,15,a,INT:D06A9E7A:5
-Speech_GAME_OVER_Two_Face_Reply_Bat_1,0,"Looks like your luck's run out, Batman!",39,a,
+Speech_GAME_OVER_Two_Face_Reply_Bat_1,0,"Looks like your luck's run out, Batman!",39,a,INT:D06A9E7A:0
 Speech_GAME_OVER_Two_Face_Reply_Bat_2,0,"Bad luck, Batman!",17,a,INT:D06A9E7A:7
-Speech_GAME_OVER_Two_Face_Reply_Cat_1,0,"Time to die, kitty cat!",23,a,
-Speech_GAME_OVER_Two_Face_Reply_Cat_2,0,"Sorry, kitty!",13,a,
-Speech_GAME_OVER_Zsasz_01,0,"I'm going to take my time, Batman. After all, you took yours.",61,a,
-Speech_GAME_OVER_Zsasz_04,0,You missed my call.,19,a,
-Speech_GAME_OVER_Zsasz_05,0,"You took too long, Batman.",26,a,
+Speech_GAME_OVER_Two_Face_Reply_Cat_1,0,"Time to die, kitty cat!",23,a,INT:D06A9E7A:3
+Speech_GAME_OVER_Two_Face_Reply_Cat_2,0,"Sorry, kitty!",13,a,INT:D06A9E7A:4
+Speech_GAME_OVER_Zsasz_01,0,"I'm going to take my time, Batman. After all, you took yours.",61,a,INT:A72A8161:2
+Speech_GAME_OVER_Zsasz_04,0,You missed my call.,19,a,INT:A72A8161:1
+Speech_GAME_OVER_Zsasz_05,0,"You took too long, Batman.",26,a,INT:A72A8161:4
 Speech_GCPD_BM_Bombs_91,0,That doesn't sound good.,24,a,INT:97C9CC82
 Speech_GCPD_BM_hackradio_thought_01,0,"If I hack this radio, I'll be able to listen in to all of Penguin's communications.",83,a,INT:EDCDFC0B
 Speech_GCPD_BM_need_to_find_new_route_01,0,Penguin's thugs have got this room locked down tight. I need to find different way in.,86,a,INT:461767F0
@@ -2449,17 +2449,17 @@ Speech_GCPD_Radio_intro_01,0,"Can you hear me? What's going on? Oh, for the love
 Speech_GCPD_Radio_intro_02,0,"If any of you idiots at the GCPD are still capable of breathing, switch to channel Puffin-Zero.",95,a,INT:5DC70FAF:0
 Speech_GCPD_Radio_intro_03,0,Do you understand? Puffin-Zero. Now!,36,a,INT:5DC70FAF:2
 Speech_GFxUI_ArkhamCityStories_54_b,0,"As Strange's grip tightened and the gates of Arkham City slammed shut on Gotham's criminals, only three were left at large; Two-Face, Catwoman, and Batman. Catwoman sat in her apartment, debating whether to flee, when her phone rang. On the other end: the unmistakable voice of Two-Face. “Sorry, Kitty-cat, but one of us had to go down.” Suddenly, TYGER guards were at her door. \n\nFleeing, Catwoman fought her way through guard after guard to the safety of a nearby roof. She could only watch as the guards ransacked her apartment until they found her safe. She readied her claws, but a shadowy figure appeared behind her and held a gloved hand over her mouth until she passed out.",683,w,
-Speech_INTERROGATION_CH5_MAYOR_01_01,0,No! Please. No.,15,a,
+Speech_INTERROGATION_CH5_MAYOR_01_01,0,No! Please. No.,15,a,INT:38059D89:2
 Speech_INTERROGATION_CH5_MAYOR_01_02,0,I want to know all about Strange and how you're tied into all this.,67,a,INT:38059D89:0
 Speech_INTERROGATION_CH5_MAYOR_01_03,0,I'll tell you everything. Strange came to me back at the Asylum. He told me he had friends; powerful friends.,109,a,INT:38059D89:3
 Speech_INTERROGATION_CH5_MAYOR_01_03,1,"The sort of people who could make things happen. All I had to do was turn a blind eye to his experiments, and work on my campaign.",130,a,INT:38059D89:3
 Speech_INTERROGATION_CH5_MAYOR_01_03,2,He said his friends would ensure that I won.,44,a,INT:38059D89:3
 Speech_INTERROGATION_CH5_MAYOR_01_04,0,Who are they?,13,a,INT:38059D89:4
-Speech_INTERROGATION_CH5_MAYOR_01_04b,0,No!,3,a,
+Speech_INTERROGATION_CH5_MAYOR_01_04b,0,No!,3,a,BANK:14F358D6
 Speech_INTERROGATION_CH5_MAYOR_01_05,0,I have no idea. I never met them. They funded everything. Money was no problem.,79,a,INT:38059D89:5
 Speech_INTERROGATION_CH5_MAYOR_01_05,1,All I had to do was set up Arkham City and put Strange in charge; it made perfect sense. The scum of Gotham needed to be punished. It would be my legacy.,153,a,INT:38059D89:5
 Speech_INTERROGATION_CH5_MAYOR_01_06,0,Strange has been removing anyone with evidence against him and sending them into Arkham City. Enjoy your legacy.,112,a,INT:38059D89:1
-Speech_INTERROGATION_Cat_01_01,0,"Where are my things? Tell me, or I'll slice you apart, piece by piece.",70,a,
+Speech_INTERROGATION_Cat_01_01,0,"Where are my things? Tell me, or I'll slice you apart, piece by piece.",70,a,INT:D3000610:1
 Speech_INTERROGATION_Cat_01_02,0,Two-Face has got 'em! He's at the museum. OK?,45,a,INT:D3000610:2
 Speech_INTERROGATION_Cat_01_02b,0,Thanks.,7,a,INT:D3000610:0
 Speech_INTERROGATION_Cat_01_3_Cat_01_03,0,"Thanks. So you decided to come crawling back then, Harv. Pity. Oh, well. Time for this kitten to teach you some manners once and for all.",137,a,INT:39067F8E
@@ -3058,7 +3058,7 @@ Speech_PDLC_BATMAN_help_and_thoughts_Robin_Cops_01,0,Robin can handle the cops. 
 Speech_PDLC_BATMAN_help_and_thoughts_Save_cop_01,0,I need to save that cop. They'll kill him if I leave.,53,a,BANK:2F8CC5F0
 Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_01,0,I can't leave until I rescue the cops.,38,a,BANK:330C7EB3
 Speech_PDLC_BATMAN_help_and_thoughts_Save_cops_02,0,I came here to find the missing cops. I can't leave until they're safe.,71,a,BANK:015E03FC
-Speech_PDLC_CINEMATIC_INTRO_09,0,...You left me to die. You left me to die. You left--,53,a,
+Speech_PDLC_CINEMATIC_INTRO_09,0,...You left me to die. You left me to die. You left--,53,a,BANK:2134E005
 Speech_PDLC_DEATH_01,0,"Oh, no! You're all dead. Who's gonna save Batman now?",53,a,BANK:3450D742
 Speech_PDLC_DEATH_02,0,"Tough luck, Birdbrain.",22,a,BANK:1D813D10
 Speech_PDLC_DEATH_03,0,You're gonna pay for letting Mister J die.,42,a,BANK:358BD18D
@@ -5330,11 +5330,11 @@ Speech_PRED_TYGER2_NewGenric_Smoke_escape_02,0,Target has deployed smoke to esca
 Speech_PRED_TYGER2_NewGenric_Smoke_react_01,0,Target has deployed smoke.,26,a,INT:A8DCB254:16
 Speech_PRED_TYGER2_NewGenric_Smoke_react_02,0,Target is using smoke.,22,a,INT:A8DCB254:6
 Speech_PRED_TYGER2_NewGenric_Smoke_react_04,0,Target has deployed smoke. Attempting to relocate target.,57,a,INT:A8DCB254:1
-Speech_RADIO_SCAN_CH1_VV_01,0,"Good evening, Gotham. This is Vicki Vale. Earlier tonight we brought you dramatic video of Bruce Wayne being arrested and dragged into Arkham City.",147,a,
-Speech_RADIO_SCAN_CH1_VV_02,0,"So far, the Mayor's office has refused to justify this heavy-handed approach to what was a peaceful protest.",108,a,
-Speech_RADIO_SCAN_CH1_VV_03,0,What will happen to Mr. Wayne behind these walls?,49,a,
-Speech_RADIO_SCAN_CH1_VV_03,1,"Known as an international playboy, he will now have to contend with convicted thieves, murderers, and cannibals. Will he have the skills to survive?",148,a,
-Speech_RADIO_SCAN_CH1_VV_05,0,"This is Vicki Vale, reporting for Gotham Live. More later in the program.",73,a,
+Speech_RADIO_SCAN_CH1_VV_01,0,"Good evening, Gotham. This is Vicki Vale. Earlier tonight we brought you dramatic video of Bruce Wayne being arrested and dragged into Arkham City.",147,a,INT:6225E8B1:2
+Speech_RADIO_SCAN_CH1_VV_02,0,"So far, the Mayor's office has refused to justify this heavy-handed approach to what was a peaceful protest.",108,a,INT:6225E8B1:1
+Speech_RADIO_SCAN_CH1_VV_03,0,What will happen to Mr. Wayne behind these walls?,49,a,INT:6225E8B1:0
+Speech_RADIO_SCAN_CH1_VV_03,1,"Known as an international playboy, he will now have to contend with convicted thieves, murderers, and cannibals. Will he have the skills to survive?",148,a,INT:6225E8B1:0
+Speech_RADIO_SCAN_CH1_VV_05,0,"This is Vicki Vale, reporting for Gotham Live. More later in the program.",73,a,INT:6225E8B1:3
 Speech_RADIO_SCAN_CH2_VV_Church_01,0,"That's correct, Gotham. You are looking at dramatic images, happening live in Arkham City.",90,a,
 Speech_RADIO_SCAN_CH2_VV_Church_02,0,The entire bell tower appears to have exploded. How and why this happened is unknown at this point.,99,a,
 Speech_RADIO_SCAN_CH2_VV_Church_03,0,What we do know is that Batman appears to also be within the main walls of Arkham City.,87,a,
@@ -5602,7 +5602,7 @@ Speech_RIDDLER_R1_IDLES_IDLES_01_8,0,"Does your head hurt, Batman? Understandabl
 Speech_RIDDLER_R1_Shocking_BM_01,0,A shocking display of incompetence from the Dark Knight Detective.,66,a,INT:2A07E971:0
 Speech_RIDDLER_R1_Shocking_BM_02,0,"I'm shocked, Batman. How about you?",35,a,INT:2A07E971:1
 Speech_RIDDLER_R1_guard_question_on_platform_01,0,Thank God it's you. How are we going to get down from here?,59,a,INT:B0FD9389
-Speech_RIDDLER_R1_intro_01,0,"So you decided to finally show up, did you?",43,a,
+Speech_RIDDLER_R1_intro_01,0,"So you decided to finally show up, did you?",43,a,INT:7AFC54E5:0
 Speech_RIDDLER_R1_intro_02,0,"Let them go, Riddler. They're innocent.",39,a,INT:7AFC54E5:1
 Speech_RIDDLER_R1_intro_03,0,"Don't be stupid, Dark Knight. They wouldn't find themselves in the predicament they are currently in if they had tried to think just a few steps ahead now,",155,a,INT:7AFC54E5:5
 Speech_RIDDLER_R1_intro_03,1,would they?,11,a,INT:7AFC54E5:5
@@ -5884,7 +5884,7 @@ Speech_RIDDLES_CAMEO_DONOTUSE_60,0,"Crime is a global issue. You'll never stop i
 Speech_RIDDLES_CAMEO_DONOTUSE_61,0,Read all about it! Is this a sign of the Times?,47,a,INT:B52CC069:5
 Speech_RIDDLES_CAMEO_DONOTUSE_62,0,Does Zsasz still pose a threat? This guy called to find out.,60,a,INT:B52CC069:27
 Speech_RIDDLES_CAMEO_DONOTUSE_63,0,This question can only be answered from an unusual perspective. Can you get yourself there?,91,a,BANK:0A808E53
-Speech_SEQUENCE_CAT_GOTO_IVY_01,0,Hello? Ivy? You here?,21,a,
+Speech_SEQUENCE_CAT_GOTO_IVY_01,0,Hello? Ivy? You here?,21,a,INT:2AD031D1:6
 Speech_SEQUENCE_CAT_GOTO_IVY_02,0,You shouldn't have come here!,29,a,INT:2AD031D1:2
 Speech_SEQUENCE_CAT_GOTO_IVY_04,0,"Oh, c'mon. You're not seriously going to hold that against me forever, are you?",79,a,INT:2AD031D1:9
 Speech_SEQUENCE_CAT_GOTO_IVY_05,0,You killed them all.,20,a,INT:2AD031D1:3
@@ -5892,11 +5892,11 @@ Speech_SEQUENCE_CAT_GOTO_IVY_06,0,"They were just flowers, Ivy. I'll buy you som
 Speech_SEQUENCE_CAT_GOTO_IVY_07,0,"C'mon, Red. Can't we just...",28,a,INT:2AD031D1:0
 Speech_SEQUENCE_CAT_GOTO_IVY_10,0,"Oh, for the love of...",22,a,INT:2AD031D1:8
 Speech_SEQUENCE_CAT_GOTO_IVY_11,0,"Hey, Pammy, here's an idea! If you want a boyfriend, how about trying the dating route? Beats this voodoo crap.",111,a,INT:2AD031D1:5
-Speech_SEQUENCE_CAT_IVY_1_01,0,"Look, Red, I just need your help.",33,a,
+Speech_SEQUENCE_CAT_IVY_1_01,0,"Look, Red, I just need your help.",33,a,INT:640F46FF:1
 Speech_SEQUENCE_CAT_IVY_1_02,0,Never!,6,a,INT:640F46FF:0
 Speech_SEQUENCE_CAT_IVY_1_03,0,Not again.,10,a,INT:640F46FF:3
 Speech_SEQUENCE_CAT_IVY_1_04,0,"You've got some nerve, Selina.",30,a,INT:640F46FF:2
-Speech_SEQUENCE_CAT_IVY_2_02,0,"Are we not done yet, Ivy? I told you, that thing with the flowers wasn't my fault. You know it, I know it.",106,a,
+Speech_SEQUENCE_CAT_IVY_2_02,0,"Are we not done yet, Ivy? I told you, that thing with the flowers wasn't my fault. You know it, I know it.",106,a,INT:640F46FC:2
 Speech_SEQUENCE_CAT_IVY_2_03,0,"You should have watered them. You said you would water them. Now there's only one left and Strange has it, sealed in his vault.",127,a,INT:640F46FC:6
 Speech_SEQUENCE_CAT_IVY_2_04,0,"Well, in that case, I think we can strike a deal. I need a way into his vault and I think you're just the girl to help. If you get me in there, I'll get your plant. Deal?",170,a,INT:640F46FC:0
 Speech_SEQUENCE_CAT_IVY_2_05,0,I should kill you.,18,a,INT:640F46FC:3
@@ -5915,10 +5915,10 @@ Speech_SEQUENCE_CH0_CATWOMAN_INTRO_08,0,It's just little ol' me.,24,a,BANK:156F8
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_01,0,"Try and get one over on me, will you, Harv? I don't think so.",61,a,INT:780C3DCC:1
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_04,0,"Get your filthy paws off that, now.",35,a,INT:780C3DCC:2
 Speech_SEQUENCE_CH0_CATWOMAN_OUTRO_05,0,I think you should do as he says.,33,a,INT:780C3DCC:0
-Speech_SEQUENCE_CH2_HARLEY_OFFICE_01,0,What the hell are you doing here? You're supposed to be dead!,61,a,
+Speech_SEQUENCE_CH2_HARLEY_OFFICE_01,0,What the hell are you doing here? You're supposed to be dead!,61,a,INT:5F18C1EC:1
 Speech_SEQUENCE_CH2_HARLEY_OFFICE_02,0,Well there's no way you're getting to Mister J. We're safe and sound up here. You can just stay down there and burn!,116,a,INT:5F18C1EC:0
 Speech_SEQUENCE_CH2_RESCUE_DOC_01,0,Can you stand?,14,a,INT:B3BC2C1C:10
-Speech_SEQUENCE_CH2_RESCUE_DOC_02,0,Give me a second. What's wrong with these people? That crazy woman thinks I can fix the Joker.,94,a,
+Speech_SEQUENCE_CH2_RESCUE_DOC_02,0,Give me a second. What's wrong with these people? That crazy woman thinks I can fix the Joker.,94,a,INT:B3BC2C1C:16
 Speech_SEQUENCE_CH2_RESCUE_DOC_03,0,What's wrong with him?,22,a,INT:B3BC2C1C:6
 Speech_SEQUENCE_CH2_RESCUE_DOC_04,0,"There's something in his blood, some kind of toxin. It's killing him.",69,a,INT:B3BC2C1C:9
 Speech_SEQUENCE_CH2_RESCUE_DOC_05,0,He blames something called Titan.,33,a,INT:B3BC2C1C:12
@@ -5943,12 +5943,12 @@ Speech_SEQUENCE_CH3_BM_WAKES_INTRO_06,0,Where is the cure? Who has it?,30,a,INT:
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_07,0,I had our cold-hearted friend Mister Freeze making it. But he's gone dark on me.,80,a,INT:62759CBD:6
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_08,0,I'll find him.,14,a,INT:62759CBD:5
 Speech_SEQUENCE_CH3_BM_WAKES_INTRO_09,0,I bet you--,11,a,INT:62759CBD:2
-Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_01,0,So that's the famous Freeze suit.,33,a,
+Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_01,0,So that's the famous Freeze suit.,33,a,INT:CEB17315:2
 Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_02,0,Unfortunately.,14,a,INT:CEB17315:3
 Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_03,0,What are you doing?,19,a,INT:CEB17315:0
 Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_04,0,"When I leave here, wait 10 minutes, then get this over to Freeze. He won't be dangerous.",88,a,INT:CEB17315:4
 Speech_SEQUENCE_CH3_MUSEUM_A1_BM_FREEZESUIT_05,0,"No problem, Batman.",19,a,INT:CEB17315:1
-Speech_SEQUENCE_CH3_MUSEUM_A1_GUARD_SAVED_01,0,"I saw you clear the room. Awesome work, man! The name's Tom. Tom Miller.",72,a,
+Speech_SEQUENCE_CH3_MUSEUM_A1_GUARD_SAVED_01,0,"I saw you clear the room. Awesome work, man! The name's Tom. Tom Miller.",72,a,INT:B2B89B8A:2
 Speech_SEQUENCE_CH3_MUSEUM_A1_GUARD_SAVED_02,0,You're part of Gordon's strike team. I've seen your file.,57,a,INT:B2B89B8A:4
 Speech_SEQUENCE_CH3_MUSEUM_A1_GUARD_SAVED_03,0,"You have? I mean, yes, sir. Cobblepot's turned this place into a fortress. Someone ratted us out.",97,a,INT:B2B89B8A:0
 Speech_SEQUENCE_CH3_MUSEUM_A1_GUARD_SAVED_03,1,"Me and the boys got grabbed, brought here, and beaten the crap out of.",70,a,INT:B2B89B8A:0
@@ -5969,9 +5969,9 @@ Speech_SEQUENCE_CH3_MUSEUM_B2_PENGUIN_ICE_04,0,"Hold still, boy!",16,a,INT:C786B
 Speech_SEQUENCE_CH3_MUSEUM_B2_PENGUIN_ICE_06,0,No...No...No..,14,a,INT:C786B84F:2
 Speech_SEQUENCE_CH3_MUSEUM_B2_PENGUIN_ICE_07,0,"When you're done in here, feel free to join me in the Iceberg Lounge so I can kick your arse again.",99,a,INT:C786B84F:5
 Speech_SEQUENCE_CH3_MUSEUM_B2_PENGUIN_ICE_08,0,Enjoy the copsicle!,19,a,INT:C786B84F:4
-Speech_SEQUENCE_CH3_MUSEUM_C2_ICE_LIEUTENANT_01,0,"I shall slice you into pieces, American.",40,a,
+Speech_SEQUENCE_CH3_MUSEUM_C2_ICE_LIEUTENANT_01,0,"I shall slice you into pieces, American.",40,a,INT:036EB0CF:1
 Speech_SEQUENCE_CH3_MUSEUM_C2_ICE_LIEUTENANT_02,0,"Then, I shall cut you some more.",32,a,INT:036EB0CF:0
-Speech_SEQUENCE_CH4_MEET_ROBIN_01,0,You only continue to live because the great Rā's al Ghūl allows it.,67,w,
+Speech_SEQUENCE_CH4_MEET_ROBIN_01,0,You only continue to live because the great Rā's al Ghūl allows it.,67,w,INT:2F8DB2CA:17
 Speech_SEQUENCE_CH4_MEET_ROBIN_03,0,Call him off.,13,a,INT:2F8DB2CA:0
 Speech_SEQUENCE_CH4_MEET_ROBIN_04,0,I can take her.,15,a,INT:2F8DB2CA:1
 Speech_SEQUENCE_CH4_MEET_ROBIN_05,0,Stand down.,11,a,INT:2F8DB2CA:13
@@ -6002,7 +6002,7 @@ Speech_SEQUENCE_CH4_UNDER_B1_TALIA_DRINK_09,0,Then may the spirits be kind.,29,a
 Speech_SEQUENCE_CH7_UNDER_A3_INTRO_01,0,That's the last one. Area secure!,33,a,INT:441B3BB1:1
 Speech_SEQUENCE_CH7_UNDER_A3_INTRO_02,0,TYGER 43 to tower. The room is secure. All new inmates are neutralized.,71,a,INT:441B3BB1:0
 Speech_SEQUENCE_CH7_UNDER_A3_INTRO_03,0,Well done. Protocol Ten is progressing beautifully.,51,a,INT:441B3BB1:2
-Speech_SEQUENCE_RIDDLER_CAPTURE_01,0,This cannot be happening!,25,a,
+Speech_SEQUENCE_RIDDLER_CAPTURE_01,0,This cannot be happening!,25,a,INT:DE79084F:2
 Speech_SEQUENCE_RIDDLER_CAPTURE_02,0,"Do you really expect me to fall for this, Dark Knight? I know you won't kill me.",80,a,INT:DE79084F:8
 Speech_SEQUENCE_RIDDLER_CAPTURE_03,0,"True. But you can't say the same about the others, can you?",59,a,INT:DE79084F:7
 Speech_SEQUENCE_RIDDLER_CAPTURE_04,0,"Get your ass movin', Riddler!",29,a,INT:DE79084F:3
@@ -6015,7 +6015,7 @@ Speech_SEQUENCE_TWOFACE_END2_01,0,What are you waiting for? Help me!,34,a,INT:EF
 Speech_SEQUENCE_TWOFACE_END2_03,0,"Yeah, screw this!",17,a,INT:EF9C6DF7:3
 Speech_SEQUENCE_TWOFACE_END2_04,0,Always works.,13,a,INT:EF9C6DF7:2
 Speech_SEQUENCE_TWOFACE_END2_05,0,No!,3,a,INT:EF9C6DF7:9
-Speech_SEQUENCE_TWOFACE_END2_06,0,"Sorry, Harv. This really isn't your night, is it?",49,a,
+Speech_SEQUENCE_TWOFACE_END2_06,0,"Sorry, Harv. This really isn't your night, is it?",49,a,INT:EF9C6DF7:0
 Speech_SEQUENCE_TWOFACE_END2_07,0,"Now, tell me where you've hidden the rest of my stuff, or I'll even out your face.",82,a,INT:EF9C6DF7:5
 Speech_SEQUENCE_TWOFACE_END2_08,0,"I only took half. The rest I gave away. I win, bitch.",53,a,INT:EF9C6DF7:8
 Speech_SEQUENCE_TWOFACE_END2_09,0,Enough with the two's already.,30,a,INT:EF9C6DF7:6
@@ -6813,7 +6813,7 @@ Speech_SIDE_STORY_Zsasz_BM_fail_05,0,Did you really think I would allow you to s
 Speech_SIDE_STORY_Zsasz_BM_fail_06,0,You could never have stopped me. Mister Zsasz needs to continue his work.,73,a,INT:90A0FEDA:3
 Speech_SIDE_STORY_Zsasz_BM_fail_07,0,"As your pointless existence slowly comes to an end, as you gasp for that last desperate breath, take comfort that I have sent you to a better place.",148,a,INT:90A0FEDA:2
 Speech_SIDE_STORY_Zsasz_BM_fail_08,0,"Your life has not been wasted. Quite the opposite. As your end approaches, I will unite our blood. I will carve your existence into my flesh and I will be whole.",161,a,INT:90A0FEDA:0
-Speech_SIDE_STORY_Zsasz_Z_Caught_01,0,This is not over. It cannot be over. My blade will bathe in the crimson rivers of blood that will pour from the holes I cut into your body. You cannot deny me the mark.,168,a,
+Speech_SIDE_STORY_Zsasz_Z_Caught_01,0,This is not over. It cannot be over. My blade will bathe in the crimson rivers of blood that will pour from the holes I cut into your body. You cannot deny me the mark.,168,a,INT:5548FA95:0
 Speech_SIDE_STORY_Zsasz_Z_Caught_02,0,I need to make the mark. It's all I have left.,46,a,INT:5548FA95:1
 Speech_SIDE_STORY_Zsasz_cage_idles_01,0,This won't end here. I will get out of here and continue my work.,65,a,INT:A6CEAC64:1
 Speech_SIDE_STORY_Zsasz_cage_idles_02,0,"I saved a special place for you, Batman. A place to symbolize your death. Do you want to see?",93,a,INT:A6CEAC64:0
@@ -6889,7 +6889,7 @@ Speech_STEEL_A1_CH2_Thug_Loop1_04,0,"We don't gotta to listen to nothing. Well, 
 Speech_STEEL_A1_CH2_Thug_Loop2_01,0,"You getting too hot, doc?",25,a,INT:67734896:0
 Speech_STEEL_A1_CH2_Thug_Loop2_02,0,"Yeah, you're sweating. Want me to open a window? Oh, I forgot, there ain't none.",80,a,INT:67734896:1
 Speech_STEEL_A1_CH2_Thug_Loop2_03,0,Please. Don't do this.,22,a,INT:67734896:2
-Speech_STEEL_A1_CH2_Thug_Loop3_02,0,Oh look. You made her cry.,26,a,
+Speech_STEEL_A1_CH2_Thug_Loop3_02,0,Oh look. You made her cry.,26,a,INT:67734897:2
 Speech_STEEL_A1_CH2_Thug_Loop3_03,0,You ain't seen nothing yet.,27,a,INT:67734897:1
 Speech_STEEL_A1_CH2_Thug_Loop4_02,0,Do you know how to fix the boss?,32,a,INT:67734890:0
 Speech_STEEL_A1_CH2_Thug_Loop4_03,0,"Tell us, bitch. Or do I have to go get another poker and stick you with it?",75,a,INT:67734890:1
@@ -7370,7 +7370,7 @@ Speech_STREETS_A1_SZ13_CH1_TF_Idles_CH1_HB_Idles_01_2,0,I am freezing.,14,a,INT:
 Speech_STREETS_A1_SZ13_CH1_TF_Idles_CH1_HB_Idles_02,0,Just shut up already. I get it. It's cold.,42,a,INT:ED2E6B3B:0
 Speech_STREETS_A1_SZ13_CH1_TF_Idles_CH1_HB_Idles_02_2,0,Quit your moaning.,18,a,INT:ED2E6B3B:2
 Speech_STREETS_A1_SZ15_CH3_P_A_OC_arrive_01,0,So what are we going to do now?,31,a,INT:0B21B25A:6
-Speech_STREETS_A1_SZ15_CH3_P_A_OC_arrive_02,0,I'm off to find Black Mask.,27,a,
+Speech_STREETS_A1_SZ15_CH3_P_A_OC_arrive_02,0,I'm off to find Black Mask.,27,a,INT:0B21B25A:8
 Speech_STREETS_A1_SZ15_CH3_P_A_OC_arrive_03,0,Why?,4,a,INT:0B21B25A:2
 Speech_STREETS_A1_SZ15_CH3_P_A_OC_arrive_04,0,I used to roll with him. He'll remember me for sure. I can put in a good word if you like.,90,a,INT:0B21B25A:4
 Speech_STREETS_A1_SZ15_CH3_P_A_OC_arrive_05,0,Yeah that would be cool.,24,a,INT:0B21B25A:9
@@ -8792,7 +8792,7 @@ Speech_UNDER_C1_Ch4_Thug_loop3_03,0,What was it? Croc?,18,a,INT:B3A2A478:4
 Speech_UNDER_C1_Ch4_Thug_loop3_04,0,"Nah, ninjas.",12,a,INT:B3A2A478:3
 Speech_UNDER_C1_Ch4_Thug_loop3_05,0,What?,5,a,INT:B3A2A478:2
 Speech_UNDER_C1_Ch4_Thug_loop3_06,0,You heard. This place got everything. Just be glad we're heading this way. Know what I mean?,92,a,INT:B3A2A478:1
-Speech_UNDER_C2_CH4_BM_DoorSealed_01,0,"The tracker's signal continues beyond this door, but the door looks like it's been sealed for decades.",102,a,
+Speech_UNDER_C2_CH4_BM_DoorSealed_01,0,"The tracker's signal continues beyond this door, but the door looks like it's been sealed for decades.",102,a,INT:6A8392D9:1
 Speech_UNDER_C2_CH4_BM_DoorSealed_02,0,The assassins must be using another way to get through.,55,a,INT:6A8392D9:4
 Speech_UNDER_C2_CH4_BM_DoorSealed_03,0,These must be the famous Mechanical Guardians of Wonder City.,61,a,INT:6A8392D9:0
 Speech_UNDER_C2_CH4_BM_DoorSealed_04,0,It looks like their inner workings were very advanced; I'm detecting a kind of memory tape they used; almost a primitive video.,127,a,INT:6A8392D9:3
@@ -9177,7 +9177,7 @@ Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_01,0,I'm sure there was something we
 Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_02,0,"There is. We're protecting Ivy... Well, I'm protecting her... I love her!",73,a,INT:EDDFA8B7:5
 Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_03,0,I love her more. She loves me too. Her plants told me.,54,a,INT:EDDFA8B7:3
 Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_04,0,You didn't even stop Catwoman getting in. How can you love her as much as I do?,79,a,INT:EDDFA8B7:4
-Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_05,0,I do. I just didn't see her. She was all upside down and whips and stuff.,73,a,
+Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_05,0,I do. I just didn't see her. She was all upside down and whips and stuff.,73,a,INT:EDDFA8B7:1
 Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_06,0,"She could have hurt Ivy. If she'd hurt Ivy, I'd kill you.",57,a,INT:EDDFA8B7:0
 Speech_ZONES_STREET_B_ROOF1_CH3_IVY_seen_CW_07,0,I'd kill you first. Ivy's mine.,31,a,INT:EDDFA8B7:6
 Speech_ZONES_STREET_B_ROOF3_CH3_OC_talk_exploding_road2_04,0,Are you stupid or what? Remember those guys with the bombs?,59,a,INT:05372C7D:4
@@ -9237,7 +9237,7 @@ Speech_ZONES_STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM_10,0,Don't mak
 Speech_ZONES_STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM_11,0,You think?,10,a,INT:5AC67F22:12
 Speech_ZONES_STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM_12,0,No. Way. Period.,16,a,INT:5AC67F22:0
 Speech_ZONES_STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM_13,0,Then today's your lucky day. He's behind you.,45,a,INT:5AC67F22:10
-Speech_ZONES_STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM_14,0,What the hell?!,15,a,
+Speech_ZONES_STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM_14,0,What the hell?!,15,a,INT:5AC67F22:14
 Speech_ZONES_STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM_15,0,"Just kidding, man. I think you may need to go get some new pants too.",69,a,INT:5AC67F22:9
 Speech_ZONES_STREET_B_ROOF7_CH3_BM_talkto_hobo_01,0,What are you doing up here?,27,a,INT:6F86DA0C:6
 Speech_ZONES_STREET_B_ROOF7_CH3_BM_talkto_hobo_02,0,Please. I just came looking for food.,37,a,INT:6F86DA0C:0

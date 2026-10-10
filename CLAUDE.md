@@ -14,7 +14,12 @@ Batman: Arkham City (PC) audio toolkit + editor. Read `NOTES.md` first (status, 
 - Real-game checks: `ackit verify` (offline), `ackit verify --catalog [--quick]` (catalog vs game files),
   `ackit verify --ingame [--banks | --texts]` (Windows; needs Steam running and logged in, WinDbg; ~1.5 min; reverts and
   checks byte-identity itself).
-- Rebuild catalogs only from original game files: `python tools/build_catalog.py` (~5 min, scans all packages).
+- Rebuild catalogs only from original game files: `python tools/build_catalog.py` (~5 min, scans all packages;
+  stops if a sound differs from the current catalog). Voice lines are identified by the game's Wwise Sound
+  objects (`ackit/lines.py`, column `line`; one recording per language), never by WAD position or name:
+  positions differ per language (`docs/decisions.md` 5, `docs/formats/banks.md` *Lines*).
+- Real-game write round trips: `python tools/e2e_features.py`, `python tools/e2e_editor.py` (they revert in a
+  `finally` block; still check `ackit status` after any interrupted run).
 - Shell: git at `C:\Program Files\Git\cmd` (prepend to PATH). Write Python with the Write/Edit tools; avoid
   PowerShell here-strings and heredoc string surgery with backslash escapes (they produced NUL bytes before).
 - The speaker loopback can contain other apps' audio (voice chat): never save raw captures.
