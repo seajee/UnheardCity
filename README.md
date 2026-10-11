@@ -1,10 +1,10 @@
 # Arkham City Audio Toolkit
 
-<img src="docs/img/main.png" alt="Unheard City, the editor" width="720">
-
 Replace any voice line, music track, ambience or sound effect in **Batman: Arkham City (PC, Steam)** with your own
 audio (by name, from a file or a recording) and edit subtitles and menu text, with one-click revert. No Wwise, no
 game patch, no external programs.
+
+<img src="docs/img/main.png" alt="Unheard City, the editor" width="720">
 
 - **Unheard City** (`app/`, [user guide](docs/user-guide.md)): the desktop editor for Windows and Linux. Browse and
   search all ~21,000 sounds of one language (its voice lines, music, ambience, and the effects stored inside
