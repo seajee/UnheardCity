@@ -162,6 +162,10 @@
   rebuilt from the original game (`--accept-changes`: exactly those 2 rows changed), subtitles.md documents it
   (claim derived by check_docs). User guide: Space plays the replacement once one is loaded (not always the
   original); tooltip too. App smoke test on the real game PASS.
+- 2026-10-13 version 3.3.0 (minor: `ackit restore-backup`; Revert all includes texts; the editor opens in a
+  text-only game language; mod import asks; store folder locked while changes exist):
+  dist/UnheardCity-3.3.0-windows-amd64.zip (86 MB) smoke test PASS with PATH = C:\Windows only (21,015 sounds,
+  9,377 subtitles, 7,020 menu texts, ITA), GUI start/quit PASS.
 - DONE by the user in game: replaced voice lines, edited subtitles and replaced footsteps (after the fill fix).
 - OPEN: channel order for >2 channels unverified; 19 speaker labels to check by listening; the Linux build was
   never built or run (no Linux here).
