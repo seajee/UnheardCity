@@ -1,5 +1,6 @@
 """Subtitles (dialogue objects in packages) and menu text (localization files): parse, apply, revert."""
 import hashlib
+import struct
 import os
 
 import pytest
@@ -36,6 +37,10 @@ def test_fstring_encoding():
         subtitles.encode_fstring("too long", 10, "a")
     with pytest.raises(subtitles.SubtitleError):
         subtitles.encode_fstring("→", 10, "a")                      # not in cp1252
+    # every byte reads back as it was, also the 5 that Python's cp1252 leaves undefined (UTF-8 in two game strings)
+    raw = struct.pack("<i", 7) + "Уж".encode("utf-8") + b"\x81\x8d\0"
+    text = subtitles.read_fstring(raw, 0)[0]
+    assert subtitles.encode_fstring(text, len(raw), "a") == raw
 
 
 def test_menu_parse_and_write():
@@ -49,6 +54,15 @@ def test_menu_parse_and_write():
     assert new.decode("utf-16") == text.replace('"Quit game"', '"Leave"').replace("Glide over the city", "Fly")
     with pytest.raises(loctext.TextError):
         loctext.write(raw, "INT", fname, {"INT:FRONTEND.int:Menu:Start": "two\nlines"})
+
+
+def test_menu_check_value():
+    loctext.check_value("Fine", "utf-16", "F.int")
+    loctext.check_value("Città", "cp1252", "F.int")
+    with pytest.raises(loctext.TextError):
+        loctext.check_value("two\nlines", "utf-16", "F.int")
+    with pytest.raises(loctext.TextError):
+        loctext.check_value("Привет", "cp1252", "F.int")                # not in the file's encoding
 
 
 # --- subtitles through the workspace ------------------------------------------------------------

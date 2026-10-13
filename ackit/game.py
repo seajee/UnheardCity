@@ -123,6 +123,14 @@ class Game:
     def languages(self):
         return [a for a in self.archives if a != "SFX"]
 
+    def voice_archive(self, lang):
+        """The speech archive used for a language: its own, or INT for the languages the game has no voices for
+        (the game plays the INT voices with their own subtitles and menu text)."""
+        lang = (lang or "INT").upper()
+        if lang in self.languages:
+            return lang
+        return "INT" if "INT" in self.languages else self.languages[0]
+
     def wad(self, archive):
         try:
             return self.archives[archive.upper()]
@@ -153,8 +161,16 @@ class Game:
             dirs.append(os.path.join(pfx, docs, "WB Games", "Batman Arkham City GOTY", "BmGame", "Config"))
         return [d for d in dirs if os.path.isdir(d)]
 
+    def all_languages(self):
+        """Every language of the game: the voice languages (speech WADs) and the text languages (folders of
+        BmGame/Localization; the game plays the INT voices for those without their own)."""
+        loc = _iglob_one(self.root, "BmGame", "Localization")
+        texts = [d.upper() for d in os.listdir(loc) if os.path.isdir(os.path.join(loc, d))] if loc else []
+        return sorted(set(self.languages) | set(texts))
+
     def language(self):
-        """Speech language the game is set to (falls back to INT, then the first available)."""
+        """The language the game is set to (voices or texts only, e.g. JPN; `voice_archive` gives its speech
+        archive); falls back to INT, then the first voice language."""
         for d in self.config_dirs():
             for f in ("UserEngine.ini", "BmEngine.ini"):
                 p = os.path.join(d, f)
@@ -163,7 +179,7 @@ class Game:
                 raw = open(p, "rb").read()
                 txt = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("latin-1")
                 m = re.search(r"^\s*Language\s*=\s*(\w+)", txt, re.M | re.I)
-                if m and m.group(1).upper() in self.archives:
+                if m and m.group(1).upper() in self.all_languages():
                     return m.group(1).upper()
         if "INT" in self.archives:
             return "INT"

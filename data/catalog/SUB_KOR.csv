@@ -8138,7 +8138,7 @@ Speech_TAPE_JOKER_5_16,0,아예 샤피를 미치게 만든 건 네가 아니라�
 Speech_TAPE_JOKER_5_17,0,고맙네.,4,w,INT:3F21770A:5
 Speech_TAPE_JOKER_5_18,0,"자, 네 과거를 사람들에게 알리고 싶지 않다면 남의 과거를 캐묻고 다니는 일은 그만둬.",48,w,INT:3F21770A:12
 Speech_TAPE_JOKER_5_19,0,의사를 하나 더 보내줘. 다른 의사의 진단도 받아보고 싶군.,33,w,INT:3F21770A:0
-Speech_TAPE_J_Answer_1_00,0,"í•œ í†µì�˜ ë¶€ìž,ì¤‘ ì „í™”ê°€ ìžˆìŠµë‹ˆë‹¤.",44,a,
+Speech_TAPE_J_Answer_1_00,0,"í•œ í†µì˜ ë¶€ìž,ì¤‘ ì „í™”ê°€ ìžˆìŠµë‹ˆë‹¤.",44,a,
 Speech_TAPE_J_Answer_1_CHAR_JOKER_First_answer_01,0,왜 진작에 이 생각을 못 했을까? 세상에 둘도 없는 최고의 친구와 직통 회선을 연결하는 거 말야.,54,w,INT:4709E5BE:0
 Speech_TAPE_J_Answer_1_CHAR_JOKER_First_answer_02,0,생각해 봐. 심심하면 언제든 통화 할 수 있어. 우리 사인 한층 각별해지고 있지. 이젠 이메일을 주고받거나 낭만적인 저녁 식사를 하는 일만 남았어.,82,w,INT:4709E5BE:1
 Speech_TAPE_J_Answer_2_01,0,한 통의 부재중 전화가 있습니다.,18,w,INT:4709E5BD:1

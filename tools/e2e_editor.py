@@ -5,6 +5,8 @@
 3. start the game under cdb + speaker loopback: the probe must be heard, no crash, setup parsed;
 4. press Revert (EditorPanel.revert) and check the WAD + pack index are byte-identical to before;
 5. also apply/revert a speech line in place and check byte identity.
+Uses the user's settings and originals store (an interrupted run shows up in `ackit status`); the settings file
+is never written.
 
     python tools/e2e_editor.py
 """
@@ -29,11 +31,15 @@ def sha(p):
 
 def main():
     from PySide6.QtWidgets import QApplication
+    from ackit import settings as settings_mod
     from app.mainwindow import MainWindow
     from app.workers import Runner
 
     app = QApplication([])
-    w = MainWindow(settings={"full_backup": True}, runner=Runner(sync=True))
+    # the user's settings (same game folder and originals store as `ackit status`), never saved: the window
+    # stores its settings on load and on close, which would overwrite the user's file with this test's ones
+    w = MainWindow(settings=dict(settings_mod.load(), full_backup=True), runner=Runner(sync=True))
+    w.save_settings = lambda: None
     w.confirm = lambda *a: True
     w.editor.confirm = lambda *a: True
     errors = []

@@ -53,21 +53,29 @@ def resample(x, rate, new_rate):
 
 
 def to_channels(x, channels):
-    """Up/down-mix. Mono is copied to every channel; extra channels get the average."""
+    """Up/down-mix. Up: mono is copied to every channel, other sources keep their channels and the new ones get
+    the average. Down: nothing is dropped - every channel goes into the mono sum, or the channels beyond the
+    kept ones (e.g. the centre and surrounds of 5.1) are added to every kept one at -3 dB (the standard
+    fold-down); a result louder than the source's peak is scaled back to it, so it does not clip."""
     x = _as2d(x)
     cur = x.shape[1]
     if cur == channels:
         return x
-    if channels == 1:
-        return x.mean(axis=1, keepdims=True)
     if cur == 1:
         return np.repeat(x, channels, axis=1)
-    out = np.empty((len(x), channels), dtype=np.float32)
-    keep = min(cur, channels)
-    out[:, :keep] = x[:, :keep]
-    if channels > keep:
-        out[:, keep:] = x.mean(axis=1, keepdims=True)
-    return out
+    if channels > cur:
+        out = np.empty((len(x), channels), dtype=np.float32)
+        out[:, :cur] = x
+        out[:, cur:] = x.mean(axis=1, keepdims=True)
+        return out
+    if channels == 1:
+        out = x.sum(axis=1, keepdims=True)
+    else:
+        out = x[:, :channels] + 0.7071 * x[:, channels:].sum(axis=1, keepdims=True)
+    peak_in, peak_out = float(np.max(np.abs(x), initial=0.0)), float(np.max(np.abs(out), initial=0.0))
+    if peak_out > peak_in > 0:
+        out = out * (peak_in / peak_out)
+    return out.astype(np.float32)
 
 
 def trim(x, rate, start=None, end=None):

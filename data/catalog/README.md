@@ -68,7 +68,7 @@ scans the game itself and applies the same rules (no checksums then; the bank sc
    to the lines, so a label then applies to the same recording in every language.
 3. Run `python tools/build_catalog.py` - it scans every archive and all soundbanks of the installed game (all
    languages present; ~5 minutes) and rewrites the CSVs, the location indexes, `characters.csv` and `index.json`.
-   It stops before writing anything if a sound differs from the current catalog (a modified game); after a game
+   It stops before writing anything if a sound or a subtitle differs from the current catalog (a modified game); after a game
    update run it with `--accept-changes`.
 4. Run `ackit verify --catalog` (no issues expected).
 New character labels need a display name in `ackit/classify.py: USER_LABELS` (otherwise the file name is used).

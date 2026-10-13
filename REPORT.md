@@ -41,8 +41,14 @@ editor Unheard City (mission 2).
   export/import with texts, changed-outside banner for sounds and texts.
 - **Safety**: every changed file (WAD, bank, package, localization file) is rebuilt from a verified original copy
   in the store + the edits applied now; reverting the last edit restores it byte-for-byte; files changed by
-  another tool or Steam are detected (whole-file SHA-1) and not overwritten without confirmation.
-- **Tests**: 135 automated tests (unit, synthetic game with packages/banks/dialogues/localization, a
+  another tool or Steam are detected (whole-file SHA-1) and not overwritten without confirmation (also when
+  installing a mod in the editor). The original copy is taken only from a file that matches the catalog
+  (another tool's or another originals store's change is a conflict; checked on all 1,447 files with sounds or
+  subtitles: no false alarm), and the editor does not switch stores while changes are applied. Writes are
+  serialized, so a sound and its subtitle applied at the same time both reach the package. **Revert all**
+  (editor and `ackit revert --all`) reverts sounds and texts; `ackit restore-backup` is the last resort for a
+  damaged store.
+- **Tests**: 148 automated tests (unit, synthetic game with packages/banks/dialogues/localization, a
   two-language game for the lines (incl. a recording also stored whole in a bank), the shipped catalog's cross-references, real-game read-only (every
   name of every language's catalog resolves to its own sound), offscreen GUI incl. list order, selection and
   loading overlays) pass. `ackit verify` PASS (incl.
@@ -60,7 +66,9 @@ editor Unheard City (mission 2).
 - **Package**: `dist/UnheardCity-3.2.3-windows-amd64.zip` (86 MB, catalogs included). With `PATH` reduced to
   the Windows folders the packaged exe passes its smoke test (in the game's language - Italian on the test PC:
   21,015 sounds loaded, encode + inject, 9,377 subtitles and 7,020 menu texts loaded, an in-memory sound decoded from a package) and the GUI starts and
-  quits cleanly. The installer is unchanged since mission 2 (install/upgrade/uninstall verified then).
+  quits cleanly. The installer is unchanged since mission 2 (install/upgrade/uninstall verified then); the
+  uninstaller now also counts text edits before offering to delete the user data (2026-10-13; that count was
+  tested, the full uninstall cycle was not run again).
 
 ## Unresolved / limitations
 - **Checked by a person in game** (2026-10-10), not automatically (nothing of this plays or shows on the title

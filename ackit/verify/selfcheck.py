@@ -65,7 +65,9 @@ def run(ws, sample=300, log=print):
                 if n >= sample // max(1, len(ws.game.archives)):
                     break
         log("%-4s layout %s, rebuilt %d/%d sample WEMs byte-identical" % (arch, "OK" if not probs else probs[:2], good, n))
-        ok &= not probs and good >= n - 2  # 4 looping music tracks are known exceptions
+        # known exceptions (docs/formats/wem.md): a few SFX WEMs (music seek tables and sample counts, 4-channel
+        # ambience with a loop chunk) and one INT speech WEM (avg-bytes/s field) are not reproduced byte-for-byte
+        ok &= not probs and good >= n - 2
     bank = [s for s in ws.catalog.sounds if s.archive == "BANK"]
     if bank:
         n = good = 0

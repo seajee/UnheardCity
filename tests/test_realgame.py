@@ -40,7 +40,7 @@ def test_stream_packs_noop_identical(real_game_dir):
 
 def test_builder_reproduces_game_wems(real_game_dir):
     g = Game(real_game_dir)
-    lang = g.language()
+    lang = g.voice_archive(g.language())
     w = Wad(g.wad(lang))
     rnd = random.Random(5)
     n = 0

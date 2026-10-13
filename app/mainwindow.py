@@ -39,8 +39,7 @@ def editor_languages(game, language=None):
     """(language, voices): the selected language (default: the game's) and the speech archive used for it
     (the language itself, or INT for languages the game has no voices for)."""
     lang = (language or game.language() or "INT").upper()
-    voices = lang if lang in game.languages else ("INT" if "INT" in game.languages else game.languages[0])
-    return lang, voices
+    return lang, game.voice_archive(lang)
 
 
 class MainWindow(QMainWindow):
@@ -100,7 +99,7 @@ class MainWindow(QMainWindow):
         tb.addWidget(self.lbl_voices)
         tb.addSeparator()
         self.act_revert_all = tb.addAction(icons.icon("revert"), "Revert all", self.revert_all)
-        self.act_revert_all.setToolTip("Put every original sound back")
+        self.act_revert_all.setToolTip("Put every original sound and text back (all languages)")
         tb.addAction(icons.icon("export"), "Export mod…", self.export_mod_dialog)
         tb.addAction(icons.icon("import"), "Import mod…", self.import_mod_dialog)
         tb.addSeparator()
@@ -528,35 +527,52 @@ class MainWindow(QMainWindow):
                          "Reverted %d sound(s)." % len(sounds))
 
     def revert_all(self):
+        """Every change of this store: sounds, subtitles and menu texts (every language)."""
         if not self.ws:
             return
-        n = len(self.ws.store.entries)
-        if not n:
-            self.inform("Revert all", "All sounds are already original.")
+        n, t = len(self.ws.store.entries), len(self.ws.texts.records())
+        if not n and not t:
+            self.inform("Revert all", "All sounds and texts are already original.")
             return
-        if not self.confirm("Revert all", "Put the original back for all %d changed sound(s)?" % n):
+        if not self.confirm("Revert all", "Put the original back for all %d changed sound(s) and %d changed "
+                                          "text(s)?" % (n, t)):
             return
-        self._run_change("Reverting everything…", lambda job: self.ws.revert_all(job.report),
-                         "All sounds are original again.")
 
-    def _run_change(self, busy, fn, ok_msg):
+        def work(job):
+            self.ws.revert_all(job.report)
+            self.ws.texts.revert_all(job.report)
+        self._run_change("Reverting everything…", work, "All sounds and texts are original again.")
+
+    def _run_change(self, busy, fn, ok_msg, ask_force=False):
+        """Run a change as a background job. ask_force: fn(job, force); when files were changed outside this
+        tool, ask the user and run it again with force=True."""
         self.statusBar().showMessage(busy)
         self.spinner.show()
 
         def done(_):
             self.spinner.hide()
             self.statusBar().showMessage(ok_msg, 8000)
-            self._after_change()
-            self._texts_changed()
-            if self.editor.sound:
-                self.editor.set_sound(self.editor.sound)
+            self._refresh_after_change()
             self.check_problems()
 
         def failed(e, tb):
             self.spinner.hide()
+            if self.ws:
+                self._refresh_after_change()          # part of the change may have been written
+            if ask_force and isinstance(e, (W.ConflictError, TextConflictError)):
+                if self.confirm("Changed outside this tool", "%s\n\nOverwrite them?" % e):
+                    self._run_change(busy, lambda job: fn(job, True), ok_msg)
+                return
             self.inform("Error", str(e))
 
-        self.runner.start(fn, done, failed, lambda m: self.statusBar().showMessage(m))
+        self.runner.start((lambda job: fn(job, False)) if ask_force else fn, done, failed,
+                          lambda m: self.statusBar().showMessage(m))
+
+    def _refresh_after_change(self):
+        self._after_change()
+        self._texts_changed()
+        if self.editor.sound:
+            self.editor.set_sound(self.editor.sound)
 
     # --- changed underneath -----------------------------------------------------------------------
     def check_problems(self):
@@ -628,12 +644,8 @@ class MainWindow(QMainWindow):
     def forget_problems(self):
         if not self.confirm("Forget", "Stop tracking these changes? The current game files are kept as they are."):
             return
-        for s, _ in getattr(self, "problems", []):
-            self.ws.store.forget(s.key)
-        for k, _ in getattr(self, "text_problems", []):
-            self.ws.texts.records().pop(k, None)
-        self.ws.store.save()
-        self.ws.store.gc()
+        self.ws.forget([s.key for s, _ in getattr(self, "problems", [])],
+                       [k for k, _ in getattr(self, "text_problems", [])])
         self.banner.hide()
         self._after_change()
 
@@ -680,25 +692,22 @@ class MainWindow(QMainWindow):
         if dlg and dlg.exec() != QDialog.DialogCode.Accepted:
             return
         ws = self.ws
+        prepared = []
 
-        def work(job):
-            prepare_import(ws, path, items, progress=job.report)
+        def work(job, force):
+            if not prepared:                      # encode once (a confirmed overwrite runs this again)
+                prepare_import(ws, path, items, progress=job.report)
+                prepared.append(True)
             source = {"source": "mod:" + os.path.basename(path)}
             changes = [(im.sound, im.wem, source) for im in items if im.wem]
             if changes:
-                try:
-                    ws.apply(changes, progress=job.report)
-                except W.ConflictError:
-                    ws.apply(changes, force=True, progress=job.report)
+                ws.apply(changes, force=force, progress=job.report)
             texts = {k: v for k, v, problem in match_texts(ws, man) if not problem}
             if texts:
-                try:
-                    ws.texts.apply(texts, progress=job.report, meta=source)
-                except TextConflictError:
-                    ws.texts.apply(texts, force=True, progress=job.report, meta=source)
+                ws.texts.apply(texts, force=force, progress=job.report, meta=source)
             return len(changes) + len(texts)
 
-        self._run_change("Installing mod…", work, "Installed %s" % os.path.basename(path))
+        self._run_change("Installing mod…", work, "Installed %s" % os.path.basename(path), ask_force=True)
 
     # --- settings ---------------------------------------------------------------------------------
     def settings_dialog(self):
@@ -706,7 +715,16 @@ class MainWindow(QMainWindow):
         if dlg.exec() != QDialog.DialogCode.Accepted:
             return
         old = dict(self.settings)
-        self.settings.update(dlg.values())
+        new = dlg.values()
+        if self.ws and (new.get("store_root") or None) != (old.get("store_root") or None) and (
+                self.ws.store.entries or self.ws.texts.records()):
+            # the changes are recorded in the current store only; another store would take the modified files
+            # as originals (and could not revert these changes)
+            self.inform("Settings", "The originals store keeps the originals of the changes you have applied. "
+                                    "Use Revert all before choosing another store folder; the store was not "
+                                    "changed.")
+            new["store_root"] = old.get("store_root")
+        self.settings.update(new)
         self.save_settings()
         self._apply_output_device()
         self.sidebar.configure(self.settings)

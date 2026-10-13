@@ -240,6 +240,16 @@ def catalog_claims(cat):
     west = [enc[L]["w"] for L in langs if L not in ("RUS", "JPN", "KOR", "POL")]
     claim("docs/formats/subtitles.md", "%d %% of POL are UTF-16; the other languages have %s UTF-16 strings each"
           % (pol, rng(west)))
+    utf8 = []                                  # cp1252 strings whose bytes are UTF-8 text (the game's data)
+    for L, t in sorted(texts.items()):
+        for s in t:
+            if s.enc == "a":
+                u = subtitles._encode_cp1252(s.text).decode("utf-8", "replace")
+                multi = sum(1 for c in u if ord(c) > 0x7F and c != "\ufffd")     # valid multi-byte characters
+                if multi and u.count("\ufffd") <= multi // 4:                     # (one corrupt byte tolerated)
+                    utf8.append((L, s.speech))
+    claim("docs/formats/subtitles.md", "%d cp1252 strings hold UTF-8 bytes instead (the same line in %s: `%s`"
+          % (len(utf8), ", ".join(L for L, _ in utf8), "`, `".join(sorted({sp for _, sp in utf8}))))
     with gzip.open(os.path.join(cat, subtitles.LOCATIONS), "rt", newline="") as f:
         sublocs = sum(1 for _ in csv.DictReader(f))
     claim("REPORT.md", "Edited in place in every copy (%s copies)" % n(sublocs))
@@ -505,6 +515,21 @@ def wem_claims():
           % (n(total - len(bad)), n(total), exceptions))
 
 
+def originality_claims(game):
+    """Workspace.unoriginal_files on every file with sounds or subtitles of the (original) game: no false alarm."""
+    import tempfile
+    from ackit import subtitles
+    from ackit.workspace import Workspace
+    with tempfile.TemporaryDirectory() as td:
+        ws = Workspace(game, store_root=td, archives=[game.voice_archive("INT"), "SFX", "BANK"])
+        rels = {l.file for ls in ws.catalog.locations.values() for l in ls}
+        rels |= {l.file for ls in subtitles.read_locations(os.path.join(catalog_dir(), subtitles.LOCATIONS)).values()
+                 for l in ls}
+        bad = ws.unoriginal_files([ws.bank_path(r) for r in rels])
+    claim("REPORT.md", "checked on all %s files with sounds or subtitles: %s" % (
+        n(len(rels)), "no false alarm" if not bad else "%d false alarms" % len(bad)), "Workspace.unoriginal_files")
+
+
 def test_claims():
     import subprocess
     out = subprocess.run([sys.executable, "-m", "pytest", "--collect-only", "-q", "-p", "no:cacheprovider"],
@@ -535,6 +560,7 @@ def main():
         if not game:
             raise SystemExit("--scan needs the game")
         scan_claims(game)
+        originality_claims(game)
     if a.wems:
         if not game:
             raise SystemExit("--wems needs the game")

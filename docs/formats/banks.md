@@ -57,7 +57,7 @@ WAD sounds have such heads (2,101 copies); replacing one of them must rewrite th
 story lines) are
 also stored **whole** in banks: an in-memory source with the WAD recording's own media ID, byte-identical to
 the WAD WEM (84 copies). They are handled like heads: part of the WAD line, written and reverted with it, not
-sounds of their own (`catalog._whole_recordings`). Heads and whole copies together: 445 recordings, 2,185
+sounds of their own (`catalog.whole_recordings`). Heads and whole copies together: 445 recordings, 2,185
 copies (`BANK_locations.csv.gz` kind `p`).
 
 ## Localized banks

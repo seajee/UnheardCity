@@ -64,6 +64,21 @@ def parse(raw, lang, fname):
     return out
 
 
+def encoding(raw):
+    """Encoding of a file's bytes: 'utf-16', 'utf-8' or 'cp1252'."""
+    return "utf-16" if raw[:2] == b"\xff\xfe" else "utf-8" if raw[:3] == b"\xef\xbb\xbf" else "cp1252"
+
+
+def check_value(value, enc, fname):
+    """Raise TextError if `value` cannot be written into a file of encoding `enc` (what `write` refuses)."""
+    if "\r" in value or "\n" in value:
+        raise TextError("a menu text cannot contain line breaks (use the game's own markers, e.g. \\n)")
+    try:
+        _encode(value, enc)
+    except UnicodeEncodeError:
+        raise TextError("%s is stored as %s and cannot hold these characters" % (fname, enc)) from None
+
+
 def write(raw, lang, fname, values):
     """New file bytes with {entry key: new value} applied (keys not in the file raise TextError)."""
     text, enc = _decode(raw)
@@ -73,8 +88,7 @@ def write(raw, lang, fname, values):
         e = by_key.get(key)
         if e is None:
             raise TextError("no text %s in %s" % (key, fname))
-        if "\r" in value or "\n" in value:
-            raise TextError("a menu text cannot contain line breaks (use the game's own markers, e.g. \\n)")
+        check_value(value, enc, fname)
         line = lines[e.line]
         end = line[len(line.rstrip("\r\n")):]
         head = line[:line.index("=") + 1]

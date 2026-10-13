@@ -4,10 +4,12 @@ in the .upk packages (docs/formats/banks.md, upk.md). Catalog archive `BANK`, ta
 A media ID can be stored many times (the same bank copied into several packages, or several banks
 holding the same media). The location index (data/catalog/BANK_locations.csv.gz) lists every copy:
   media, file (relative to CookedPCConsole, '/'-separated), offset (in the *uncompressed* file), size, kind
-kind 'm' = an in-memory sound, 'p' = the in-memory head of a streamed WAD sound (prefetch); for 'p' rows
-`sound` is the WAD sound's key (e.g. ITA:2B14E472:3): speech lines have per-language media IDs and heads.
-Replacements are written in place into every copy (<= original size, zero-padded), so bank and package
-layouts never change.
+kind 'm' = an in-memory sound, 'p' = a bank copy of a streamed WAD recording (the in-memory head of a prefetched
+sound, or a whole copy with the same media ID); for 'p' rows `sound` is the WAD sound's key (e.g. ITA:2B14E472:3):
+speech lines have per-language media IDs and heads.
+Replacements are written in place into every copy, no larger than the smallest; a whole in-memory WEM fills its
+slot exactly (wem.fill: the game plays a zero-padded one as silence), a head gets the start of the new
+recording. So bank and package layouts never change.
 """
 import csv
 import gzip
@@ -157,7 +159,7 @@ class Scan:
         self.actions = {}                    # id -> target id
         self.sound_media = defaultdict(set)  # sound object id -> media ids
         self.prefetch = set()                # media ids whose bank copies belong to a WAD recording (prefetch
-                                             # heads; whole recordings: catalog._whole_recordings)
+                                             # heads; whole recordings: catalog.whole_recordings)
         self.lang_media = defaultdict(set)   # language -> media ids named by Sound objects of that language's banks
         # BKPK tables: WAD entry id -> {language: {media id: (offset in entry, size)}}. A table belongs to the
         # language its localized AkBank export declares ('' = outside such an export). The same media ID can be

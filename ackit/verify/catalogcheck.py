@@ -399,8 +399,9 @@ def check_speakers(rep, rows, col):
 def check_menu(rep, game):
     """Menu texts: the same keys in every language (facts; differences are the game's own)."""
     from .. import loctext
-    root = os.path.join(game.root, "BmGame", "Localization")
-    if not os.path.isdir(root):
+    from ..texts import _find_dir
+    root = _find_dir(game.root, "BmGame", "Localization")       # case-insensitive (Linux)
+    if not root:
         return
     keys = {}
     for lang in loctext.languages(root):
@@ -443,7 +444,7 @@ def run(game, archives=None, quick=False, log=print, progress=None):
         check_subtitle_lines(rep, rows_all)
         check_speakers(rep, rows_all, col)
         check_menu(rep, game)
-    characters = load_characters(lang=game.language())
+    characters = load_characters(lang=game.voice_archive(game.language()))
     known = {n.lower() for s in cat.sounds for n in s.names()}
     # speaker names are the same in every language; only meaningful for the build the lists were made for
     if any(a in game.languages and is_shipped(game, a) for a in archives):

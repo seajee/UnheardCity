@@ -104,9 +104,14 @@ def running_game_pids():
     return [int(m.group(1)) for m in re.finditer(r'"BatmanAC\.exe","(\d+)"', out)]
 
 
-def kill_game():
+def kill_game(timeout=20):
+    """Kill the game and wait until it has exited: it keeps the WADs and packages open until then, so a revert
+    right after taskkill would find them locked."""
     for pid in running_game_pids():
         subprocess.run(["taskkill", "/F", "/PID", str(pid)], capture_output=True)
+    t0 = time.time()
+    while running_game_pids() and time.time() - t0 < timeout:
+        time.sleep(0.25)
 
 
 def launch_game(exe, extra_args=()):

@@ -41,7 +41,7 @@ def export_mod(ws, path, keys, name="", author="", description="", texts=()):
             e = ws.store.get(key)
             if not e or not e.get("applied"):
                 raise ValueError("%s is not modified" % key)
-            s = ws.catalog.by_key.get(key)
+            s = ws.sound_for_key(key)               # also a change made in another language (its name and line)
             wem = ws.store.get_blob(e["applied"])
             x, sr = audio.decode_wem(wem)
             buf = io.BytesIO()

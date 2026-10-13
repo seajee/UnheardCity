@@ -14,10 +14,14 @@ $Data = @((Join-Path $env:APPDATA "UnheardCity"), (Join-Path $env:LOCALAPPDATA "
 function Say($msg) { if (-not $Quiet) { Write-Host $msg } }
 
 function Modified-Count {
-    # sounds still changed in the game, according to the originals stores
+    # sounds and texts (subtitles, menu text) still changed in the game, according to the originals stores
     $n = 0
     Get-ChildItem -Path (Join-Path $Data[0] "stores\*\store.json") -ErrorAction SilentlyContinue | ForEach-Object {
-        try { $n += @((Get-Content -Raw -LiteralPath $_.FullName | ConvertFrom-Json).entries.PSObject.Properties).Count } catch {}
+        try {
+            $s = Get-Content -Raw -LiteralPath $_.FullName | ConvertFrom-Json
+            $n += @($s.entries.PSObject.Properties).Count
+            if ($s.texts) { $n += @($s.texts.PSObject.Properties).Count }
+        } catch {}
     }
     return $n
 }
@@ -26,8 +30,8 @@ try {
     if (Get-Process -Name "UnheardCity" -ErrorAction SilentlyContinue) { throw "$Name is running. Close it first." }
     $mods = Modified-Count
     if ($mods -gt 0 -and -not $Quiet) {
-        Write-Host "$mods sound(s) are still modified in the game. To restore the originals, open $Name and use"
-        Write-Host "'Revert all' BEFORE uninstalling (your originals store is kept either way)."
+        Write-Host "$mods sound(s) or text(s) are still modified in the game. To restore the originals, open $Name and"
+        Write-Host "use 'Revert all' BEFORE uninstalling (your originals store is kept either way)."
         if ((Read-Host "Uninstall anyway? [y/N]") -notmatch '^(y|yes)$') { exit 1 }
     }
     if (-not $Quiet -and -not $RemoveUserData -and $mods -eq 0 -and (Test-Path $Data[0])) {

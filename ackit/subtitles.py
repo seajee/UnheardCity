@@ -36,12 +36,33 @@ class SubtitleError(ValueError):
     pass
 
 
+# Windows-1252 as Windows itself maps it: the 5 bytes Python's cp1252 leaves undefined stand for the same code
+# points (U+0081 ...). One line is UTF-8 bytes in a cp1252 FString in 4 languages (Speech_TAPE_J_Answer_1_00,
+# docs/formats/subtitles.md); the RUS and KOR ones contain such bytes. Read and written back losslessly, as stored.
+_CP1252_UNDEFINED = frozenset((0x81, 0x8D, 0x8F, 0x90, 0x9D))
+
+
+def _decode_cp1252(raw):
+    try:
+        return raw.decode("cp1252")
+    except UnicodeDecodeError:
+        return "".join(chr(x) if x in _CP1252_UNDEFINED else bytes([x]).decode("cp1252") for x in raw)
+
+
+def _encode_cp1252(text):
+    """UnicodeEncodeError for a character that is not in Windows-1252."""
+    try:
+        return text.encode("cp1252")
+    except UnicodeEncodeError:
+        return b"".join(bytes([ord(c)]) if ord(c) in _CP1252_UNDEFINED else c.encode("cp1252") for c in text)
+
+
 def read_fstring(b, o):
     """-> (text, end offset, enc)"""
     n = struct.unpack_from("<i", b, o)[0]
     if n >= 0:
         raw = bytes(b[o + 4:o + 4 + n])
-        return raw.split(b"\0", 1)[0].decode("cp1252", "replace"), o + 4 + n, "a"
+        return _decode_cp1252(raw.split(b"\0", 1)[0]), o + 4 + n, "a"
     raw = bytes(b[o + 4:o + 4 - 2 * n])
     return raw.decode("utf-16-le", "replace").split("\0", 1)[0], o + 4 - 2 * n, "w"
 
@@ -53,7 +74,7 @@ def encode_fstring(text, size, enc):
         raise SubtitleError("the text must not contain NUL characters")
     if enc == "a":
         try:
-            raw = text.encode("cp1252")
+            raw = _encode_cp1252(text)
         except UnicodeEncodeError:
             raise SubtitleError("this subtitle is stored as Western European (Windows-1252) text; '%s' cannot be "
                                 "written"
@@ -72,7 +93,7 @@ def encode_fstring(text, size, enc):
 
 def _cp1252(c):
     try:
-        c.encode("cp1252")
+        _encode_cp1252(c)
         return True
     except UnicodeEncodeError:
         return False

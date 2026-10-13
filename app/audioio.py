@@ -163,7 +163,8 @@ class Recorder(QObject):
         self.chunks = []
         self.rate = 48000
         self.channels = 1
-        self.fmt_float = False
+        self.sample = "<i2"            # numpy type of the device's samples
+        self._rest = b""               # bytes of an incomplete frame, completed by the next read
         self._sim = None
 
     def set_device(self, device):
@@ -173,7 +174,7 @@ class Recorder(QObject):
         return self.source is not None or self._sim is not None
 
     def start(self):
-        self.chunks = []
+        self.chunks, self._rest = [], b""
         dev = self.device if (self.device is not None and not self.device.isNull()) else (
             QMediaDevices.defaultAudioInput() if audio_enabled() else None)
         if dev is None or dev.isNull():
@@ -186,7 +187,8 @@ class Recorder(QObject):
         if not dev.isFormatSupported(fmt):
             fmt = dev.preferredFormat()
         self.rate, self.channels = fmt.sampleRate(), fmt.channelCount()
-        self.fmt_float = fmt.sampleFormat() == QAudioFormat.SampleFormat.Float
+        F = QAudioFormat.SampleFormat
+        self.sample = {F.Float: "<f4", F.Int32: "<i4", F.UInt8: "u1"}.get(fmt.sampleFormat(), "<i2")
         self.source = QAudioSource(dev, fmt, self)
         self.io = self.source.start()
         if self.io is None:
@@ -202,13 +204,20 @@ class Recorder(QObject):
         self._ingest(bytes(self.io.readAll()))
 
     def _ingest(self, raw):
+        raw = self._rest + raw
+        frame = np.dtype(self.sample).itemsize * self.channels
+        n = len(raw) // frame * frame
+        raw, self._rest = raw[:n], raw[n:]
         if not raw:
             return
-        if self.fmt_float:
-            x = np.frombuffer(raw, dtype="<f4")
-        else:
-            x = np.frombuffer(raw[: len(raw) // 2 * 2], dtype="<i2").astype(np.float32) / 32768.0
-        x = x[: len(x) // self.channels * self.channels].reshape(-1, self.channels)
+        x = np.frombuffer(raw, dtype=self.sample)
+        if self.sample == "<i2":
+            x = x.astype(np.float32) / 32768.0
+        elif self.sample == "<i4":
+            x = (x / 2147483648.0).astype(np.float32)
+        elif self.sample == "u1":
+            x = (x.astype(np.float32) - 128.0) / 128.0
+        x = x.reshape(-1, self.channels)
         self.chunks.append(x)
         self.level.emit(float(np.max(np.abs(x))) if len(x) else 0.0)
         self.elapsed.emit(sum(len(c) for c in self.chunks) / float(self.rate))
@@ -216,8 +225,8 @@ class Recorder(QObject):
     # simulated input (tests / no microphone) ----------------------------------------------------
     def start_simulated(self, x, rate, realtime=True):
         """Feed `x` as if it came from a microphone (20 ms blocks)."""
-        self.chunks = []
-        self.rate, self.channels, self.fmt_float = rate, x.shape[1], True
+        self.chunks, self._rest = [], b""
+        self.rate, self.channels, self.sample = rate, x.shape[1], "<f4"
         blocks = [x[i:i + rate // 50] for i in range(0, len(x), rate // 50)]
         if not realtime:
             for b in blocks:

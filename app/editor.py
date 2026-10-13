@@ -100,7 +100,9 @@ class EditorPanel(QWidget):
         gl.setVerticalSpacing(4)
         self.wf_orig = self._wave("orig")
         self.wf_inst = self._wave("inst")
-        self.b_play_orig = self._btn("Original", "play", lambda: self.play("orig"), "Play the original (Space)", icons.STEEL)
+        self.b_play_orig = self._btn("Original", "play", lambda: self.play("orig"),
+                                     "Play the original (double-click the row; Space until a replacement is loaded)",
+                                     icons.STEEL)
         self.b_play_inst = self._btn("Installed", "play", lambda: self.play("inst"), "Play what the game has now", "#8f4a4e")
         self.b_stop = self._btn("Stop", "stop", self.stop, "Stop (Esc)")
         # playback options next to the volume: icons with tooltips

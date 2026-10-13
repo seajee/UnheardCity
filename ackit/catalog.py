@@ -1,10 +1,10 @@
-"""Index of every sound in the game's WAD archives, with names, categories and characters
-(sounds stored inside soundbanks are not indexed yet: docs/formats/banks.md).
+"""Index of every sound of the game, with names, categories and characters: the WAD archives (one per voice
+language, SFX) and the in-memory sounds stored inside soundbanks (archive BANK, docs/formats/banks.md).
 
 Sources, in order:
-  1. data/catalog/<ARCHIVE>.csv  -- shipped catalog (instant) when the WAD fingerprint matches;
-  2. otherwise a header scan of the WAD (a few seconds, cached in the user cache), classified with
-     `classify` and labelled with data/catalog/characters.csv (speaker per sound name).
+  1. data/catalog/<ARCHIVE>.csv  -- shipped catalog (instant) when the game's fingerprint matches;
+  2. otherwise a scan of the game (WAD headers: seconds; banks: minutes; cached in the user cache), classified
+     with `classify` and labelled with data/catalog/characters.csv (speaker per sound name).
 Names come from the game: a WAD entry ID is the Wwise ID (FNV-1) of a soundbank listed in the game's
 CookedPCConsole/CookedBanks.txt (`bank_names`); an entry with one WEM is NAME
 (alias NAME_1), entries with n variations are NAME_1..NAME_n (alias NAME#i); stream-pack media are
@@ -517,14 +517,16 @@ class Catalog:
     def __init__(self, game, archives=None, progress=None):
         self.game = game
         avail = available_archives(game)
-        self.archives = archives or [a for a in (game.language(), "SFX", banks.ARCHIVE) if a in avail]
+        self.archives = archives or [a for a in (game.voice_archive(game.language()), "SFX", banks.ARCHIVE) if a in avail]
         self.sounds = []
         self.locations = {}          # BANK media id -> [Location]
         self.heads = {}              # WAD sound key -> [Location] of its prefetch heads
+        self.bank_sha1 = {}          # BANK media id -> original checksum ('' if unknown), every language
         bank_sounds_ = []
         if banks.ARCHIVE in avail:
             # always loaded: speech lines may have prefetch heads that must be written with them
             bank_sounds_, self.locations = load_banks(game, progress)
+            self.bank_sha1 = {int(s.target, 16): s.sha1 for s in bank_sounds_}
             for ls in self.locations.values():
                 for l in ls:
                     if l.kind == banks.PREFETCH_HEAD and l.sound:

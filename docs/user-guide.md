@@ -58,8 +58,9 @@ the same line and are changed and reverted together.
 
 ## Listen
 The editor under the list shows the selected sound in three columns side by side (drag the dividers to
-resize them): **Listen**, **Replace** and **Subtitle**. Select a row and press **Space** (or double-click) to
-play the original. Each column ends with its own buttons on one line. In **Listen**:
+resize them): **Listen**, **Replace** and **Subtitle**. Select a row and press **Space** to play the original
+(once a replacement is loaded, Space plays the replacement; Space again stops), or double-click it. Each column
+ends with its own buttons on one line. In **Listen**:
 - **Original** / **Installed** play the game's original and what is currently in the game; **Stop** (Esc).
   Click on a waveform to play from that point.
 - Above them: **A/B** (switch between the original and your replacement at the same position, to compare),
@@ -82,14 +83,22 @@ than the original, since the game may cut it off.
 
 ## Undo
 - **Revert** in the editor puts that sound back exactly.
-- Right-click rows → **Revert selected**; toolbar **Revert all** puts every original back.
+- Right-click rows → **Revert selected**; toolbar **Revert all** puts every original back: all sounds,
+  subtitles and menu texts you changed, in every language.
 - Originals are kept in your user data folder (`%APPDATA%\UnheardCity` on Windows,
   `~/.local/share/unheardcity` on Linux), so reverting works after updating or reinstalling the app too.
   Uninstalling keeps this folder; use **Revert all** before uninstalling if you want the game back to original.
   Before the first change to a game file, a full copy of it is kept there too: optional for the WAD archives
-  (Settings), always for soundbanks, packages and text files (they are rebuilt from that copy).
+  (Settings), always for soundbanks, packages and text files (they are rebuilt from that copy). Only files the
+  game ships unchanged are copied; a file another tool (or another originals store) has changed is reported as
+  *changed outside this tool* first.
+- The originals of your changes are only in the store that made them, so the store folder (Settings) cannot be
+  changed while changes are applied: use **Revert all** first.
 - If Steam "Verify integrity of game files" or an update undoes your changes, a bar offers **Re-apply my
   changes** or **Forget them**. Do not use "verify" to undo mods; use Revert all.
+- If the store folder itself is damaged, the full copies can still be put back with the command-line toolkit
+  that Unheard City is built on (`ackit restore-backup`, see the project README; not part of the editor
+  download).
 
 ## Subtitles
 The **Subtitles** tab lists the subtitle of every speech line in the selected language (see *Language*).
@@ -123,6 +132,7 @@ Click the **★** column to mark favorites. These are stored in your user data f
 - **Export mod…**: choose which changed sounds and texts to include and save a `.acmod` file (the exact game
   data plus the audio, so it also works for another language whose original has a different size).
 - **Import mod…**: shows which sounds match this game, then installs them. You can revert them like any change.
+  If a sound or text the mod replaces was changed outside the editor, you are asked before it is overwritten.
 - Changed subtitles and menu texts are exported and imported with the sounds (listed as *Text*); a text stays
   in its language (a French subtitle edit changes the French subtitle).
 - In another language, voice lines are matched by the game's own identity of the line, so the same line is
@@ -131,7 +141,8 @@ Click the **★** column to mark favorites. These are stored in your user data f
 
 ## Settings
 ![Settings](img/settings.png)
-Game folder, where originals are kept, the full-backup option and the playback device. The recording device
+Game folder, where originals are kept (changeable only while nothing is modified), the full-backup option and
+the playback device. The recording device
 is chosen next to the Record button. **Background**: show or hide the Arkham City wallpaper behind the filter
 panel; **Background strength**: how visible it is (10 % by default).
 The editor panel opens tall enough to show all its controls; drag the divider above it to change that.

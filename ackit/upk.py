@@ -8,6 +8,7 @@ Patching rewrites only the blocks that contain changed bytes (stored as one LZO 
 lzo.compress_stored) and moves the chunks after them; every other byte of the file stays identical.
 """
 import struct
+import threading
 from collections import OrderedDict, namedtuple
 
 from . import lzo
@@ -41,6 +42,7 @@ class Package:
             self.file_size = f.seek(0, 2)
         self._cache = OrderedDict()
         self._cache_n = cache_blocks
+        self._lock = threading.Lock()
 
     # summary -----------------------------------------------------------------------------------
     def _parse_summary(self, b, f):
@@ -157,9 +159,11 @@ class Package:
 
     # reading -----------------------------------------------------------------------------------
     def _block(self, i, f=None):
-        if i in self._cache:
-            self._cache.move_to_end(i)
-            return self._cache[i]
+        with self._lock:                        # the editor reads one package from several background jobs
+            data = self._cache.get(i)
+            if data is not None:
+                self._cache.move_to_end(i)
+                return data
         bl = self.blocks[i]
         own = f is None
         f = f or open(self.path, "rb")
@@ -169,9 +173,10 @@ class Package:
         finally:
             if own:
                 f.close()
-        self._cache[i] = data
-        if len(self._cache) > self._cache_n:
-            self._cache.popitem(last=False)
+        with self._lock:
+            self._cache[i] = data
+            if len(self._cache) > self._cache_n:
+                self._cache.popitem(last=False)
         return data
 
     def _block_index(self, off):

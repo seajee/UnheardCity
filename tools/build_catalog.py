@@ -12,7 +12,8 @@ Outputs
   data/catalog/SUB_locations.csv.gz    every stored copy of each subtitle string
   data/catalog/index.json       fingerprints the CSVs were built from + counts
 Run it only on clean game files (`ackit status` must say nothing is modified). It stops before writing
-anything if a sound differs from the current catalog (a modified game); after a game update use --accept-changes.
+anything if a sound or a subtitle differs from the current catalog (a modified game); after a game update use
+--accept-changes. (Menu text has no catalog.)
 """
 import argparse
 import collections
@@ -88,9 +89,16 @@ def build_characters(game, src_root, final):
     return rows, unmatched, ambiguous, skipped
 
 
-def changed_since_catalog(game, out_dir, bank_snd):
-    """Keys whose original checksum in the existing catalog differs from the game files now."""
+def changed_since_catalog(game, out_dir, bank_snd, texts=None):
+    """Keys whose original in the existing catalog differs from the game files now: sounds (checksums) and
+    subtitles (texts: {lang: [SubLine]} scanned now)."""
     out = []
+    for lang, rows in (texts or {}).items():
+        p = os.path.join(out_dir, "SUB_%s.csv" % lang)
+        if os.path.exists(p):
+            old = {(s.speech, s.line): s.text for s in subtitles.read_texts(p, lang)}
+            out += [subtitles.key(lang, s.speech, s.line) for s in rows
+                    if (s.speech, s.line) in old and old[(s.speech, s.line)] != s.text]
     for arch, path in game.archives.items():
         p = os.path.join(out_dir, "%s.csv" % arch)
         if not os.path.exists(p):
@@ -133,11 +141,12 @@ def main():
     for k, d in lines.issues[:10]:
         print("  issue:", k, d)
 
-    # safety: the catalog records ORIGINAL bytes. A sound that differs from the current catalog means a modified
-    # game (an applied change, another tool) unless the game itself was updated -> stop before writing anything.
-    changed = changed_since_catalog(game, out_dir, bank_snd)
+    # safety: the catalog records ORIGINAL bytes and texts. A sound or subtitle that differs from the current
+    # catalog means a modified game (an applied change, another tool) unless the game itself was updated -> stop
+    # before writing anything.
+    changed = changed_since_catalog(game, out_dir, bank_snd, texts)
     if changed and not a.accept_changes:
-        print("STOP: %d sound(s) differ from the current catalog, e.g. %s." % (len(changed), changed[:5]))
+        print("STOP: %d sound(s) or subtitle(s) differ from the current catalog, e.g. %s." % (len(changed), changed[:5]))
         print("Revert all changes (ackit status / ackit revert --all) and run again; after a game update use "
               "--accept-changes.")
         sys.exit(2)
@@ -193,7 +202,7 @@ def main():
         "fingerprint": banks.game_fingerprint(game.cooked), "sounds": len(sounds), "groups": dict(g),
         "named_by_event": by_event, "named_by_bank": len(sounds) - by_event,
         "copies": sum(1 for l in locs if l.kind == banks.MEMORY), "files": len(sc.files),
-        # bank copies of WAD recordings: prefetch heads and whole in-memory copies (catalog._whole_recordings)
+        # bank copies of WAD recordings: prefetch heads and whole in-memory copies (catalog.whole_recordings)
         "prefetch_heads": {"recordings": len({l.media for l in heads}), "copies": len(heads),
                            "unmapped": len({l.media for l in heads if not l.sound})},
         "issues": ["%s: %s" % i for i in sc.issues]}
