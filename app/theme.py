@@ -58,8 +58,9 @@ QLineEdit, QComboBox, QDoubleSpinBox, QPlainTextEdit, QListWidget, QTreeWidget {
 QLineEdit:focus, QComboBox:focus, QDoubleSpinBox:focus, QPlainTextEdit:focus { border-color: %(ACCENT)s; }
 QComboBox QAbstractItemView { background: #1b1b1b; border: 1px solid %(CONTROL)s;
                               selection-background-color: rgba(176,36,44,90); }
-QCheckBox::indicator { width: 14px; height: 14px; border: 1px solid #555555; border-radius: 3px; background: #101010; }
-QCheckBox::indicator:checked { background: %(ACCENT)s; border-color: %(ACCENT)s; }
+QCheckBox::indicator, QGroupBox::indicator, QListView::indicator { width: 14px; height: 14px; border: 1px solid #555555; border-radius: 3px;
+                                             background: #101010; }
+QCheckBox::indicator:checked, QGroupBox::indicator:checked, QListView::indicator:checked { background: %(ACCENT)s; border-color: %(ACCENT)s; }
 QProgressBar { background: #101010; border: 1px solid %(CONTROL)s; border-radius: 3px; height: 10px; }
 QProgressBar::chunk { background: %(ACCENT)s; border-radius: 2px; }
 QSlider::groove:horizontal { height: 4px; background: #333333; border-radius: 2px; }

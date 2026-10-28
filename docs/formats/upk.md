@@ -1,6 +1,6 @@
 # UE3 packages (`*.upk`)
 
-Arkham City's 2,650 packages in `BmGame\CookedPCConsole` are Unreal Engine 3 packages, version 805,
+Arkham City's 2,648 packages in `BmGame\CookedPCConsole` are Unreal Engine 3 packages, version 805,
 licensee 101. 2,647 are fully LZO-compressed, 2 are stored uncompressed, and `UnrealX.upk` (512 bytes)
 is not a readable package. ackit reads and patches them with `ackit/upk.py` and `ackit/lzo.py` (no external
 tools). Soundbanks inside them: `banks.md`.

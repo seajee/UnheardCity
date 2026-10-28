@@ -1,7 +1,8 @@
 # Building Unheard City
 
 The build is a PyInstaller **one-folder** bundle: Python, Qt (incl. Qt Multimedia), libsndfile (libvorbis,
-FLAC, opus, mpg123) and soxr are all inside; nothing else is installed or needed at runtime. Build on each
+FLAC, opus, mpg123), soxr and pedalboard (the effects) are all inside; nothing else is installed or needed at
+runtime. Build on each
 target OS (no cross-compiling).
 
 ## Windows (x86-64)
@@ -42,6 +43,9 @@ QT_QPA_PLATFORM=offscreen pytest -q
 python tools/build_app.py          # -> dist/UnheardCity-<ver>-linux-x86_64.tar.gz
 QT_QPA_PLATFORM=offscreen dist/UnheardCity/UnheardCity --smoke-test --game /path/to/game
 ```
+First built with version 3.4.0 (Debian 13 in a container, Python 3.14.8 built from source because Debian has no
+3.14 package): ~124 MB tar.gz, ~330 MB unpacked; the smoke test passes with `PATH=/usr/bin:/bin` and the GUI
+starts.
 Notes:
 - The `soundfile` and `soxr` wheels for manylinux bundle libsndfile/libsoxr; the PySide6 wheels bundle Qt and
   Qt Multimedia's FFmpeg backend (PulseAudio/PipeWire output). The target desktop only needs the usual X11/

@@ -35,6 +35,22 @@ def test_cli_workflow(synth_game, tmp_path, capsys):
     run(capsys, "revert", "Speech_Synth_Radio_02", *g)
 
 
+def test_cli_replace_with_voice_effects(synth_game, tmp_path, capsys):
+    import json
+    root, _ = synth_game
+    g = ["--game", root, "--lang", "INT", "--store", str(tmp_path / "store")]
+    tpl = str(tmp_path / "fx.json")
+    assert "wrote" in run(capsys, "fx-template", tpl)
+    s = json.load(open(tpl))
+    s["eq"]["on"] = True
+    json.dump(s, open(tpl, "w"))
+    wav = str(tmp_path / "line.wav")
+    audio.save_wav(wav, *synth.tone(1.0, 44100, 660))
+    assert "replaced Speech_Synth_Radio_02" in run(capsys, "replace", "Speech_Synth_Radio_02", wav, "--fx", tpl, *g)
+    run(capsys, "revert", "--all", *g)
+    assert "game files are original" in run(capsys, "status", *g)
+
+
 def test_cli_text_language_without_voices(synth_game, capsys):
     """--lang works for the languages that have only texts (INT voices are loaded for them, like the editor)."""
     root, _ = synth_game

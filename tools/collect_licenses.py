@@ -73,6 +73,9 @@ def components():
          dist_file("soxr", "LICENSE-PFFFT.txt")),
         ("NumPy (incl. bundled OpenBLAS / runtime libraries)", ver("numpy"), "BSD-3-Clause and others (see text)",
          "https://github.com/numpy/numpy", dist_file("numpy", "LICENSE.txt")),
+        ("Pedalboard (incl. JUCE and the Rubber Band library, statically linked)", ver("pedalboard"), "GPL-3.0",
+         "https://github.com/spotify/pedalboard", dist_file("pedalboard", "LICENSE") + "\n\n" +
+         dist_file("pedalboard", "NOTICE")),
         ("cffi", ver("cffi"), "MIT-0", "https://github.com/python-cffi/cffi", dist_file("cffi", "LICENSE")),
         ("pycparser", ver("pycparser"), "BSD-3-Clause", "https://github.com/eliben/pycparser",
          dist_file("pycparser", "LICENSE")),

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ackit"
-version = "3.3.0"
+version = "3.4.0"
 description = "Batman: Arkham City (PC) audio toolkit and editor"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -12,6 +12,7 @@ dependencies = [
   "numpy>=2.0",
   "soundfile==0.14.0",
   "soxr==1.1.0",
+  "pedalboard==0.9.26",
 ]
 
 [project.optional-dependencies]

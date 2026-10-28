@@ -303,7 +303,8 @@ def index_claims(cat):
           % sub["scripted_objects"])
     claim("REPORT.md", "(%s speech lines x %d languages) and" % (n(sub["dialogue_lines"]), len(sub["lines"])))
     claim("REPORT.md", "in %d scripted `RSubtitle` objects" % sub["scripted_objects"])
-    claim("docs/formats/banks.md", "(in %s of the 2,650 packages)" % n(b["files"] - 67))   # 67 loose .bnk with banks
+    claim("docs/formats/banks.md", "(in %s of the " % n(b["files"] - 67))   # 67 loose .bnk with banks; the
+    # total number of packages needs the game: scan_claims
 
 
 # --- the game's own files ----------------------------------------------------------------------------
@@ -379,6 +380,7 @@ def scan_claims(game):
     claim("docs/formats/banks.md", "| banks embedded in `.upk` packages (in %s of the %s packages) | %s |"
           % (n(sum(1 for f in sc.files if f.lower().endswith(".upk"))), n(len(glob.glob(os.path.join(game.cooked, "*.upk")))),
              n(len(blobs))))
+    claim("docs/formats/upk.md", "Arkham City's %s packages in" % n(len(glob.glob(os.path.join(game.cooked, "*.upk")))))
     claim("docs/formats/banks.md", "Source kinds over all bank copies: %s in-memory sources of the bank's own media; %s "
           "in-memory sources with bank id 0" % (n(kinds["memory own"]), n(kinds["memory other"])))
     claim("docs/formats/banks.md", "(loaded by another bank); %s streamed sources; %s **prefetch** sources"
@@ -530,6 +532,24 @@ def originality_claims(game):
         n(len(rels)), "no false alarm" if not bad else "%d false alarms" % len(bad)), "Workspace.unoriginal_files")
 
 
+def fx_claims():
+    """Effects (ackit/fx.py), the dependency pin and the Edit tab's tested window sizes."""
+    from ackit import fx
+    pa = fx.preset("echo", "PA announcement")["time"]
+    claim("docs/user-guide.md", "(the *PA announcement* preset: %d ms)" % pa, "fx.PRESETS")
+    looks = [name for name, _ in fx.LOOKS]
+    claim("docs/user-guide.md", "sets several effects at once: %s, %s." % (", ".join(looks[:-1]), looks[-1]),
+          "fx.LOOKS")
+    for b in fx.BLOCKS:
+        claim("docs/user-guide.md", "| **%s**" % b.label, "fx.BLOCKS (effects table)")
+    pin = re.search(r'"pedalboard==([\d.]+)"', open(os.path.join(ROOT, "pyproject.toml")).read()).group(1)
+    claim("docs/decisions.md", "Wheels for Python 3.14 on Windows and Linux (%s)" % pin, "pyproject.toml")
+    sizes = re.search(r"for size in \(\((\d+), (\d+)\), \((\d+), (\d+)\)\)",
+                      open(os.path.join(ROOT, "tests", "test_app.py"), encoding="utf-8").read()).groups()
+    claim("docs/decisions.md", "No scrolling at %s x %s and %s x %s (tested)" % sizes, "tests/test_app.py")
+    claim("REPORT.md", "No scrolling at %s x %s or %s x %s." % sizes, "tests/test_app.py")
+
+
 def test_claims():
     import subprocess
     out = subprocess.run([sys.executable, "-m", "pytest", "--collect-only", "-q", "-p", "no:cacheprovider"],
@@ -551,6 +571,7 @@ def main():
     cat = catalog_dir()
     catalog_claims(cat)
     index_claims(cat)
+    fx_claims()
     test_claims()
     gd = a.game or default_game_dir(settings.load())
     game = Game(gd) if gd else None
