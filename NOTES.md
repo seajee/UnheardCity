@@ -244,6 +244,10 @@
   decorrelated per channel. Baked reverb is rare (blind RT60 < 0.2 s for 90 %). Listening samples:
   `external/fx_samples/INDEX.md` (git-ignored; the WAVs were deleted with version 3.4.0, the user's notes kept). NEXT: user listens and names the groups; then the survey goes
   into ackit/bnk.py + a tool, docs/formats/effects.md with check_docs claims, and the other 4 voice languages.
+- 2026-12-31 prepared for GitHub. `tools/screenshots.py` replaced only the store path in the status bar, not the
+  game folder: harmless on Windows (`C:\Program Files (x86)\...`), but a Linux game path shows the local user name.
+  It now shows a fixed default folder in the status bar and the settings dialog, on every system; main, browse and
+  editor re-rendered. `.claudio` (local container settings) is git-ignored.
 - OPEN: 19 speaker labels to check by listening.
 
 ## Environment facts
@@ -263,10 +267,10 @@
 - Ghidra project BAC: `.text` Ghidra address = runtime + 0xC00 (docs use runtime addresses).
 
 - Linux development (2026-10-27): if the game's Steam library is not under HOME, Steam discovery does not find it:
-    pass `--game DIR` (CLI) / `ACKIT_TEST_GAME=DIR` (tests) and `--lang` (without a Proton prefix there is no
-    UserEngine.ini; `Game.language()` -> INT). Tests: `.venv/bin/python -m pytest -q`; GUI tests need
-    `QT_QPA_PLATFORM=offscreen`. No in-game checks on Linux.
-  
+  pass `--game DIR` (CLI) / `ACKIT_TEST_GAME=DIR` (tests) and `--lang` (without a Proton prefix there is no
+  UserEngine.ini; `Game.language()` -> INT). Tests: `.venv/bin/python -m pytest -q`; GUI tests need
+  `QT_QPA_PLATFORM=offscreen`. No in-game checks on Linux.
+
 ## Where to look
 - Findings, failed hypotheses, in-game experiment log E0-E14: `docs/reverse-engineering/findings.md`.
 - Formats: `docs/formats/`. Decoder addresses: `docs/reverse-engineering/decoder.md`.

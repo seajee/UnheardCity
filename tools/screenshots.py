@@ -17,6 +17,9 @@ if sys.platform == "win32":
     os.environ.setdefault("QT_QPA_FONTDIR", os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Fonts"))
 os.environ["ACKIT_NO_AUDIO"] = "1"
 
+# Shown in place of the real folder: a Linux game path contains the local user name, and docs/img is published.
+SHOWN_GAME = r"C:\Program Files (x86)\Steam\steamapps\common\Batman Arkham City GOTY"
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -28,6 +31,7 @@ def main():
     only = set(a.only.split(","))
     from PySide6.QtWidgets import QApplication
     from ackit import audio
+    from app import dialogs
     from app.dialogs import SettingsDialog
     from app.mainwindow import MainWindow
     from app.workers import Runner
@@ -50,8 +54,11 @@ def main():
             w.cmb_lang.setCurrentText(a.lang.upper())          # what choosing it in the Language list does
             w.load_game(w.ws.game.root, a.lang.upper())
             app.processEvents()
-        # status bar: show the store where users have it, not this temporary folder (no local user names)
-        w.lbl_game.setText(w.lbl_game.text().replace(os.path.join(td, "data"), r"%APPDATA%\UnheardCity"))
+        # status bar: the default game folder and the store where users have it, not the paths of this machine
+        # (no local user names in published images). Built from constants, so no real path can slip through.
+        if w.ws:
+            w.lbl_game.setText("%s  \u2022  store: %s" % (
+                SHOWN_GAME, r"%APPDATA%\UnheardCity\stores" + "\\" + os.path.basename(w.ws.store.root)))
         # 1: browser filtered by character, a line selected (preview below the list)
         from PySide6.QtTest import QTest
         w.cmb_char.setCurrentText("Joker")
@@ -78,7 +85,8 @@ def main():
             w.grab().save(os.path.join(out, "browse.png"))
         # 3: settings
         if "settings" in only:
-            d = SettingsDialog(w.settings, w)
+            dialogs.find_installs = lambda: [SHOWN_GAME]       # the "Found via Steam" hint shows real paths too
+            d = SettingsDialog(dict(w.settings, game_dir=SHOWN_GAME), w)
             d.bg_on.setChecked(True)      # show the user's default (on), only the screenshots run without it
             d.show()
             app.processEvents()

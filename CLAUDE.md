@@ -26,4 +26,6 @@ Batman: Arkham City (PC) audio toolkit + editor. Read `NOTES.md` first (status, 
   `finally` block; still check `ackit status` after any interrupted run).
 - Shell: git at `C:\Program Files\Git\cmd` (prepend to PATH). Write Python with the Write/Edit tools; avoid
   PowerShell here-strings and heredoc string surgery with backslash escapes (they produced NUL bytes before).
+- The repository is public: no local paths, user names or machine details in docs, screenshots or commits.
+  Render screenshots only with `tools/screenshots.py` (it hides the local paths) and look at them before committing.
 - The speaker loopback can contain other apps' audio (voice chat): never save raw captures.

@@ -9,6 +9,7 @@ dist/
 # local only: third-party tools and reference repos; ackit verify --ingame logs
 external/
 logs/
+.claudio
 
 # game data, audio and dumps: never commit Arkham City files
 *.wad
