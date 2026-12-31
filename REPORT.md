@@ -1,6 +1,6 @@
 # Report — full-game audio, subtitles and menu text (mission 3), Edit tab and effects (mission 4)
 
-Briefs: `docs/history/mission3_audio_text_prompt.md`, `docs/history/mission4_dubbing_plan.md` (plan, the effects
+Mission 4 plan: `docs/history/mission4_dubbing_plan.md` (plan, the effects
 found in the game, the user's decisions). Earlier missions: the WAD/WEM toolkit (mission 1) and the editor Unheard
 City (mission 2).
 

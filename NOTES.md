@@ -14,7 +14,7 @@
   Packaging: `python tools/build_app.py` -> dist/UnheardCity (self-contained, licenses); packaged exe passes
   `--smoke-test` with PATH = C:\Windows only. Real e2e through the editor code path (tools/e2e_editor.py): PASS
   (music heard in game ncc 1.0, reverts byte-identical, speech line apply/revert byte-identical).
-- Mission 3 (2026-10-09, brief: `docs/history/mission3_audio_text_prompt.md`): full-game audio, then subtitle
+- Mission 3 (2026-10-09): full-game audio, then subtitle
   and menu text editing. Plan (one commit per stage; a stage = code + tests + docs + this status):
   1. [x] `ackit/lzo.py`, `ackit/upk.py` (UE3 package summary, compressed chunks, block-level read/patch),
      `ackit/bnk.py` (bank parsing: DIDX/DATA/HIRC sources). Docs: formats/upk.md, banks.md. Findings: pure-Python
@@ -344,3 +344,5 @@
   134) and keep position names (`Sound.is_position_name`): their labels stay per language and mod packages from
   another language are not matched to them. (Superseded the same day by the line identities of `ackit/lines.py`;
   `is_position_name` was removed.)
+- 2026-12-31: removed the prompts of missions 1-3 from `docs/history/` (user request): they were instructions for
+  the work, not project documentation. `mission4_dubbing_plan.md` stays: `ackit/fx.py` and `app/edit.py` cite it.
